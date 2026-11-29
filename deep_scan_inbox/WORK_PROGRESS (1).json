@@ -1,0 +1,178 @@
+{
+  "package_id": "worker-b-20261129T111046Z-98e5fbde1875",
+  "completed": {
+    "historical:id:0c34ae5b07c9c9ad": {
+      "record_key": "historical:id:0c34ae5b07c9c9ad",
+      "source_hash": "cf56ae10",
+      "identity_hash": "3c1a5242ce41ca7b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf: matching supplied primary text examined"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.ifo.de/en/cesifo/publications/2018/article-journal/chinese-direct-investment-europe-challenges-eu-fdi-policy: matching title and publication identity cross-checked."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_repository_primary",
+            "url": "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf",
+            "title": "Chinese Direct Investment in Europe – Challenges for EU FDI Policy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Primary packaged excerpt and bibliographic identity checked. Identity listing: https://www.ifo.de/en/cesifo/publications/2018/article-journal/chinese-direct-investment-europe-challenges-eu-fdi-policy. Excerpt is not claimed to be complete. 2018 policy context; proposals and recommendations are not present-day law or measured effects."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "A routes 1 and 2: historical analysis links Chinese investment in European high-technology and infrastructure assets to investment screening, market access and strategic economic policy."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "CESifo Forum",
+          "date": "2018-12"
+        },
+        "unset": [],
+        "reason": "Corrected against the matching primary document and/or official publication listing; see verification sources."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Chinese investment and European screening policy",
+      "reader_what": "The authors examine rising Chinese investment and EU efforts to reconcile openness, security and reciprocity.",
+      "reader_why": "Investment screening can shape foreign access to strategic European industrial and technology assets.",
+      "reader_more": "Chinese investment increased sharply after 2010, largely through acquisitions. The paper discusses EU-wide screening and bilateral investment negotiations. It recommends narrowly security-based screening rather than blanket sector exclusions.",
+      "deep_analysis": {
+        "work_kind": "Historical policy analysis",
+        "research_question": "How should EU investment policy respond to Chinese FDI?",
+        "main_finding": "EU policy must balance openness, security screening and reciprocal access.",
+        "method_or_basis": "Historical transaction data and analysis of EU screening and investment agreement proposals.",
+        "qualification": "2018 policy context; proposals and recommendations are not present-day law or measured effects.",
+        "radar_relevance": "Historical strategic technology investment and screening context.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.strategic_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Frank Bickenbach and Wan-Hsin Liu",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2018-12",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "2018 policy context; proposals and recommendations are not present-day law or measured effects.",
+          "text": "The authors identify a tension between openness to Chinese acquisitions and security-based screening of strategic investments.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    "historical:id:01ddb8edf0dc57df": {
+      "record_key": "historical:id:01ddb8edf0dc57df",
+      "source_hash": "3664243f",
+      "identity_hash": "5710f94e554465e1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "not_opened_directly",
+            "note": "https://doi.org/10.1007/s40309-017-0111-y: package reader route inspected; substantive text from https://content.openalex.org/works/W2621321431.pdf; direct URL not separately opened."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W2621321431.pdf: matching primary text examined; identity cross-check https://link.springer.com/article/10.1007/s40309-017-0111-y"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_repository_primary",
+            "url": "https://content.openalex.org/works/W2621321431.pdf",
+            "title": "Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Primary packaged excerpt and bibliographic identity checked. Identity listing: https://link.springer.com/article/10.1007/s40309-017-0111-y. Excerpt is not claimed to be complete. Single exploratory sector context; no measured general improvement in foresight performance."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_REUSABLE_METHOD",
+        "reason": "B: explicitly experiments with and critically scrutinises weak-signal and wild-card methods for low-resource organisational foresight, with a transferable reflective design beyond sector findings."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "European Journal of Futures Research"
+        },
+        "unset": [],
+        "reason": "Corrected against the matching primary document and/or official publication listing; see verification sources."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Weak signals as organisational foresight practice",
+      "reader_what": "A small experiment recommends flexible weak-signal scanning and wild-card reflection embedded in organisational culture.",
+      "reader_why": "A low-resource reflective process may challenge established mental models and improve sensitivity to uncertainty.",
+      "reader_more": "The researchers combined brainstorming with selected newspaper and magazine scanning, then clustered observations. They discuss methodological alternatives and recommend adapting the process to objectives and organisational context. This is a small exploratory experiment.",
+      "deep_analysis": {
+        "work_kind": "Foresight methods study",
+        "research_question": "How can weak signals and wild cards be used in a conservative utility organisation?",
+        "main_finding": "A flexible communication and reflection practice is proposed rather than rigid prediction.",
+        "method_or_basis": "Literature review and small-scale scanning and brainstorming experiment.",
+        "qualification": "Single exploratory sector context; no measured general improvement in foresight performance.",
+        "radar_relevance": "Transferable methodological scrutiny of horizon scanning and wild-card practice.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "methods.horizon_scanning",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Annina Takala and Ossi Heino",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2017-06-04",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Single exploratory sector context; no measured general improvement in foresight performance.",
+          "text": "A small experiment supports flexible, context-sensitive weak-signal and wild-card reflection as an organisational foresight practice.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    }
+  }
+}
