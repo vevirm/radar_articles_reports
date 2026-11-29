@@ -16,20 +16,20 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261129T111037Z-1f6a399ddba2`
+- Current package: `worker-a-20261129T113320Z-d6f931a63b41`
 - Assigned unresolved records: **19**
-  1. `link:https://doi.org/10.1007/s41999-026-01634-4` — Understanding the impact of the European Academy of Medicine of Ageing as it enters its 31st year: a survey study
-  2. `link:https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf` — Priorities for Equitable Digital Sovereignty
-  3. `link:https://doi.org/10.48550/arxiv.2606.06336` — Bilateral and multilateral international scientific collaboration of EU member states: OpenAlex vs Scopus (2000-2024)
-  4. `link:https://eua.eu/publications/conference-papers/how-to-make-quality-assurance-processes-more-meaningful-to-teaching-staff-a-proposal-from-the-field-of-music.html` — Designed for Whom? Accreditation Criteria and UAS Doctoral Education in European Binary Systems
-  5. `link:https://doi.org/10.48550/arxiv.2606.06330` — Evolution of bilateral and multilateral collaboration of EU-14 countries across disciplines, 2010-2024
-  6. `link:https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnFoaVJvRGowc0YwVHRUamIyOU9ndGFhRllSSGVRcTVsX0pyY2o3ZnNYVnBsTjFxeDRkSnBqc04xcmpmb0xOZzNlYkliNmlLQW9wR2NVRDRlbFFydkluY3FPRExhOWUtUVAxMWZVc25ycXRqNmQ5V1NTWFVDOWYzV1QtSVVoNVM2VnR0MkFvS21wWmJGZXA3M3FMZVJ6aWRKbGlMa1RsNklvUWRYYWlTRXFTR04xR0h6UXVqeUFR?oc=5` — Futures for research: European paths forward
-  7. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJvdEtJWWVteGxuTTNISVUwdkhIbXduVGdoVWRqMllPUXIxZkpFeDZFR3FhYmVreUU3UGtHLTdya0hmUEtmbld6U1BRbG10dTNFQ3FvSFlIbWJlNEk4cXNjR1J3dUNOVVZrVkVZS0U3SUk2ZVl1ZHZQN0dZYVpCRzZlSWZFOXJKdXFuNVhVS04xYWl4aGJF?oc=5` — World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares
-  8. `link:https://eismea.ec.europa.eu/news/eu-funded-innohsupport-and-hipss-projects-action-supporting-healthcare-innovation-procurement-across-2026-11-27_en` — EU-funded InnoHSupport and HIPSS projects in action: supporting healthcare innovation procurement across Europe
+  1. `link:https://doi.org/10.1093/astrogeo/atag065` — From resilience to renewal: Ukrainian astronomy in the European Research Area — recovery attempt 2/3
+  2. `link:https://news.google.com/rss/articles/CBMisgFBVV95cUxQZElrYVNyeHFFcEJzczZwWTJHNWJlTjVzTjluZldaU0liWFkwMF83WkZ3dDhBR2N0Y1hLQUFGX1o2V3ZWNnlKYksxQ2p5UEl0bnM0VWZqUU1PbVJ0RC0xbW9qd0Q1a2NRUi1YanFZRjJSOVpQOEhObks5YUp1VV80d0tVOUNtajdaeTdwSXRqS1dfb2pCX2JWWEdROE51d0NSODkyeU9qR3VkUU90Nk9Gd29B?oc=5` — AI Boom Hands Lifeline to German Industry Rocked by Car Slump — recovery attempt 2/3
+  3. `link:https://news.google.com/rss/articles/CBMie0FVX3lxTE53NjRVRkpOZjNzaURucU1sZ01Fc2pJM1Y2Sy1ReGVLbVo1TW1ZVENPNmhKRm15TDdLT3ZsQ0g4cFpXSFFqSm44OWRMUFZPNk1OMHFPWll1cnYzVjlqZVVfWU42dFVVMHpmbEs0X3RCSlpqajBuY0ladzFzMA?oc=5` — 16412/26 1 TREE.2.B Council of the European Union The digital space has reached a central role in minors’ daily life, offerin - data.consilium.europa.eu — recovery attempt 2/3
+  4. `link:https://doi.org/10.1007/s41999-026-01634-4` — Understanding the impact of the European Academy of Medicine of Ageing as it enters its 31st year: a survey study
+  5. `link:https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnFoaVJvRGowc0YwVHRUamIyOU9ndGFhRllSSGVRcTVsX0pyY2o3ZnNYVnBsTjFxeDRkSnBqc04xcmpmb0xOZzNlYkliNmlLQW9wR2NVRDRlbFFydkluY3FPRExhOWUtUVAxMWZVc25ycXRqNmQ5V1NTWFVDOWYzV1QtSVVoNVM2VnR0MkFvS21wWmJGZXA3M3FMZVJ6aWRKbGlMa1RsNklvUWRYYWlTRXFTR04xR0h6UXVqeUFR?oc=5` — Futures for research: European paths forward
+  6. `link:https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf` — Priorities for Equitable Digital Sovereignty
+  7. `link:https://doi.org/10.48550/arxiv.2606.06336` — Bilateral and multilateral international scientific collaboration of EU member states: OpenAlex vs Scopus (2000-2024)
+  8. `link:https://eua.eu/publications/conference-papers/how-to-make-quality-assurance-processes-more-meaningful-to-teaching-staff-a-proposal-from-the-field-of-music.html` — Designed for Whom? Accreditation Criteria and UAS Doctoral Education in European Binary Systems
   - … plus 11 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261129T111046Z-98e5fbde1875`
+- Current package: `worker-b-20261129T113331Z-98e5fbde1875`
 - Assigned unresolved records: **2**
   1. `historical:id:0c34ae5b07c9c9ad` — Chinese Direct Investment in Europe – Challenges for EU FDI Policy
   2. `historical:id:01ddb8edf0dc57df` — Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities
