@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-11-28T11:11:44Z",
+  "generated_at": "2026-11-30T12:00:18Z",
   "records": {
     "link:https://doi.org/10.1057/s41599-026-08819-z": {
       "profile": "deep-reader-v2-authoritative",
@@ -356869,8 +356869,2138 @@
         }
       ],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1186/s13244-026-02466-3": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "3323b0d6",
+      "identity_hash": "6c53db6e6fec1b66",
+      "reader_title": "Eastern and Western European imaging research gaps",
+      "reader_what": "Western Europe had higher imaging research output and citation impact than Eastern Europe.",
+      "reader_why": "The measured gaps help identify unequal research capacity within Europe.",
+      "reader_more": "The study compares 29 countries using publication and citation data. Research performance correlated with R&D intensity, economic strength and science-related education. The associations do not demonstrate causation.",
+      "deep_analysis": {
+        "work_kind": "empirical bibliometric study",
+        "research_question": "",
+        "main_finding": "Western countries had higher imaging publication and citation performance, associated with economic, education and R&D indicators.",
+        "method_or_basis": "Web of Science and Scopus country-level data, 1996–2021; group comparisons and exploratory correlations.",
+        "qualification": "Field-specific, historical observational correlations; no causal identification.",
+        "radar_relevance": "Direct evidence on European research capacity disparities.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1186/s13244-026-02466-3 — DOI endpoint inaccessible in browser"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://link.springer.com/article/10.1186/s13244-026-02466-3 — Exact title search recovered matching publisher HTML, including methods and findings"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://link.springer.com/article/10.1186/s13244-026-02466-3",
+            "title": "Scientific productivity of the Eastern European countries in imaging",
+            "evidence_used": true
+          },
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W7240252887.pdf",
+            "title": "Scientific productivity of the Eastern European countries in imaging",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher title, authors, DOI and study design match the supplied PDF excerpt."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 2/3: comparative research performance across 29 European countries is central, not incidental."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:11Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Brzózka, Nemesvári and Kincses",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-11-27",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Field-specific, historical observational correlations; no causal identification.",
+          "text": "Imaging research productivity and impact differed across European country groups and correlated with economic and research indicators.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1186/s13244-026-02466-3",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:6c53db6e6fec1b66:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.nucengdes.2026.115306": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "e1df2a5e",
+      "identity_hash": "882fa55c630a65e3",
+      "reader_title": "Engineering simulation validation study",
+      "reader_what": "The paper tests existing simulation methods for a specific engineering problem.",
+      "reader_more": "It is a technical validation study funded through a European project. The authors explicitly distinguish their combination of existing techniques from introducing a new hybrid method.",
+      "deep_analysis": {
+        "work_kind": "applied engineering study",
+        "research_question": "",
+        "main_finding": "Existing simulation techniques are combined and assessed for a specific engineering validation case.",
+        "method_or_basis": "Matching primary PDF excerpt explicitly states that no new hybrid modelling technique is introduced.",
+        "qualification": "Excerpt is partial; no claim about full paper results beyond inspected scope.",
+        "radar_relevance": "A fails central R&I-system focus; B fails reusable methodological novelty; C fails distinct development.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.nucengdes.2026.115306 — DOI endpoint inaccessible"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://eurekamag.com/research/112/823/112823098.php — Exact title and article number matched authors and journal; supplied matching PDF pages contain detailed methods"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7237255259.pdf — Inspected supplied cached primary PDF excerpt with matching title, authors and journal article number"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W7237255259.pdf",
+            "title": "Euler–Euler simulation of flow-induced vibrations of an obstacle in two-phase pipe flow",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic record and cached publisher excerpt match. The excerpt identifies volume 461 (2027), whereas scanner records online date in 2026; no date correction without verifying online publication date."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_APPLIED_TECHNICAL_ONLY",
+        "reason": "The work validates existing engineering simulation techniques; European project support is not analysis of European R&I capacity. No new hybrid method is introduced; no qualifying development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:11Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1093/pnasnexus/pgag140": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "9da273d3",
+      "identity_hash": "2adb92010046607a",
+      "reader_title": "AI platforms and international scientific cooperation",
+      "reader_what": "The author argues that divergent governance could make access to AI-enabled research platforms more conditional.",
+      "reader_why": "Access rules may determine who can participate in shared scientific infrastructure.",
+      "reader_more": "The article compares regulatory approaches in the EU, US and China and discusses research security. It argues for interoperable participation arrangements across different systems. These are analytical propositions, not measured collaboration effects.",
+      "deep_analysis": {
+        "work_kind": "perspective/commentary",
+        "research_question": "",
+        "main_finding": "AI-enabled scientific platforms may make international collaboration conditional on compatible governance and access to infrastructure.",
+        "method_or_basis": "Conceptual argument drawing on policy regimes, examples of large-scale platforms and published references.",
+        "qualification": "Forward-looking argument, not an empirical demonstration; global scope with substantive but limited EU discussion.",
+        "radar_relevance": "Potential Route 1 relationship between EU governance and international research participation; human judgment on evidentiary threshold.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1093/pnasnexus/pgag140 — DOI endpoint inaccessible"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227602/ — Exact title/DOI recovered matching complete repository article"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227602/",
+            "title": "Platform science and the fragmentation of global scientific cooperation",
+            "evidence_used": true
+          },
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W7163128011.pdf",
+            "title": "Platform science and the fragmentation of global scientific cooperation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Full repository article and supplied PDF match. Author explicitly disclaims institutional endorsement."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_INTERPRETIVE_BORDERLINE",
+        "reason": "Route 1 is plausible: the commentary connects European AI governance and research security to international platform access; evidence is conceptual and the EU is one of several jurisdictions."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:11Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "research.collaboration",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Vaughan C. Turekian",
+            "class": "other"
+          },
+          "mechanism": "conditions",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-06-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Forward-looking argument, not an empirical demonstration; global scope with substantive but limited EU discussion.",
+          "text": "The author argues that divergent AI governance and research-security regimes can condition access to scientific platforms.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1093/pnasnexus/pgag140",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:2adb92010046607a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/en/related-publications": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "77ce64a4",
+      "identity_hash": "9c1543a57d95befc",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "confidence": "low",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/en/related-publications — Direct portal and URL variants inaccessible"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Generic navigation page; no DOI supplied or identified"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Exact title and URL searches did not recover listing"
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "not_applicable",
+            "note": "No author, year or identifiable individual work"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Official portal alternate and related-publications tab did not reproduce listing"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "EEA report titles identify distinct publications; archive and alternate URL searches did not recover listing"
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "No source-specific admission evidence. Separate official publications are not substituted."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "SOURCE_UNVERIFIABLE",
+        "reason": "Generic listing cannot be verified as the source of a coherent work; distinct publications found cannot be substituted."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:11Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZOFptWlNhUHRrLXlnc01QeVVXM2VMNUxrZFRRcnZRcjBPZkEzcFlfXzJOUnA4VDdoOUVFMVBzVTkzSXQwQWtISmNSYWd0S2Q5TmQ4Y1JMTXc0Y2pValRN?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "841128eb",
+      "identity_hash": "03c337631ede0f5e",
+      "reader_title": "Biosecurity and health management in outdoor poultry systems across six European countries: an expert-based SWOT analysis",
+      "reader_what": "Experts assessed biosecurity and health management in outdoor poultry systems across six European countries.",
+      "reader_more": "Expert-based SWOT analysis with country comparisons.",
+      "deep_analysis": {
+        "work_kind": "empirical research",
+        "research_question": "",
+        "main_finding": "Experts assessed biosecurity and health management in outdoor poultry systems across six European countries.",
+        "method_or_basis": "Expert-based SWOT analysis with country comparisons.",
+        "qualification": "Publisher substantive abstract recovered; body/PDF inaccessible; no claim about unseen content.",
+        "radar_relevance": "Agricultural health research is not itself a study of the R&I system.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZOFptWlNhUHRrLXlnc01QeVVXM2VMNUxrZFRRcnZRcjBPZkEzcFlfXzJOUnA4VDdoOUVFMVBzVTkzSXQwQWtISmNSYWd0S2Q5TmQ4Y1JMTXc0Y2pValRN?oc=5 — RSS unavailable"
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "DOI route inaccessible"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.nature.com/articles/s41598-026-82895-8 — Publisher abstract with methods and findings recovered"
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Moya Durán title match to publisher abstract"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "HTML/PDF access blocked; no matching repository full text"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Other routes returned abstract only"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_abstract",
+            "url": "https://www.nature.com/articles/s41598-026-82895-8",
+            "title": "Biosecurity and health management in outdoor poultry systems across six European countries: an expert-based SWOT analysis",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher substantive abstract recovered; body/PDF inaccessible; no claim about unseen content."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Applied sector health study; no R&I system analysis or demonstrated methodological innovation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:11Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzAteWFYb1BpODBZcWViSjA3T3pKSUtScFdSZTVjVlhlbzIzRTl0ZXA0eEh1ZGlQZFpHZHpWZDFRaHZvZERxeDRTelhESk1RNjJ4M2FrdDNxNG1Mb0NNVW9lMDhOdFNpNWxISnZ6ZkFvbkNkNjhpbFV5THlhemZha1V4cGZaRXhSOXBMZE55RW5PaXhtZkZSTm44aXVzRWNud0dlVkpzQ1c5UEJ1WDZJaDdtQWxQX01D?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "b19ac123",
+      "identity_hash": "4cf6f66bfd5d1b62",
+      "reader_title": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
+      "reader_what": "SAP is reviewing its workforce in connection with AI; specific cuts remain unconfirmed.",
+      "reader_more": "News report and company statement.",
+      "deep_analysis": {
+        "work_kind": "news report",
+        "research_question": "",
+        "main_finding": "SAP is reviewing its workforce in connection with AI; specific cuts remain unconfirmed.",
+        "method_or_basis": "News report and company statement.",
+        "qualification": "Reported numbers are not an announced or implemented decision.",
+        "radar_relevance": "No confirmed new capacity change established by the reported speculation.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzAteWFYb1BpODBZcWViSjA3T3pKSUtScFdSZTVjVlhlbzIzRTl0ZXA0eEh1ZGlQZFpHZHpWZDFRaHZvZERxeDRTelhESk1RNjJ4M2FrdDNxNG1Mb0NNVW9lMDhOdFNpNWxISnZ6ZkFvbkNkNjhpbFV5THlhemZha1V4cGZaRXhSOXBMZE55RW5PaXhtZkZSTm44aXVzRWNud0dlVkpzQ1c5UEJ1WDZJaDdtQWxQX01D?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say — Matching original article/transcript retrieved in search or direct page."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say",
+            "title": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Reported numbers are not an announced or implemented decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Report concerns possible job cuts; company explicitly says no decision has been made."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:11Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDQ4X0pmOGRVQXg1cGxQMTc3NlVVVVo4aDJGQ1VXVzEzandjb25kV3BFNjNZa3IyWEZuYlItTEllRDhEM0lreXdma2ZGWVA4SlNvbjNXX1p1Qm5lSmkzZmpEd0dnZkJfNm5GbzdNYkMyUndfVnF4WFNYc2hTdWFyYXN5SzdsT0hIb1prNHNWbUxVNG91UzhvZG5vREo2MGs?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "25dd5d24",
+      "identity_hash": "9a877430908d0ef2",
+      "reader_title": "Google halts Belgian data center construction amid permit dispute",
+      "reader_what": "Google paused construction of a planned Belgian data centre following a permitting dispute.",
+      "reader_why": "A concrete constraint on planned European compute infrastructure.",
+      "reader_more": "Matching Politico report reproduced by another outlet; corroborating company statement reported by Belgian press.",
+      "deep_analysis": {
+        "work_kind": "news report",
+        "research_question": "",
+        "main_finding": "Google paused construction of a planned Belgian data centre following a permitting dispute.",
+        "method_or_basis": "Matching Politico report reproduced by another outlet; corroborating company statement reported by Belgian press.",
+        "qualification": "A construction pause is not cancellation or a reduction in operating capacity.",
+        "radar_relevance": "A concrete constraint on planned European compute infrastructure.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDQ4X0pmOGRVQXg1cGxQMTc3NlVVVVo4aDJGQ1VXVzEzandjb25kV3BFNjNZa3IyWEZuYlItTEllRDhEM0lreXdma2ZGWVA4SlNvbjNXX1p1Qm5lSmkzZmpEd0dnZkJfNm5GbzdNYkMyUndfVnF4WFNYc2hTdWFyYXN5SzdsT0hIb1prNHNWbUxVNG91UzhvZG5vREo2MGs?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://ncijnetwork.com/google-halts-belgian-data-center-construction-amid-permit-dispute-politico/ — Matching original or primary evidence retrieved"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_full_text",
+            "url": "https://ncijnetwork.com/google-halts-belgian-data-center-construction-amid-permit-dispute-politico/",
+            "title": "Google halts Belgian data center construction amid permit dispute",
+            "evidence_used": true
+          },
+          {
+            "kind": "corroborating_company_statement",
+            "url": "https://www.brusselstimes.com/2427596/google-insists-belgian-data-centre-works-had-been-approved",
+            "title": "Google insists Belgian data centre works had been approved",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "A construction pause is not cancellation or a reduction in operating capacity."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI",
+        "reason": "Company-confirmed halt to planned European data centre construction pending permit dispute."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "datacentre.permitting",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Google",
+            "class": "company"
+          },
+          "mechanism": "conditions",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-11-28",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "BE"
+            ]
+          },
+          "kind": "action",
+          "qualification": "A construction pause is not cancellation or a reduction in operating capacity.",
+          "text": "Google paused planned Belgian data centre construction during a permitting dispute.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDQ4X0pmOGRVQXg1cGxQMTc3NlVVVVo4aDJGQ1VXVzEzandjb25kV3BFNjNZa3IyWEZuYlItTEllRDhEM0lreXdma2ZGWVA4SlNvbjNXX1p1Qm5lSmkzZmpEd0dnZkJfNm5GbzdNYkMyUndfVnF4WFNYc2hTdWFyYXN5SzdsT0hIb1prNHNWbUxVNG91UzhvZG5vREo2MGs?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:9a877430908d0ef2:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMinAFBVV95cUxQa25BX3NGNXJDNnNBNjBTdGJISHVlTG1LMWJNdEszVUlOMy1WWUFVUkpmSEk3LXRzVXFZeTZaWHB3WmJqRVQxb3hwUEwyQlU5UE1zWmtBT190V1VzLXk5cE1HMXRsYmFMSjdJbUNmZ1ZOXzRDMmFXek1TZlFhdnlHck9EV3R6elMzTjJobkVFeHJTd1lhWGdfcHFMNDc?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "10d6c8f3",
+      "identity_hash": "7aec41f3594de720",
+      "reader_title": "NATO deploys AWACS airborne radar to monitor Polish airspace",
+      "reader_what": "Article reports operational use of existing surveillance capability.",
+      "reader_more": "News report.",
+      "deep_analysis": {
+        "work_kind": "news report",
+        "research_question": "",
+        "main_finding": "Article reports operational use of existing surveillance capability.",
+        "method_or_basis": "News report.",
+        "qualification": "No new research or innovation capacity is established.",
+        "radar_relevance": "Outside the defined Radar admission scope.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa25BX3NGNXJDNnNBNjBTdGJISHVlTG1LMWJNdEszVUlOMy1WWUFVUkpmSEk3LXRzVXFZeTZaWHB3WmJqRVQxb3hwUEwyQlU5UE1zWmtBT190V1VzLXk5cE1HMXRsYmFMSjdJbUNmZ1ZOXzRDMmFXek1TZlFhdnlHck9EV3R6elMzTjJobkVFeHJTd1lhWGdfcHFMNDc?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2026/11/26/nato-deploys-awacs-airborne-radar-to-monitor-polish-airspace — Matching original or primary evidence retrieved"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/11/26/nato-deploys-awacs-airborne-radar-to-monitor-polish-airspace",
+            "title": "NATO deploys AWACS airborne radar to monitor Polish airspace",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "No new research or innovation capacity is established."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Deployment of existing military capability is not an identified new R&I or technology-development milestone."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1J6UXNZSHBqQjFyYXM5U0c0RU9aOTBqeGZuY3d2TTJUNkk2aTVKZS1iSmxhNEZLYUVJdk1zTVl0Q1B3aUI3TlJmUm94VnlmU2xCNGlJUXlEZFVyYTVHRVZleWd6RnRlV09lS1pzMlFIeUE5REJTdDA1am9RNTcwMXZzcXY?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "452f68c0",
+      "identity_hash": "50244dd9fd4e8330",
+      "reader_title": "Europe’s business schools race to catch up on AI",
+      "reader_what": "European business schools are adapting teaching and research to AI unevenly.",
+      "reader_more": "Reported interviews and preliminary bibliometric comparisons.",
+      "deep_analysis": {
+        "work_kind": "news report",
+        "research_question": "",
+        "main_finding": "European business schools are adapting teaching and research to AI unevenly.",
+        "method_or_basis": "Reported interviews and preliminary bibliometric comparisons.",
+        "qualification": "Not a completed independent evidence-led R&I study; publisher direct route paywalled, indexed article text inspected.",
+        "radar_relevance": "Broad trend context rather than a specific admissible development.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1J6UXNZSHBqQjFyYXM5U0c0RU9aOTBqeGZuY3d2TTJUNkk2aTVKZS1iSmxhNEZLYUVJdk1zTVl0Q1B3aUI3TlJmUm94VnlmU2xCNGlJUXlEZFVyYTVHRVZleWd6RnRlV09lS1pzMlFIeUE5REJTdDA1am9RNTcwMXZzcXY?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.ft.com/content/3c5f164a-98e2-4fcc-b449-95ef16dea93a — Matching original article/transcript retrieved in search or direct page."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ft.com/content/3c5f164a-98e2-4fcc-b449-95ef16dea93a",
+            "title": "Europe’s business schools race to catch up on AI",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Not a completed independent evidence-led R&I study; publisher direct route paywalled, indexed article text inspected."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Trend journalism; no specific new dateable R&I capacity or policy decision established."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "32b398df",
+      "identity_hash": "33a41136bd937c65",
+      "reader_title": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash",
+      "reader_what": "Podcast covers several distinct international news topics.",
+      "reader_more": "Publisher transcript.",
+      "deep_analysis": {
+        "work_kind": "podcast",
+        "research_question": "",
+        "main_finding": "Podcast covers several distinct international news topics.",
+        "method_or_basis": "Publisher transcript.",
+        "qualification": "Japan data centre discussion does not establish a European R&I connection.",
+        "radar_relevance": "Not a qualifying European R&I item.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.reuters.com/podcasts/netanyahus-power-play-spain-election-japans-data-center-backlash-2026-11-29/ — Matching original article/transcript retrieved in search or direct page."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.reuters.com/podcasts/netanyahus-power-play-spain-election-japans-data-center-backlash-2026-11-29/",
+            "title": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Japan data centre discussion does not establish a European R&I connection."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Multi-topic podcast lacks an identifiable European R&I development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:e8b5216e7cb4bde3": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "b9b5caf3",
+      "identity_hash": "2793e6258f6a71a2",
+      "reader_title": "New project: Geopolitics & Responsible International Research | Rathenau Instituut",
+      "reader_what": "Rathenau Instituut announces a project to map approaches to responsible international research and convene stakeholder dialogue.",
+      "reader_more": "First-party project description defines two objectives and target participants.",
+      "deep_analysis": {
+        "work_kind": "project announcement",
+        "research_question": "",
+        "main_finding": "Rathenau Instituut announces a project to map approaches to responsible international research and convene stakeholder dialogue.",
+        "method_or_basis": "First-party project description defines two objectives and target participants.",
+        "qualification": "Announcement establishes planned work, not completed findings; live retrieval unsuccessful.",
+        "radar_relevance": "Directly relevant to research security and international research governance.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://www.rathenau.nl/en/knowledge-and-innovation-transitions/challenge-driven-knowledge-and-innovation-policy/new-project-geopolitics-responsible-international-research — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "live_source_page",
+            "outcome": "failed",
+            "note": "Live official page unavailable; supplied first-party package content is the basis for this limited scope judgment."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://www.rathenau.nl/en/knowledge-and-innovation-transitions/challenge-driven-knowledge-and-innovation-policy/new-project-geopolitics-responsible-international-research — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://www.rathenau.nl/en/knowledge-and-innovation-transitions/challenge-driven-knowledge-and-innovation-policy/new-project-geopolitics-responsible-international-research",
+            "title": "New project: Geopolitics & Responsible International Research | Rathenau Instituut",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Announcement establishes planned work, not completed findings; live retrieval unsuccessful."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Historical project announcement describes planned work but no completed research evidence."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:71349a03a48b6c93": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "11729de9",
+      "identity_hash": "8e515054477969d9",
+      "reader_title": "Horizon Europe Roadshow - Hamilton",
+      "reader_what": "New Zealand agencies offer information and networking for Horizon Europe participation.",
+      "reader_more": "First-party event description lists programme content.",
+      "deep_analysis": {
+        "work_kind": "event notice",
+        "research_question": "",
+        "main_finding": "New Zealand agencies offer information and networking for Horizon Europe participation.",
+        "method_or_basis": "First-party event description lists programme content.",
+        "qualification": "No new association decision, funding award or measured outcome.",
+        "radar_relevance": "Context for outreach, not a substantive Radar record.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://www.eeas.europa.eu/delegations/aotearoa-new-zealand/horizon-europe-roadshow-hamilton_en — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "live_source_page",
+            "outcome": "failed",
+            "note": "Live official page unavailable; supplied first-party package content is the basis for this limited scope judgment."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://www.eeas.europa.eu/delegations/aotearoa-new-zealand/horizon-europe-roadshow-hamilton_en — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://www.eeas.europa.eu/delegations/aotearoa-new-zealand/horizon-europe-roadshow-hamilton_en",
+            "title": "Horizon Europe Roadshow - Hamilton",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "No new association decision, funding award or measured outcome."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Routine Horizon Europe outreach event, not an evidence-led study or structural funding change."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:be78141a965611fc": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "21b2b831",
+      "identity_hash": "183ed1dca03ed2d8",
+      "reader_title": "Managing budgetary uncertainty, interpreting policy. How researchers integrate “grand challenges” funding programs into their research agendas",
+      "reader_what": "Uncertain grant timelines and commercial partner behaviour can discourage commitment to ambitious mission-oriented research.",
+      "reader_why": "Explains how funding design shapes research agendas.",
+      "reader_more": "Detailed comparison of two German university departments in electromobility and biotechnology.",
+      "deep_analysis": {
+        "work_kind": "empirical case study",
+        "research_question": "",
+        "main_finding": "Uncertain grant timelines and commercial partner behaviour can discourage commitment to ambitious mission-oriented research.",
+        "method_or_basis": "Detailed comparison of two German university departments in electromobility and biotechnology.",
+        "qualification": "Two cases; not a general causal estimate of mission funding performance.",
+        "radar_relevance": "Explains how funding design shapes research agendas.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.1080/23299460.2020.1744401 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W3014113972.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W3014113972.pdf",
+            "title": "Managing budgetary uncertainty, interpreting policy. How researchers integrate “grand challenges” funding programs into their research agendas",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Two cases; not a general causal estimate of mission funding performance."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Empirical study of mission-oriented funding and researcher behaviour."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Wolfgang Kaltenbrunner",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2020-04-03",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "DE"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Two cases; not a general causal estimate of mission funding performance.",
+          "text": "Uncertain mission-oriented funding can limit researchers’ commitment to ambitious agendas.",
+          "confidence": "high",
+          "record_key": "historical:id:be78141a965611fc",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:183ed1dca03ed2d8:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:3e0117bf05e19e01": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "B",
+      "corpus_scope": "historical",
+      "source_hash": "6994c117",
+      "identity_hash": "9bedfb897ddaea84",
+      "reader_title": "Developing future visions for bio-plastics substituting PET – A backcasting approach",
+      "reader_what": "A workshop of 42 experts found divergent visions and barriers to FDCA-based plastics commercialization, indicating cross-disciplinary coordination needs.",
+      "reader_more": "Participatory backcasting workshop and literature review.",
+      "deep_analysis": {
+        "work_kind": "empirical foresight study",
+        "research_question": "",
+        "main_finding": "A workshop of 42 experts found divergent visions and barriers to FDCA-based plastics commercialization, indicating cross-disciplinary coordination needs.",
+        "method_or_basis": "Participatory backcasting workshop and literature review.",
+        "qualification": "Workshop evidence reflects participants’ views, not market forecasts; standard backcasting is not new.",
+        "radar_relevance": "Evidence of innovation bottlenecks in material substitution.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.1016/j.spc.2022.02.019 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W4293255408.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W4293255408.pdf",
+            "title": "Developing future visions for bio-plastics substituting PET – A backcasting approach",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Workshop evidence reflects participants’ views, not market forecasts; standard backcasting is not new."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "B",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Standard backcasting applied to material commercialization; no transferable methodological advancement or demonstrated EU system-level comparison."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMie0FVX3lxTE53NjRVRkpOZjNzaURucU1sZ01Fc2pJM1Y2Sy1ReGVLbVo1TW1ZVENPNmhKRm15TDdLT3ZsQ0g4cFpXSFFqSm44OWRMUFZPNk1OMHFPWll1cnYzVjlqZVVfWU42dFVVMHpmbEs0X3RCSlpqajBuY0ladzFzMA?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "49a20851",
+      "identity_hash": "aed41389433ddfe6",
+      "reader_what": "France and Spain, supported by Denmark, propose discussing accountable AI for minors at the telecommunications Council.",
+      "reader_more": "Two-page official note dated 27 November 2026.",
+      "deep_analysis": {
+        "work_kind": "official policy note",
+        "research_question": "",
+        "main_finding": "France and Spain, supported by Denmark, propose discussing accountable AI for minors at the telecommunications Council.",
+        "method_or_basis": "Two-page official note dated 27 November 2026.",
+        "qualification": "Discussion request, not adoption; no specific R&I measure.",
+        "radar_relevance": "Digital consumer safety rather than a new R&I system decision.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53NjRVRkpOZjNzaURucU1sZ01Fc2pJM1Y2Sy1ReGVLbVo1TW1ZVENPNmhKRm15TDdLT3ZsQ0g4cFpXSFFqSm44OWRMUFZPNk1OMHFPWll1cnYzVjlqZVVfWU42dFVVMHpmbEs0X3RCSlpqajBuY0ladzFzMA?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-16412-2026-INIT/en/pdf — Matching original or primary evidence retrieved"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16412-2026-INIT/en/pdf",
+            "title": "16412/26 1 TREE.2.B Council of the European Union The digital space has reached a central role in minors’ daily life, offerin - data.consilium.europa.eu",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Discussion request, not adoption; no specific R&I measure."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Council AOB note requests discussion on minors’ safety; not a newly adopted R&I instrument."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1007/s41999-026-01634-4": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "a7f06a26",
+      "identity_hash": "2952d4285e369c05",
+      "reader_what": "Among 86 graduate respondents, 83.7% reported academic research involvement and 88.1% credited EAMA with career progression.",
+      "reader_why": "Evidence on field-specific academic capacity building.",
+      "reader_more": "120 respondents across 26 countries; descriptive statistics and thematic analysis.",
+      "deep_analysis": {
+        "work_kind": "survey study",
+        "research_question": "",
+        "main_finding": "Among 86 graduate respondents, 83.7% reported academic research involvement and 88.1% credited EAMA with career progression.",
+        "method_or_basis": "120 respondents across 26 countries; descriptive statistics and thematic analysis.",
+        "qualification": "Self-reported outcomes, voluntary respondents and no comparison group; not causal.",
+        "radar_relevance": "Evidence on field-specific academic capacity building.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.1007/s41999-026-01634-4 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7240253955.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W7240253955.pdf",
+            "title": "Understanding the impact of the European Academy of Medicine of Ageing as it enters its 31st year: a survey study",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Self-reported outcomes, voluntary respondents and no comparison group; not causal."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Survey evaluates a European medical academic training network and research career outcomes."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "talent.career_structure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Vankova and coauthors",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Self-reported outcomes, voluntary respondents and no comparison group; not causal.",
+          "text": "EAMA graduate respondents report research involvement and career benefits.",
+          "confidence": "high",
+          "status_date_precision": "year",
+          "record_key": "link:https://doi.org/10.1007/s41999-026-01634-4",
+          "merit": 68,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:2952d4285e369c05:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnFoaVJvRGowc0YwVHRUamIyOU9ndGFhRllSSGVRcTVsX0pyY2o3ZnNYVnBsTjFxeDRkSnBqc04xcmpmb0xOZzNlYkliNmlLQW9wR2NVRDRlbFFydkluY3FPRExhOWUtUVAxMWZVc25ycXRqNmQ5V1NTWFVDOWYzV1QtSVVoNVM2VnR0MkFvS21wWmJGZXA3M3FMZVJ6aWRKbGlMa1RsNklvUWRYYWlTRXFTR04xR0h6UXVqeUFR?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "f035f435",
+      "identity_hash": "cac5b30cf8925d61",
+      "reader_title": "Futures for research: European paths forward",
+      "reader_what": "Commission announces a 3 December 2026 event on European research futures and two studies.",
+      "reader_more": "Official event description.",
+      "deep_analysis": {
+        "work_kind": "event notice",
+        "research_question": "",
+        "main_finding": "Commission announces a 3 December 2026 event on European research futures and two studies.",
+        "method_or_basis": "Official event description.",
+        "qualification": "Event has not yet occurred as of 30 November; study findings not established by this notice.",
+        "radar_relevance": "Track actual studies separately.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnFoaVJvRGowc0YwVHRUamIyOU9ndGFhRllSSGVRcTVsX0pyY2o3ZnNYVnBsTjFxeDRkSnBqc04xcmpmb0xOZzNlYkliNmlLQW9wR2NVRDRlbFFydkluY3FPRExhOWUtUVAxMWZVc25ycXRqNmQ5V1NTWFVDOWYzV1QtSVVoNVM2VnR0MkFvS21wWmJGZXA3M3FMZVJ6aWRKbGlMa1RsNklvUWRYYWlTRXFTR04xR0h6UXVqeUFR?oc=5 — Supplied route checked; see recovered source"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://research-and-innovation.ec.europa.eu/events/upcoming-events/futures-research-european-paths-forward-2026-12-03_en?prefLang=bg — Matching original or primary evidence retrieved"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://research-and-innovation.ec.europa.eu/events/upcoming-events/futures-research-european-paths-forward-2026-12-03_en?prefLang=bg",
+            "title": "Futures for research: European paths forward",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Event has not yet occurred as of 30 November; study findings not established by this notice."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Future presentation announcement; no results released in the event notice."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "4da70a9c",
+      "identity_hash": "3ec42174c05e0a8a",
+      "reader_title": "Priorities for Equitable Digital Sovereignty",
+      "reader_what": "Authors contrast European and Global South digital sovereignty approaches and propose equitable cooperation around infrastructure, talent and standards.",
+      "reader_more": "Comparative conceptual primer with proposed cooperation agenda.",
+      "deep_analysis": {
+        "work_kind": "policy primer",
+        "research_question": "",
+        "main_finding": "Authors contrast European and Global South digital sovereignty approaches and propose equitable cooperation around infrastructure, talent and standards.",
+        "method_or_basis": "Comparative conceptual primer with proposed cooperation agenda.",
+        "qualification": "Recommendations, not implemented partnerships; supplied excerpt does not contain full roadmap.",
+        "radar_relevance": "Relevant to strategic international technology cooperation.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf",
+            "title": "Priorities for Equitable Digital Sovereignty",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Recommendations, not implemented partnerships; supplied excerpt does not contain full roadmap."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_OR_RELEVANCE_REVIEW",
+        "reason": "Relevant strategic analysis but primer is primarily normative; evidence for implementation and roadmap details not fully available."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:13Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Nighat, Astha Kapoor and Kunal Raj Barua",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-08",
+          "status_date_precision": "month",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Recommendations, not implemented partnerships; supplied excerpt does not contain full roadmap.",
+          "text": "The primer advocates targeted EU–Global South partnerships around digital infrastructure, talent and standards.",
+          "confidence": "medium",
+          "record_key": "link:https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf",
+          "merit": 70,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:3ec42174c05e0a8a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://eua.eu/publications/conference-papers/how-to-make-quality-assurance-processes-more-meaningful-to-teaching-staff-a-proposal-from-the-field-of-music.html": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "4d709ef3",
+      "identity_hash": "eec3f971a0a91c93",
+      "reader_title": "Designed for Whom? Accreditation Criteria and UAS Doctoral Education in European Binary Systems",
+      "reader_what": "Accreditation frameworks in binary higher education systems may not align with the distinct characteristics of applied-university doctoral education.",
+      "reader_why": "Identifies governance barriers for applied research institutions.",
+      "reader_more": "Comparative analysis of 25 policy and accreditation documents across Germany, Netherlands and Portugal.",
+      "deep_analysis": {
+        "work_kind": "conference paper",
+        "research_question": "",
+        "main_finding": "Accreditation frameworks in binary higher education systems may not align with the distinct characteristics of applied-university doctoral education.",
+        "method_or_basis": "Comparative analysis of 25 policy and accreditation documents across Germany, Netherlands and Portugal.",
+        "qualification": "Conference paper; document analysis not an outcome evaluation.",
+        "radar_relevance": "Identifies governance barriers for applied research institutions.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://eua.eu/publications/conference-papers/how-to-make-quality-assurance-processes-more-meaningful-to-teaching-staff-a-proposal-from-the-field-of-music.html — Supplied slug concerns a different music quality assurance paper; package had no body"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://eua.eu/images/publications/Conference_papers/EQAF_2026/papers/P20_Krappe_Gille.pdf — Exact conference PDF matched authors and title"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://eua.eu/images/publications/Conference_papers/EQAF_2026/papers/P20_Krappe_Gille.pdf",
+            "title": "Designed for Whom? Accreditation Criteria and UAS Doctoral Education in European Binary Systems",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Conference paper; document analysis not an outcome evaluation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Comparative research on doctoral accreditation and applied-university research governance."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:13Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Johanna Krappe and Michael Gille",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-11",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Conference paper; document analysis not an outcome evaluation.",
+          "text": "Doctoral accreditation requirements may be misaligned with applied-university doctoral education.",
+          "confidence": "high",
+          "status_date_precision": "month",
+          "record_key": "link:https://eua.eu/publications/conference-papers/how-to-make-quality-assurance-processes-more-meaningful-to-teaching-staff-a-proposal-from-the-field-of-music.html",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:eec3f971a0a91c93:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.48550/arxiv.2606.06330": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "11091f78",
+      "identity_hash": "fe543a3381e5acf9",
+      "reader_title": "Evolution of bilateral and multilateral collaboration of EU-14 countries across disciplines, 2010-2024",
+      "reader_what": "Multilateral collaboration rates increased across six disciplines; medicine had the largest rise and physics and astronomy the highest overall rates.",
+      "reader_why": "Discipline-specific evidence on international research integration.",
+      "reader_more": "OpenAlex data for nine EU-14 states across six disciplines, 2010–2024.",
+      "deep_analysis": {
+        "work_kind": "bibliometric preprint",
+        "research_question": "",
+        "main_finding": "Multilateral collaboration rates increased across six disciplines; medicine had the largest rise and physics and astronomy the highest overall rates.",
+        "method_or_basis": "OpenAlex data for nine EU-14 states across six disciplines, 2010–2024.",
+        "qualification": "Preprint; nine countries only, not all EU-14; observational trends.",
+        "radar_relevance": "Discipline-specific evidence on international research integration.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.48550/arxiv.2606.06330 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://arxiv.org/pdf/2606.06330 — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://arxiv.org/pdf/2606.06330",
+            "title": "Evolution of bilateral and multilateral collaboration of EU-14 countries across disciplines, 2010-2024",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Preprint; nine countries only, not all EU-14; observational trends."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Distinct disciplinary study of EU-14 scientific collaboration; not duplicate of job 22."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:14Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "research.collaboration",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Myroslava Hladchenko",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-06",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Preprint; nine countries only, not all EU-14; observational trends.",
+          "text": "Multilateral collaboration increased across six disciplines for the nine EU-14 countries studied.",
+          "confidence": "high",
+          "status_date_precision": "month",
+          "record_key": "link:https://doi.org/10.48550/arxiv.2606.06330",
+          "merit": 60,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:fe543a3381e5acf9:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:7bfbe6c9679dcef4": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "93066236",
+      "identity_hash": "b1dc5dd75301ccee",
+      "reader_title": "AI Governance Capacity in Public Administration: A Comparative Analysis of the EU and Türkiye",
+      "reader_what": "EU risk-based AI governance differs from fragmented Turkish public-sector arrangements.",
+      "reader_more": "Institutional-legal comparison using administrative capacity framework.",
+      "deep_analysis": {
+        "work_kind": "comparative institutional study",
+        "research_question": "",
+        "main_finding": "EU risk-based AI governance differs from fragmented Turkish public-sector arrangements.",
+        "method_or_basis": "Institutional-legal comparison using administrative capacity framework.",
+        "qualification": "Focus is public-service oversight, not research or innovation capacity.",
+        "radar_relevance": "General regulatory context rather than admissible R&I evidence.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.4018/ijpada.406076 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7147284924.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W7147284924.pdf",
+            "title": "AI Governance Capacity in Public Administration: A Comparative Analysis of the EU and Türkiye",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Focus is public-service oversight, not research or innovation capacity."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Public administration AI oversight comparison; research and innovation governance not central."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:14Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:15ea2d25c0168813": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "B",
+      "corpus_scope": "historical",
+      "source_hash": "fd4959fc",
+      "identity_hash": "cefd79eb6ccdbb67",
+      "reader_title": "AI & The Oracle: Future Interfacing Technical Objects and the Reflexive Practitioner in Futures Studies",
+      "reader_what": "Authors propose reflexive human mediation and provocative prototypes rather than treating AI as an oracle.",
+      "reader_why": "Reusable methodological lens for participatory futures practice.",
+      "reader_more": "Media archaeology, technical-object theory and Ethnographic Experiential Futures framework.",
+      "deep_analysis": {
+        "work_kind": "conceptual methodology",
+        "research_question": "",
+        "main_finding": "Authors propose reflexive human mediation and provocative prototypes rather than treating AI as an oracle.",
+        "method_or_basis": "Media archaeology, technical-object theory and Ethnographic Experiential Futures framework.",
+        "qualification": "Conceptual argument, not validated predictive performance or empirical benchmark.",
+        "radar_relevance": "Reusable methodological lens for participatory futures practice.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.1177/19467567261428539 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7134946210.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W7134946210.pdf",
+            "title": "AI & The Oracle: Future Interfacing Technical Objects and the Reflexive Practitioner in Futures Studies",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Conceptual argument, not validated predictive performance or empirical benchmark."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_SUBSTANTIVE_EU_RI",
+        "reason": "Explicit methodological proposal for reflexive participatory AI use in foresight."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:15Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "methods.foresight",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Welisch and Basra",
+            "class": "university_group"
+          },
+          "mechanism": "proposes",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026",
+          "scope": {
+            "level": "external",
+            "countries": [
+              "GB"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "Conceptual argument, not validated predictive performance or empirical benchmark.",
+          "text": "A reflexive, participatory approach to AI-mediated futures practice is proposed.",
+          "confidence": "medium",
+          "status_date_precision": "year",
+          "attributes": {
+            "world_reasoning": false
+          },
+          "record_key": "historical:id:15ea2d25c0168813",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:cefd79eb6ccdbb67:1"
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:efaaff0e767896c4": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "9c3160cb",
+      "identity_hash": "240bd75b1c52746a",
+      "reader_title": "Digital sovereignty metrics",
+      "reader_what": "JRC develops a multilayer approach to assessing digital sovereignty rather than a single indicator.",
+      "reader_why": "Relevant to monitoring European strategic technology dependencies.",
+      "reader_more": "Official report with layered indicator framework.",
+      "deep_analysis": {
+        "work_kind": "policy research report",
+        "research_question": "",
+        "main_finding": "JRC develops a multilayer approach to assessing digital sovereignty rather than a single indicator.",
+        "method_or_basis": "Official report with layered indicator framework.",
+        "qualification": "Framework and available measurements do not establish sovereign capability by themselves.",
+        "radar_relevance": "Relevant to monitoring European strategic technology dependencies.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148221 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC148221/JRC148221_01.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC148221/JRC148221_01.pdf",
+            "title": "Digital sovereignty metrics",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Framework and available measurements do not establish sovereign capability by themselves."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Official JRC framework for evaluating digital sovereignty across multiple layers."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:15Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Framework and available measurements do not establish sovereign capability by themselves.",
+          "text": "JRC provides a multilayer framework to assess digital sovereignty.",
+          "confidence": "high",
+          "status_date_precision": "year",
+          "record_key": "historical:id:efaaff0e767896c4",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:240bd75b1c52746a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:1e996b7a54a8604b": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "d59f25f7",
+      "identity_hash": "f2200123dec77456",
+      "reader_title": "Entrepreneurship and artificial intelligence: a bibliometric analysis",
+      "reader_what": "270 Web of Science records from 1987–2024 map changing AI and entrepreneurship research themes.",
+      "reader_more": "SciMAT descriptive science mapping.",
+      "deep_analysis": {
+        "work_kind": "bibliometric study",
+        "research_question": "",
+        "main_finding": "270 Web of Science records from 1987–2024 map changing AI and entrepreneurship research themes.",
+        "method_or_basis": "SciMAT descriptive science mapping.",
+        "qualification": "Global topic trends, not evidence of European system performance.",
+        "radar_relevance": "Outside substantive EU R&I or method novelty criteria.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.1007/s10961-024-10165-8 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W4405231141.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W4405231141.pdf",
+            "title": "Entrepreneurship and artificial intelligence: a bibliometric analysis",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Global topic trends, not evidence of European system performance."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Global thematic bibliometric mapping without a specific EU innovation-system diagnosis or novel reusable method."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:16Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:3a4a4547076ef2e0": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "36de1777",
+      "identity_hash": "421421607429cd35",
+      "reader_title": "Policy support to commercialisation and Europe's 'commercialisation gap'",
+      "reader_what": "Nine cases identify targeted design, financial and complementary support, coverage of innovation stages, cumulative advantage and policy learning.",
+      "reader_why": "Direct historical evidence on commercialization policy mechanisms.",
+      "reader_more": "Five European and four non-European commercialization policy instruments.",
+      "deep_analysis": {
+        "work_kind": "comparative policy study",
+        "research_question": "",
+        "main_finding": "Nine cases identify targeted design, financial and complementary support, coverage of innovation stages, cumulative advantage and policy learning.",
+        "method_or_basis": "Five European and four non-European commercialization policy instruments.",
+        "qualification": "Selected successful cases; cannot establish general causal effectiveness.",
+        "radar_relevance": "Direct historical evidence on commercialization policy mechanisms.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "package_text_examined",
+            "note": "https://doi.org/10.1504/ijttc.2015.075835 — Matching primary-source excerpt in package inspected; live supplied URL not confirmed by this step"
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W2321354187.pdf — Matched primary excerpt from supplied package and bibliographic identity"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W2321354187.pdf",
+            "title": "Policy support to commercialisation and Europe's 'commercialisation gap'",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Selected successful cases; cannot establish general causal effectiveness."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Comparative innovation policy case studies directly address European commercialization gap."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:16Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e",
+      "claims": [
+        {
+          "object": "research.knowledge_transfer",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Andrea Szalavetz",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2015",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Selected successful cases; cannot establish general causal effectiveness.",
+          "text": "Comparative cases identify design features of successful commercialization instruments.",
+          "confidence": "high",
+          "status_date_precision": "year",
+          "record_key": "historical:id:3a4a4547076ef2e0",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:421421607429cd35:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:0c34ae5b07c9c9ad": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "cf56ae10",
+      "identity_hash": "3c1a5242ce41ca7b",
+      "reader_title": "Chinese investment and European technology policy",
+      "reader_what": "The authors advocate security-focused screening while preserving openness to foreign investment and technology exchange.",
+      "reader_why": "Acquisition screening can affect access to technology but does not prevent other transfer routes.",
+      "reader_more": "The 2018 analysis examines Chinese acquisitions and proposed EU screening policy. It argues that Europe should sustain its attractiveness for research and innovation instead of trying to prevent all technology transfer. The proposals and data describe the situation at the time.",
+      "deep_analysis": {
+        "work_kind": "historical policy analysis",
+        "research_question": "",
+        "main_finding": "Chinese FDI concentrated on acquisitions and strategic sectors; authors advocate narrow security screening rather than blanket technology-transfer restrictions.",
+        "method_or_basis": "Transaction-based FDI data, policy documents and analysis of screening and investment agreement proposals.",
+        "qualification": "Historical policy argument and descriptive investment evidence; not proof of screening effects or present conditions.",
+        "radar_relevance": "Historical precedent for European strategic investment, technology transfer and openness trade-offs.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf — Opened full CESifo Forum PDF and inspected technology-transfer and FDI policy sections"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf",
+            "title": "Chinese Direct Investment in Europe – Challenges for EU FDI Policy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher PDF title, authors, issue and December 2018 date confirmed; Kiel Institute listing independently corroborates identity."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1: historical analysis of technology-related foreign acquisitions and EU screening, with explicit implications for European innovation and technology transfer."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:17Z",
+      "deep_scan_package_id": "worker-b-20261130T112541Z-98e5fbde1875",
+      "claims": [
+        {
+          "object": "finance.strategic_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Frank Bickenbach and Wan-Hsin Liu",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2018-12",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Historical policy argument and descriptive investment evidence; not proof of screening effects or present conditions.",
+          "text": "The authors advocate restricting inward-investment screening to credible security and public-order threats.",
+          "confidence": "high",
+          "status_date_precision": "month",
+          "record_key": "historical:id:0c34ae5b07c9c9ad",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:3c1a5242ce41ca7b:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:01ddb8edf0dc57df": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "B",
+      "corpus_scope": "historical",
+      "source_hash": "3664243f",
+      "identity_hash": "5710f94e554465e1",
+      "reader_title": "Lightweight weak-signal scanning for organisations",
+      "reader_what": "A small experiment adapts weak-signal scanning to routine organisational reflection.",
+      "reader_why": "Routine reflection may help organisations notice changes outside their normal information sources.",
+      "reader_more": "The authors combine brainstorming, peripheral sources and thematic discussion. They argue the exercise can challenge assumptions even if identified events never occur. Their findings do not establish predictive accuracy or organisational impact.",
+      "deep_analysis": {
+        "work_kind": "exploratory methodological study",
+        "research_question": "",
+        "main_finding": "A lightweight scanning and reflection process may broaden organisational futures thinking without a resource-intensive foresight exercise.",
+        "method_or_basis": "Small experiment combining issue brainstorming, peripheral media scanning, clustering and interpretation; reflective evaluation against literature.",
+        "qualification": "Small exploratory study; no systematic validation, limited evidence of genuine wild-card detection, no measured organisational outcomes.",
+        "radar_relevance": "Historical methods-library contribution; adapted process and lessons are transferable, not evidence about the European R&I system.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1007/s40309-017-0111-y — Direct DOI route inaccessible; publisher full text recovered by title."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://link.springer.com/article/10.1007/s40309-017-0111-y — Publisher article including approach, limitations and recommendations"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://link.springer.com/article/10.1007/s40309-017-0111-y",
+            "title": "Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities",
+            "evidence_used": true
+          },
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W2621321431.pdf",
+            "title": "Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher confirms Takala and Heino, 4 June 2017, European Journal of Futures Research, volume 5 article 4."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_REUSABLE_METHOD",
+        "reason": "A transferable lightweight adaptation of weak-signal and wild-card scanning is explicitly designed and evaluated for routine organisational practice."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-11-30T12:00:18Z",
+      "deep_scan_package_id": "worker-b-20261130T112541Z-98e5fbde1875",
+      "claims": [
+        {
+          "object": "methods.horizon_scanning",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Annina Takala and Ossi Heino",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2017-06-04",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Small exploratory study; no systematic validation, limited evidence of genuine wild-card detection, no measured organisational outcomes.",
+          "text": "The study evaluates a lightweight weak-signal and wild-card scanning process intended for routine organisational use.",
+          "confidence": "medium",
+          "attributes": {
+            "world_reasoning": false
+          },
+          "record_key": "historical:id:01ddb8edf0dc57df",
+          "merit": 69,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:5710f94e554465e1:1"
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-11-28T11:11:44Z"
+  "claims_updated_at": "2026-11-30T12:00:18Z"
 }

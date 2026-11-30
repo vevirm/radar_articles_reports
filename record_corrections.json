@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "radar-record-corrections-v1",
-  "updated_at": "2026-11-28T11:11:44Z",
+  "updated_at": "2026-11-30T12:00:18Z",
   "records": {
     "link:https://doi.org/10.55186/25876740_2026_69_3_373": {
       "fields": {
@@ -19091,6 +19091,53 @@
       ],
       "updated_at": "2026-11-28T11:11:37Z",
       "deep_scan_package_id": "worker-a-20261128T101101Z-f977e3398364"
+    },
+    "link:https://news.google.com/rss/articles/CBMie0FVX3lxTE53NjRVRkpOZjNzaURucU1sZ01Fc2pJM1Y2Sy1ReGVLbVo1TW1ZVENPNmhKRm15TDdLT3ZsQ0g4cFpXSFFqSm44OWRMUFZPNk1OMHFPWll1cnYzVjlqZVVfWU42dFVVMHpmbEs0X3RCSlpqajBuY0ladzFzMA?oc=5": {
+      "fields": {
+        "title": "AI risks and minors’ safety – Promoting accountable AI for minors"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "Official Council document 16412/26 supplies the actual subject line.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://data.consilium.europa.eu/doc/document/ST-16412-2026-INIT/en/pdf"
+      ],
+      "updated_at": "2026-11-30T12:00:12Z",
+      "deep_scan_package_id": "worker-a-20261130T112526Z-128d56af6a4e"
+    },
+    "historical:id:0c34ae5b07c9c9ad": {
+      "fields": {
+        "source": "CESifo Forum",
+        "date": "2018-12"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "Publisher PDF identifies volume 19, issue 4, December 2018; January 1 is unsupported.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "historical",
+      "evidence": [
+        "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf"
+      ],
+      "updated_at": "2026-11-30T12:00:17Z",
+      "deep_scan_package_id": "worker-b-20261130T112541Z-98e5fbde1875"
+    },
+    "historical:id:01ddb8edf0dc57df": {
+      "fields": {
+        "source": "European Journal of Futures Research"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "The Springer publisher and matching PDF identify the actual journal, not Futures.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "historical",
+      "evidence": [
+        "https://link.springer.com/article/10.1007/s40309-017-0111-y",
+        "https://content.openalex.org/works/W2621321431.pdf"
+      ],
+      "updated_at": "2026-11-30T12:00:18Z",
+      "deep_scan_package_id": "worker-b-20261130T112541Z-98e5fbde1875"
     }
   }
 }
