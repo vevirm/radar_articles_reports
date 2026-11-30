@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4293** (Main **2308** + Historical **1985**)
-- Automatic queue still needing V2 verification: **56** (Main **12** + Historical **44**)
-- Currently assigned to workers: **56** (Main **12** + Historical **44**)
+- Automatic queue still needing V2 verification: **70** (Main **22** + Historical **48**)
+- Currently assigned to workers: **70** (Main **22** + Historical **48**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **49**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,20 +16,20 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261129T115444Z-d6f931a63b41`
-- Assigned unresolved records: **19**
-  1. `link:https://doi.org/10.1093/astrogeo/atag065` — From resilience to renewal: Ukrainian astronomy in the European Research Area — recovery attempt 2/3
-  2. `link:https://news.google.com/rss/articles/CBMisgFBVV95cUxQZElrYVNyeHFFcEJzczZwWTJHNWJlTjVzTjluZldaU0liWFkwMF83WkZ3dDhBR2N0Y1hLQUFGX1o2V3ZWNnlKYksxQ2p5UEl0bnM0VWZqUU1PbVJ0RC0xbW9qd0Q1a2NRUi1YanFZRjJSOVpQOEhObks5YUp1VV80d0tVOUNtajdaeTdwSXRqS1dfb2pCX2JWWEdROE51d0NSODkyeU9qR3VkUU90Nk9Gd29B?oc=5` — AI Boom Hands Lifeline to German Industry Rocked by Car Slump — recovery attempt 2/3
-  3. `link:https://news.google.com/rss/articles/CBMie0FVX3lxTE53NjRVRkpOZjNzaURucU1sZ01Fc2pJM1Y2Sy1ReGVLbVo1TW1ZVENPNmhKRm15TDdLT3ZsQ0g4cFpXSFFqSm44OWRMUFZPNk1OMHFPWll1cnYzVjlqZVVfWU42dFVVMHpmbEs0X3RCSlpqajBuY0ladzFzMA?oc=5` — 16412/26 1 TREE.2.B Council of the European Union The digital space has reached a central role in minors’ daily life, offerin - data.consilium.europa.eu — recovery attempt 2/3
-  4. `link:https://doi.org/10.1007/s41999-026-01634-4` — Understanding the impact of the European Academy of Medicine of Ageing as it enters its 31st year: a survey study
-  5. `link:https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnFoaVJvRGowc0YwVHRUamIyOU9ndGFhRllSSGVRcTVsX0pyY2o3ZnNYVnBsTjFxeDRkSnBqc04xcmpmb0xOZzNlYkliNmlLQW9wR2NVRDRlbFFydkluY3FPRExhOWUtUVAxMWZVc25ycXRqNmQ5V1NTWFVDOWYzV1QtSVVoNVM2VnR0MkFvS21wWmJGZXA3M3FMZVJ6aWRKbGlMa1RsNklvUWRYYWlTRXFTR04xR0h6UXVqeUFR?oc=5` — Futures for research: European paths forward
-  6. `link:https://www.bertelsmann-stiftung.de/fileadmin/files/user_upload/EZ_Priorities_for_Equitable_Digital_Sovereignty.pdf` — Priorities for Equitable Digital Sovereignty
-  7. `link:https://doi.org/10.48550/arxiv.2606.06336` — Bilateral and multilateral international scientific collaboration of EU member states: OpenAlex vs Scopus (2000-2024)
-  8. `link:https://eua.eu/publications/conference-papers/how-to-make-quality-assurance-processes-more-meaningful-to-teaching-staff-a-proposal-from-the-field-of-music.html` — Designed for Whom? Accreditation Criteria and UAS Doctoral Education in European Binary Systems
-  - … plus 11 more in the package manifest
+- Current package: `worker-a-20261130T112526Z-128d56af6a4e`
+- Assigned unresolved records: **33**
+  1. `link:https://doi.org/10.1186/s13244-026-02466-3` — Scientific productivity of the Eastern European countries in imaging
+  2. `link:https://doi.org/10.1016/j.nucengdes.2026.115306` — Euler–Euler simulation of flow-induced vibrations of an obstacle in two-phase pipe flow
+  3. `link:https://doi.org/10.1093/pnasnexus/pgag140` — Platform science and the fragmentation of global scientific cooperation
+  4. `link:https://op.europa.eu/en/related-publications` — Related publications - Publications Office of the EU
+  5. `link:https://doi.org/10.1109/mc.2026.3727745` — The Application-Driven Paradigm: A Strategic Framework for European Cyber–Physical Systems Autonomy
+  6. `link:https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZOFptWlNhUHRrLXlnc01QeVVXM2VMNUxrZFRRcnZRcjBPZkEzcFlfXzJOUnA4VDdoOUVFMVBzVTkzSXQwQWtISmNSYWd0S2Q5TmQ4Y1JMTXc0Y2pValRN?oc=5` — Biosecurity and health management in outdoor poultry systems across six European countries: an expert-based SWOT analysis
+  7. `link:https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzAteWFYb1BpODBZcWViSjA3T3pKSUtScFdSZTVjVlhlbzIzRTl0ZXA0eEh1ZGlQZFpHZHpWZDFRaHZvZERxeDRTelhESk1RNjJ4M2FrdDNxNG1Mb0NNVW9lMDhOdFNpNWxISnZ6ZkFvbkNkNjhpbFV5THlhemZha1V4cGZaRXhSOXBMZE55RW5PaXhtZkZSTm44aXVzRWNud0dlVkpzQ1c5UEJ1WDZJaDdtQWxQX01D?oc=5` — German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say
+  8. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDQ4X0pmOGRVQXg1cGxQMTc3NlVVVVo4aDJGQ1VXVzEzandjb25kV3BFNjNZa3IyWEZuYlItTEllRDhEM0lreXdma2ZGWVA4SlNvbjNXX1p1Qm5lSmkzZmpEd0dnZkJfNm5GbzdNYkMyUndfVnF4WFNYc2hTdWFyYXN5SzdsT0hIb1prNHNWbUxVNG91UzhvZG5vREo2MGs?oc=5` — Google halts Belgian data center construction amid permit dispute
+  - … plus 25 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261129T115454Z-98e5fbde1875`
+- Current package: `worker-b-20261130T112541Z-98e5fbde1875`
 - Assigned unresolved records: **2**
   1. `historical:id:0c34ae5b07c9c9ad` — Chinese Direct Investment in Europe – Challenges for EU FDI Policy
   2. `historical:id:01ddb8edf0dc57df` — Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities
