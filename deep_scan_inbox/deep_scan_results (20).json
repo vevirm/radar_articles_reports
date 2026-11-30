@@ -1,0 +1,181 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261130T112541Z-98e5fbde1875",
+  "results": [
+    {
+      "record_key": "historical:id:0c34ae5b07c9c9ad",
+      "source_hash": "cf56ae10",
+      "identity_hash": "3c1a5242ce41ca7b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf — Opened full CESifo Forum PDF and inspected technology-transfer and FDI policy sections"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ifo.de/DocDL/CESifo%20Forum-2018-4-bickenbach-liu-chinese-FDI-december.pdf",
+            "title": "Chinese Direct Investment in Europe – Challenges for EU FDI Policy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher PDF title, authors, issue and December 2018 date confirmed; Kiel Institute listing independently corroborates identity."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1: historical analysis of technology-related foreign acquisitions and EU screening, with explicit implications for European innovation and technology transfer."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "CESifo Forum",
+          "date": "2018-12"
+        },
+        "unset": [],
+        "reason": "Publisher PDF identifies volume 19, issue 4, December 2018; January 1 is unsupported."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Chinese investment and European technology policy",
+      "reader_what": "The authors advocate security-focused screening while preserving openness to foreign investment and technology exchange.",
+      "reader_why": "Acquisition screening can affect access to technology but does not prevent other transfer routes.",
+      "reader_more": "The 2018 analysis examines Chinese acquisitions and proposed EU screening policy. It argues that Europe should sustain its attractiveness for research and innovation instead of trying to prevent all technology transfer. The proposals and data describe the situation at the time.",
+      "deep_analysis": {
+        "work_kind": "historical policy analysis",
+        "research_question": "",
+        "main_finding": "Chinese FDI concentrated on acquisitions and strategic sectors; authors advocate narrow security screening rather than blanket technology-transfer restrictions.",
+        "method_or_basis": "Transaction-based FDI data, policy documents and analysis of screening and investment agreement proposals.",
+        "qualification": "Historical policy argument and descriptive investment evidence; not proof of screening effects or present conditions.",
+        "radar_relevance": "Historical precedent for European strategic investment, technology transfer and openness trade-offs.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.strategic_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Frank Bickenbach and Wan-Hsin Liu",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2018-12",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Historical policy argument and descriptive investment evidence; not proof of screening effects or present conditions.",
+          "text": "The authors advocate restricting inward-investment screening to credible security and public-order threats.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:01ddb8edf0dc57df",
+      "source_hash": "3664243f",
+      "identity_hash": "5710f94e554465e1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1007/s40309-017-0111-y — Direct DOI route inaccessible; publisher full text recovered by title."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://link.springer.com/article/10.1007/s40309-017-0111-y — Publisher article including approach, limitations and recommendations"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://link.springer.com/article/10.1007/s40309-017-0111-y",
+            "title": "Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities",
+            "evidence_used": true
+          },
+          {
+            "kind": "package_primary_excerpt",
+            "url": "https://content.openalex.org/works/W2621321431.pdf",
+            "title": "Weak signals and wild cards in water and sanitation services – exploring an approach for water utilities",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher confirms Takala and Heino, 4 June 2017, European Journal of Futures Research, volume 5 article 4."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_REUSABLE_METHOD",
+        "reason": "A transferable lightweight adaptation of weak-signal and wild-card scanning is explicitly designed and evaluated for routine organisational practice."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "European Journal of Futures Research"
+        },
+        "unset": [],
+        "reason": "The Springer publisher and matching PDF identify the actual journal, not Futures."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Lightweight weak-signal scanning for organisations",
+      "reader_what": "A small experiment adapts weak-signal scanning to routine organisational reflection.",
+      "reader_why": "Routine reflection may help organisations notice changes outside their normal information sources.",
+      "reader_more": "The authors combine brainstorming, peripheral sources and thematic discussion. They argue the exercise can challenge assumptions even if identified events never occur. Their findings do not establish predictive accuracy or organisational impact.",
+      "deep_analysis": {
+        "work_kind": "exploratory methodological study",
+        "research_question": "",
+        "main_finding": "A lightweight scanning and reflection process may broaden organisational futures thinking without a resource-intensive foresight exercise.",
+        "method_or_basis": "Small experiment combining issue brainstorming, peripheral media scanning, clustering and interpretation; reflective evaluation against literature.",
+        "qualification": "Small exploratory study; no systematic validation, limited evidence of genuine wild-card detection, no measured organisational outcomes.",
+        "radar_relevance": "Historical methods-library contribution; adapted process and lessons are transferable, not evidence about the European R&I system.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "methods.horizon_scanning",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Annina Takala and Ossi Heino",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2017-06-04",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Small exploratory study; no systematic validation, limited evidence of genuine wild-card detection, no measured organisational outcomes.",
+          "text": "The study evaluates a lightweight weak-signal and wild-card scanning process intended for routine organisational use.",
+          "confidence": "medium",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    }
+  ]
+}
