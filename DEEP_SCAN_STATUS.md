@@ -6,27 +6,24 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4320** (Main **2324** + Historical **1996**)
-- Automatic queue still needing V2 verification: **69** (Main **29** + Historical **40**)
-- Currently assigned to workers: **69** (Main **29** + Historical **40**)
+- Authoritative V2 verified: **4346** (Main **2346** + Historical **2000**)
+- Automatic queue still needing V2 verification: **41** (Main **5** + Historical **36**)
+- Currently assigned to workers: **41** (Main **5** + Historical **36**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **49**
+- Hands-on verification needed: **51**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261201T091304Z-cc2894ceefd9`
-- Assigned unresolved records: **34**
-  1. `link:https://doi.org/10.2478/ie-2026-0034` — Strategic Approach to Mitigating Europe’s Critical Dependencies: Aligning Economic Security Instruments with the Criticality of Supply Chains
-  2. `link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149165` — Research priorities for the long-term strategic research agenda for biodiversity
-  3. `link:https://doi.org/10.2478/ie-2026-0029` — EU–Mercosur Trade Agreement: From Negotiations to Application
-  4. `link:https://www.ceps.eu/ceps-publications/advancing-europe-geo-economically-both-internally-and-externally/` — Advancing Europe geo-economically, both internally and externally – CEPS
-  5. `link:https://news.google.com/rss/articles/CBMijgFBVV95cUxNcEU0SW5LUVgtWjRNMkFpMFZ1OExTdDBYV09JaFlXeGZnQ1EtZjE4aG5jTnFSTV9XVUJQOGFkenNzb3k2MDd2aXo5aG9VU1A3XzlKSnpxTHJTQ3g1anIxanpTRUxTenQ5Zk1uS0gwR0ZPSmVFWDI3OHE3RHMxSXVISjU3MVRRUkFIM3Z4dWF3?oc=5` — Manifesto on trustworthy AI in healthcare - Shaping Europe’s digital future
-  6. `link:https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOG1xUVN0LWhqZVlwTGpLRjZxeXdGYTdBdzBtd0VhcmVqSFFyczFiZWxKRC03NmhxcVhxaGlaR2c2TEswY2g1NmtsaHFnUFFmTzR0YnBQaUk4RHc2YXAwV0dBTFp6QUpTOEh3cFhfM1F3NTVhZ0dvXzROMTJiNFVTY0FfS3lveEdHTm5YQ2NQVlNfeUJ1YzM3bGM0Mlg4Yk5lM2NSMV9jZ0VOaDVyMldEZXFfdWRVR2VGajZ0aVl4OHNMaC1saUwzN0JxcGtlQ0ha?oc=5` — Data Corner: MSCA Doctoral Networks see another surge in applications
-  7. `link:https://news.google.com/rss/articles/CBMivgFBVV95cUxOb21RZ3dSODRYOXQ1bXVhU2QzZ2FWeExwVmkyU1BfX2lFdjdLOGxqdVhBRWNEajFUNDZ5MU9xT0ZhSEFodk93djdkbGFVcnNHbEsxS1pvYzVkbVctUXRUZWpDV3F0alc5Rml5Mmd0MWdOWF9WdWRuc0ZETnlESDdwMThJbGdCUTZ0RmRteTl0OHNkeFdudlpnbFBMWUlOS1ZCaFVrY0pHbXhFVy14TFlCTXRPVTBIZ0FrSG4tZnF3?oc=5` — Could Europe defend itself from a Russian nuclear satellite?
-  8. `link:https://news.google.com/rss/articles/CBMixwFBVV95cUxOZm5ZRUdrR2prb0drazFVem14NUVzU3l5YVkwUXgwbWRuZldFY09lRHRrOFlGd0JEc0dPUkNyREc4cXMzXzN1MkxTVmxucGhnMnFHYm1xMzMwYjBNa2t1cEFRNUtSbGhsQTg4ak9oUndtZjcwVXgtZy1veFBlY3JDWDFjSnk3S2JBOWc3T3hrS2pVRVZXVHJOTnRkTUg1MVdMcVpVYk50VW13dmpWQWF5VW5hMElSbHNBb3JmQjFUd19Bb0FZc0Nr?oc=5` — Should Horizon Europe invest more in knowledge translation?
-  - … plus 26 more in the package manifest
+- Current package: `worker-a-20261201T125321Z-54e708cdeb65`
+- Assigned unresolved records: **6**
+  1. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJvdEtJWWVteGxuTTNISVUwdkhIbXduVGdoVWRqMllPUXIxZkpFeDZFR3FhYmVreUU3UGtHLTdya0hmUEtmbld6U1BRbG10dTNFQ3FvSFlIbWJlNEk4cXNjR1J3dUNOVVZrVkVZS0U3SUk2ZVl1ZHZQN0dZYVpCRzZlSWZFOXJKdXFuNVhVS04xYWl4aGJF?oc=5` — World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares — recovery attempt 3/3
+  2. `link:https://doi.org/10.1109/mc.2026.3727745` — The Application-Driven Paradigm: A Strategic Framework for European Cyber–Physical Systems Autonomy — recovery attempt 3/3
+  3. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXVnVTBINGF3ajlNdVhHTFphSDdLVVdQNkhlV1JMbGNmM0ViNHZ2ODE2aTh3TFE4N3lZN3RIM2liT2J0S3BTOVNFZl8xcXF3SG85bXBMRXl2dThCa2Qtbk5pQnlJcHlodFFkM1ZyLTJIWXRpTDZQVFg4dG9CQnZvRDN6ejBxUXZPektLdU5yUHZFblZIazQyRHdOd0JuTlNBaUdBWWE4SnVoZ1RWTDI0N01fUVo?oc=5` — Europe has 12-18 months to catch up with US and China in AI race, says EU envoy
+  4. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxQOVBVdHBEb1g4c3lBT1E2U1daWGliYm5xVzNzUmZWRm9aYVRYZVJLQWhUSC1HeGl3MllFbm45bFVybkYyZUZDUWpDQUdKbnhhaEdKSTBTbW9DS01GbGFaeWQzWUJLeU53bk5VUnlhTVFoQkgyUzQtVXlNelZoajlIY0ZGbGJJX1FMX3R0dkY0UUhCUXprWWtv?oc=5` — EU could act on quantum takeovers, Virkkunen says
+  5. `link:https://news.google.com/rss/articles/CBMirgFBVV95cUxOd19tZEEzWWp0WHVXandvRmhuR2syWTU5cHQ0bmtnSGJwUzY5Z2tPU0FIS1NEOGR2LUZmWUl3OExWV1JrUmFxWGtpYi1rZHQwMnlPWWUzaHZWeVVJb0VXckFiZ1p0LUcwSHBGOUNIRjkyY3BsVGtQVHRmeHNGWEsybTNqUEZ2cnJFOEZ0ZDMwclNvdm82RTN6TkhuTzU3TEVxdGVIWTF5X0RWc3p0X1E?oc=5` — Commission marks more than 20 investments to boost semiconductor supply - Shaping Europe’s digital future
+  6. `historical:id:453b8a39fa9725ae` — Advanced materials to reduce critical raw material dependencies in European industry
 
 ### Worker B
 - Current package: `worker-b-20261130T112541Z-98e5fbde1875`
@@ -98,3 +95,5 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://www.bruegel.org/sites/default/files/2026-09/PB%2018%202026.pdf` — **How can Europe address its pressing AI compute infrastructure shortfall?** — attempts: 3/3 — Bruegel — 2026-10-27 — Primary Bruegel policy brief and PDF were access-restricted; independent metadata and third-party summaries do not substitute for substantive original full text. — https://www.bruegel.org/sites/default/files/2026-09/PB%2018%202026.pdf
 - `link:https://doi.org/10.1080/09662839.2026.2750174` — **Small states, big tech: exploring small states' role in enacting European digital sovereignty** — attempts: 3/3 — European Security — 2026-11-17 — The three named authors and current journal article are corroborated by an author’s public publication announcement and an earlier preprint, but the original DOI-linked journal full text was inaccessible and the accessible preprint abstract alone does not satisfy the substantive importer evidence standard. Third-attempt hard-final recovery exhausted available primary/publisher and legitimate preprint routes without identifying a readable matching full journal text. — https://doi.org/10.1080/09662839.2026.2750174
 - `link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797052/EPRS_BRI(2026)797052_EN.pdf` — **Quantum act: Competitiveness and sovereignty | Think Tank | European Parliament** — attempts: 3/3 — European Parliament / STOA — 2026-11-20 — Identity verified through independent official listing; substantive document not accessible. — https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797052/EPRS_BRI(2026)797052_EN.pdf
+- `link:https://doi.org/10.1093/astrogeo/atag065` — **From resilience to renewal: Ukrainian astronomy in the European Research Area** — attempts: 3/3 — Astronomy & Geophysics — 2026-11-25 — Publication identity established, but matching substantive primary text could not be recovered; no admission judgment inferred. — https://doi.org/10.1093/astrogeo/atag065
+- `link:https://news.google.com/rss/articles/CBMisgFBVV95cUxQZElrYVNyeHFFcEJzczZwWTJHNWJlTjVzTjluZldaU0liWFkwMF83WkZ3dDhBR2N0Y1hLQUFGX1o2V3ZWNnlKYksxQ2p5UEl0bnM0VWZqUU1PbVJ0RC0xbW9qd0Q1a2NRUi1YanFZRjJSOVpQOEhObks5YUp1VV80d0tVOUNtajdaeTdwSXRqS1dfb2pCX2JWWEdROE51d0NSODkyeU9qR3VkUU90Nk9Gd29B?oc=5` — **AI Boom Hands Lifeline to German Industry Rocked by Car Slump** — attempts: 3/3 — Bloomberg — 2026-11-27T06:28Z — Publication identity established, but matching substantive primary text could not be recovered; no admission judgment inferred. — https://news.google.com/rss/articles/CBMisgFBVV95cUxQZElrYVNyeHFFcEJzczZwWTJHNWJlTjVzTjluZldaU0liWFkwMF83WkZ3dDhBR2N0Y1hLQUFGX1o2V3ZWNnlKYksxQ2p5UEl0bnM0VWZqUU1PbVJ0RC0xbW9qd0Q1a2NRUi1YanFZRjJSOVpQOEhObks5YUp1VV80d0tVOUNtajdaeTdwSXRqS1dfb2pCX2JWWEdROE51d0NSODkyeU9qR3VkUU90Nk9Gd29B?oc=5
