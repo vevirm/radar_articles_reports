@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4346** (Main **2346** + Historical **2000**)
-- Automatic queue still needing V2 verification: **41** (Main **5** + Historical **36**)
-- Currently assigned to workers: **41** (Main **5** + Historical **36**)
+- Automatic queue still needing V2 verification: **56** (Main **19** + Historical **37**)
+- Currently assigned to workers: **56** (Main **19** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **51**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,14 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261201T125321Z-54e708cdeb65`
-- Assigned unresolved records: **6**
-  1. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJvdEtJWWVteGxuTTNISVUwdkhIbXduVGdoVWRqMllPUXIxZkpFeDZFR3FhYmVreUU3UGtHLTdya0hmUEtmbld6U1BRbG10dTNFQ3FvSFlIbWJlNEk4cXNjR1J3dUNOVVZrVkVZS0U3SUk2ZVl1ZHZQN0dZYVpCRzZlSWZFOXJKdXFuNVhVS04xYWl4aGJF?oc=5` — World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares — recovery attempt 3/3
-  2. `link:https://doi.org/10.1109/mc.2026.3727745` — The Application-Driven Paradigm: A Strategic Framework for European Cyber–Physical Systems Autonomy — recovery attempt 3/3
-  3. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXVnVTBINGF3ajlNdVhHTFphSDdLVVdQNkhlV1JMbGNmM0ViNHZ2ODE2aTh3TFE4N3lZN3RIM2liT2J0S3BTOVNFZl8xcXF3SG85bXBMRXl2dThCa2Qtbk5pQnlJcHlodFFkM1ZyLTJIWXRpTDZQVFg4dG9CQnZvRDN6ejBxUXZPektLdU5yUHZFblZIazQyRHdOd0JuTlNBaUdBWWE4SnVoZ1RWTDI0N01fUVo?oc=5` — Europe has 12-18 months to catch up with US and China in AI race, says EU envoy
-  4. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxQOVBVdHBEb1g4c3lBT1E2U1daWGliYm5xVzNzUmZWRm9aYVRYZVJLQWhUSC1HeGl3MllFbm45bFVybkYyZUZDUWpDQUdKbnhhaEdKSTBTbW9DS01GbGFaeWQzWUJLeU53bk5VUnlhTVFoQkgyUzQtVXlNelZoajlIY0ZGbGJJX1FMX3R0dkY0UUhCUXprWWtv?oc=5` — EU could act on quantum takeovers, Virkkunen says
-  5. `link:https://news.google.com/rss/articles/CBMirgFBVV95cUxOd19tZEEzWWp0WHVXandvRmhuR2syWTU5cHQ0bmtnSGJwUzY5Z2tPU0FIS1NEOGR2LUZmWUl3OExWV1JrUmFxWGtpYi1rZHQwMnlPWWUzaHZWeVVJb0VXckFiZ1p0LUcwSHBGOUNIRjkyY3BsVGtQVHRmeHNGWEsybTNqUEZ2cnJFOEZ0ZDMwclNvdm82RTN6TkhuTzU3TEVxdGVIWTF5X0RWc3p0X1E?oc=5` — Commission marks more than 20 investments to boost semiconductor supply - Shaping Europe’s digital future
-  6. `historical:id:453b8a39fa9725ae` — Advanced materials to reduce critical raw material dependencies in European industry
+- Current package: `worker-a-20261202T092955Z-c6e820decbc2`
+- Assigned unresolved records: **21**
+  1. `link:https://doi.org/10.70744/metaror.507.1.rv2` — Review: Development of China’s international research collaboration network (2014–2023) (Round 1 - Review 2)
+  2. `link:https://doi.org/10.48550/arxiv.2606.03362` — Emerging and established topics in drone research: Citation impact and knowledge flows across China, the United States, the EU, Ukraine, and Russia (2020-2025)
+  3. `link:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmFWNjNhajJQSHI0d2lJMUx0SW5PQjduc1dFX0N6bkswd0txdl8zdy1sZzc2MVNlelBWZk90QXJoNkRuaTI3VGJtNGpWN1R2eGNwbEVjelhtbmN1X3B2anRMNG53RUdRVUl2aWZ3Ylh2eTR3SkVlZDdkXy1hN3pLelVhcl9kRi1ISWYzVDFvQUtmeWhpNklnaWVGNnVYUzNScEV6Ry01QldYTk5FdVBxZm9tRU5HVVZjeFRoYUxBSmI?oc=5` — How Europe got derailed by China, as Beijing takes global lead on technology and clean energy
+  4. `link:https://news.google.com/rss/articles/CBMigwJBVV95cUxQS1BDbG00b1hkVXZTMjdxNUV0OXlaUEVEY0xmcDcyZi0xX0hwQzdEb29fOUFPV2l5R296UUNFN09WRzFuejEtTnZwbzljOWVnYXFFQ0lnMHVYYlhFUVk2YWVGRVR3em5IQkowOTI4RG5GSUxRdFViUE82eGdEY3dMNHo2VV95MjI5bDJWTEJzd0FUMVdWUFIzWHBTLXdLdXdVVWxnU09PY0ZyWERMeVpLQmNzYk9OcEE0NTVFOUlDNFQ3THFvd1A0RnBJNDZVT0Q2d3hsZlZ4enlVVFhQUkZiRVhfUHRZcHcwTTNObEh6Y2duc3k3enljOU1FSGFnVldidDE0?oc=5` — Building stronger research and innovation ecosystems: the impact of Widening actions - European Commission
+  5. `link:https://news.google.com/rss/articles/CBMihAJBVV95cUxQNmJsd3FzYy1vSnVsbFd4bjlWM1VhTy1pOF9keHV3b2hLbjgwYkhyY0NRQXpXUHVrRHduUW1abkk1Zll6aXBYVVFrNEhqNnVJME5Gb3VpOGhLeDRzemVIa0tVUllMZENjMEc5RW54Tm95OFlRZmxVa19uZUpFZG9peUNVdFRUMnFIX1NHXzdaMmFPc0VkYkt6cmt3dHRqeUl4SFNBc2NtSTB3eElYZDc4ckxtZnlnLTA0bHBNdWZNTFNXS1hmTEZoXzJ3ejhYRXhyNFdZdzhSMm1RR1lIRWM4YzFGYUV2UW01MVpNeHVWcDFzbHZlRGN4S2dtZTdFRU92R0VqYw?oc=5` — Europe’s Industrial AI Opportunity - Part B
+  6. `link:https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5` — EU ministers call for global AI safety pact after new Anthropic warning
+  7. `link:https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckxXOU5QVTFmal9vb3g3MHIzUWF2M000OFBvdmRfMUF1YXRjZDQtZ3JnOHpLNXY3VXUyLXVtX3hGa2FUUTZJVE9Jb1NkTWF2bVVXODFIdTFfRnRTSlFOOW5RNGhTczhlc0pzTjd4QlVjYzc3SVlKTWh0S2lWeDNMaUFGLTlJcnVfV3RvbWxSZWdqeWtGWE5jQmhpLW9GbzQtNTZ2YVN4TlcyaHhjZ0haNnpuTnpWYjZ1Zk5JU1BxZGl2U244SDdWWXc2d2ZTUFRnS3MwaEIxLTR0YjcxWFgtUHdYTklvSTIxUGJUOTVEWnc?oc=5` — Mobile satellite services: Council position further strengthens EU connectivity and security - Council, European Union
+  8. `link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbUJfTjFNUnhjTVZ4blRtVC1JeWEtMEd0bHZuaW9RZUZMS1RtZ2JfS3k1blFSTHRabGZKMzdyYTI3S3FNbnBXMEwyMDRWSzhVWUVhUi0ycmNGdFNISDJhaUpVVWJlUnowT0poSWdGSVdkcE9xc3pvcW05THBqZ1V1NWJWUVY4a2ZKeExyQ1Y5czZkTmE4eC1UVU1rcVA4enVGQzNRT0t2QS0?oc=5` — Video. Google stops work on Belgian AI data centre amid permit dispute
+  - … plus 13 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261130T112541Z-98e5fbde1875`
