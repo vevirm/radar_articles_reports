@@ -6,27 +6,18 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4346** (Main **2346** + Historical **2000**)
-- Automatic queue still needing V2 verification: **56** (Main **19** + Historical **37**)
-- Currently assigned to workers: **56** (Main **19** + Historical **37**)
+- Authoritative V2 verified: **4365** (Main **2363** + Historical **2002**)
+- Automatic queue still needing V2 verification: **35** (Main **0** + Historical **35**)
+- Currently assigned to workers: **35** (Main **0** + Historical **35**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **51**
+- Hands-on verification needed: **53**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
 - Current package: `worker-a-20261202T092955Z-c6e820decbc2`
-- Assigned unresolved records: **21**
-  1. `link:https://doi.org/10.70744/metaror.507.1.rv2` — Review: Development of China’s international research collaboration network (2014–2023) (Round 1 - Review 2)
-  2. `link:https://doi.org/10.48550/arxiv.2606.03362` — Emerging and established topics in drone research: Citation impact and knowledge flows across China, the United States, the EU, Ukraine, and Russia (2020-2025)
-  3. `link:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmFWNjNhajJQSHI0d2lJMUx0SW5PQjduc1dFX0N6bkswd0txdl8zdy1sZzc2MVNlelBWZk90QXJoNkRuaTI3VGJtNGpWN1R2eGNwbEVjelhtbmN1X3B2anRMNG53RUdRVUl2aWZ3Ylh2eTR3SkVlZDdkXy1hN3pLelVhcl9kRi1ISWYzVDFvQUtmeWhpNklnaWVGNnVYUzNScEV6Ry01QldYTk5FdVBxZm9tRU5HVVZjeFRoYUxBSmI?oc=5` — How Europe got derailed by China, as Beijing takes global lead on technology and clean energy
-  4. `link:https://news.google.com/rss/articles/CBMigwJBVV95cUxQS1BDbG00b1hkVXZTMjdxNUV0OXlaUEVEY0xmcDcyZi0xX0hwQzdEb29fOUFPV2l5R296UUNFN09WRzFuejEtTnZwbzljOWVnYXFFQ0lnMHVYYlhFUVk2YWVGRVR3em5IQkowOTI4RG5GSUxRdFViUE82eGdEY3dMNHo2VV95MjI5bDJWTEJzd0FUMVdWUFIzWHBTLXdLdXdVVWxnU09PY0ZyWERMeVpLQmNzYk9OcEE0NTVFOUlDNFQ3THFvd1A0RnBJNDZVT0Q2d3hsZlZ4enlVVFhQUkZiRVhfUHRZcHcwTTNObEh6Y2duc3k3enljOU1FSGFnVldidDE0?oc=5` — Building stronger research and innovation ecosystems: the impact of Widening actions - European Commission
-  5. `link:https://news.google.com/rss/articles/CBMihAJBVV95cUxQNmJsd3FzYy1vSnVsbFd4bjlWM1VhTy1pOF9keHV3b2hLbjgwYkhyY0NRQXpXUHVrRHduUW1abkk1Zll6aXBYVVFrNEhqNnVJME5Gb3VpOGhLeDRzemVIa0tVUllMZENjMEc5RW54Tm95OFlRZmxVa19uZUpFZG9peUNVdFRUMnFIX1NHXzdaMmFPc0VkYkt6cmt3dHRqeUl4SFNBc2NtSTB3eElYZDc4ckxtZnlnLTA0bHBNdWZNTFNXS1hmTEZoXzJ3ejhYRXhyNFdZdzhSMm1RR1lIRWM4YzFGYUV2UW01MVpNeHVWcDFzbHZlRGN4S2dtZTdFRU92R0VqYw?oc=5` — Europe’s Industrial AI Opportunity - Part B
-  6. `link:https://news.google.com/rss/articles/CBMipwFBVV95cUxOcmVCekdpRzNaQjdCUG5SeDNET0FBLUkxX19RV1V1N0ZKdmxTSEZkMUdfV1VmT0tQNFFmLVM3Vm9uX1pDUjhMRmFlS09fd1ZDUWJMelliT2tGUDVkNS1YWEpDaDY0R3R2XzRmVEstY1ZLUmVuTHNsVERWSnk5Z3lnd1QzYWRMaXVqUnlCekVFZlBjMzIwRzVkcWtyMTNnb3B4TktuQ2xkMA?oc=5` — EU ministers call for global AI safety pact after new Anthropic warning
-  7. `link:https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckxXOU5QVTFmal9vb3g3MHIzUWF2M000OFBvdmRfMUF1YXRjZDQtZ3JnOHpLNXY3VXUyLXVtX3hGa2FUUTZJVE9Jb1NkTWF2bVVXODFIdTFfRnRTSlFOOW5RNGhTczhlc0pzTjd4QlVjYzc3SVlKTWh0S2lWeDNMaUFGLTlJcnVfV3RvbWxSZWdqeWtGWE5jQmhpLW9GbzQtNTZ2YVN4TlcyaHhjZ0haNnpuTnpWYjZ1Zk5JU1BxZGl2U244SDdWWXc2d2ZTUFRnS3MwaEIxLTR0YjcxWFgtUHdYTklvSTIxUGJUOTVEWnc?oc=5` — Mobile satellite services: Council position further strengthens EU connectivity and security - Council, European Union
-  8. `link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbUJfTjFNUnhjTVZ4blRtVC1JeWEtMEd0bHZuaW9RZUZMS1RtZ2JfS3k1blFSTHRabGZKMzdyYTI3S3FNbnBXMEwyMDRWSzhVWUVhUi0ycmNGdFNISDJhaUpVVWJlUnowT0poSWdGSVdkcE9xc3pvcW05THBqZ1V1NWJWUVY4a2ZKeExyQ1Y5czZkTmE4eC1UVU1rcVA4enVGQzNRT0t2QS0?oc=5` — Video. Google stops work on Belgian AI data centre amid permit dispute
-  - … plus 13 more in the package manifest
+- Assigned unresolved records: **0**
 
 ### Worker B
 - Current package: `worker-b-20261130T112541Z-98e5fbde1875`
@@ -100,3 +91,5 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797052/EPRS_BRI(2026)797052_EN.pdf` — **Quantum act: Competitiveness and sovereignty | Think Tank | European Parliament** — attempts: 3/3 — European Parliament / STOA — 2026-11-20 — Identity verified through independent official listing; substantive document not accessible. — https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797052/EPRS_BRI(2026)797052_EN.pdf
 - `link:https://doi.org/10.1093/astrogeo/atag065` — **From resilience to renewal: Ukrainian astronomy in the European Research Area** — attempts: 3/3 — Astronomy & Geophysics — 2026-11-25 — Publication identity established, but matching substantive primary text could not be recovered; no admission judgment inferred. — https://doi.org/10.1093/astrogeo/atag065
 - `link:https://news.google.com/rss/articles/CBMisgFBVV95cUxQZElrYVNyeHFFcEJzczZwWTJHNWJlTjVzTjluZldaU0liWFkwMF83WkZ3dDhBR2N0Y1hLQUFGX1o2V3ZWNnlKYksxQ2p5UEl0bnM0VWZqUU1PbVJ0RC0xbW9qd0Q1a2NRUi1YanFZRjJSOVpQOEhObks5YUp1VV80d0tVOUNtajdaeTdwSXRqS1dfb2pCX2JWWEdROE51d0NSODkyeU9qR3VkUU90Nk9Gd29B?oc=5` — **AI Boom Hands Lifeline to German Industry Rocked by Car Slump** — attempts: 3/3 — Bloomberg — 2026-11-27T06:28Z — Publication identity established, but matching substantive primary text could not be recovered; no admission judgment inferred. — https://news.google.com/rss/articles/CBMisgFBVV95cUxQZElrYVNyeHFFcEJzczZwWTJHNWJlTjVzTjluZldaU0liWFkwMF83WkZ3dDhBR2N0Y1hLQUFGX1o2V3ZWNnlKYksxQ2p5UEl0bnM0VWZqUU1PbVJ0RC0xbW9qd0Q1a2NRUi1YanFZRjJSOVpQOEhObks5YUp1VV80d0tVOUNtajdaeTdwSXRqS1dfb2pCX2JWWEdROE51d0NSODkyeU9qR3VkUU90Nk9Gd29B?oc=5
+- `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJvdEtJWWVteGxuTTNISVUwdkhIbXduVGdoVWRqMllPUXIxZkpFeDZFR3FhYmVreUU3UGtHLTdya0hmUEtmbld6U1BRbG10dTNFQ3FvSFlIbWJlNEk4cXNjR1J3dUNOVVZrVkVZS0U3SUk2ZVl1ZHZQN0dZYVpCRzZlSWZFOXJKdXFuNVhVS04xYWl4aGJF?oc=5` — **World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares** — attempts: 3/3 — The Economist — 2026-11-28T17:47Z — Identity confirmed, but matching substantive text was not accessible after recovery. No admission judgement. — https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWJvdEtJWWVteGxuTTNISVUwdkhIbXduVGdoVWRqMllPUXIxZkpFeDZFR3FhYmVreUU3UGtHLTdya0hmUEtmbld6U1BRbG10dTNFQ3FvSFlIbWJlNEk4cXNjR1J3dUNOVVZrVkVZS0U3SUk2ZVl1ZHZQN0dZYVpCRzZlSWZFOXJKdXFuNVhVS04xYWl4aGJF?oc=5
+- `link:https://doi.org/10.1109/mc.2026.3727745` — **The Application-Driven Paradigm: A Strategic Framework for European Cyber–Physical Systems Autonomy** — attempts: 3/3 — Computer — 2026-11-01 — Identity confirmed, but matching substantive text was not accessible after recovery. No admission judgement. — https://doi.org/10.1109/mc.2026.3727745
