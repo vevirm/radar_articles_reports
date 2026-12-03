@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4365** (Main **2363** + Historical **2002**)
-- Automatic queue still needing V2 verification: **35** (Main **0** + Historical **35**)
-- Currently assigned to workers: **35** (Main **0** + Historical **35**)
+- Automatic queue still needing V2 verification: **59** (Main **23** + Historical **36**)
+- Currently assigned to workers: **59** (Main **23** + Historical **36**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **53**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,8 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261202T092955Z-c6e820decbc2`
-- Assigned unresolved records: **0**
+- Current package: `worker-a-20261203T091405Z-84e3226e96af`
+- Assigned unresolved records: **24**
+  1. `link:https://doi.org/10.1093/icc/dtag060` — Time to accelerate or slow down: how the German automotive industry copes with the entry of Chinese electric vehicles into the European market
+  2. `link:https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf` — EIF Markets and Impact | Research and Market Insights
+  3. `link:https://doi.org/10.1016/j.techsoc.2026.103543` — Green innovation performance assessment in European Countries: A quartile-based decision support framework
+  4. `link:https://era.gv.at/news-items/commission-adopts-first-action-plan-to-support-women-in-research-innovation-and-startups/` — Commission adopts first action plan to support women in research, innovation and startups
+  5. `link:https://news.google.com/rss/articles/CBMifkFVX3lxTE94NXNJOXhUUDBVaHZGSUxzRkpuZ3ZOX2RmQTJUeFltQ2pjVmJ1V3BEMmVqaEZzTE5iQ1U4WVZtUGF1SnVoZVNlbnJsTVpJLWRaNUtVRDRiTXNUMjZ3c2FlYkNkdlViUEttWW45OE9EUUdjcHlITDJXX0VnS3MwZw?oc=5` — Research for EMPL Committee - Disability inclusion within EU social funding: implementation, monitoring and safeguards
+  6. `link:https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSjVZMm11aHVFRUwwYzIwcXVhYkJ2QTMtSUVuYzlqVmFrRjhvQ2ZVUTEwSEJRUDhmVnktblhMNzFSVVZNZC01bXQxR25NZXpkanR4ZU1QSGRFV0d0Q2JVTHlCdE1aQ2syOXhUeEhoNENLSGQ1WFZmR3lJQlFfOXgxLWpRdGhWcEUxc1hCWEdKQi1ZQ01FeDFWT194UUxaSmxSOFFqQllUdkM0RnE4bkxON3QxaTZSaG0zYkVlODFaYnlVRkg1MERlai1MdFhGTkxYYVJLMzk2QklLOFJDZmM4VER3Z2JZM1lwYmpabkVrbDNUVmZxendrRWtJRDRqQ19FLVduOVdGV1ZUTVE?oc=5` — Media advisory - Competitiveness Council (Internal Market and Industry, Research and Space) of 3 and 4 December 2026 - Council, European Union
+  7. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVkyXzJXbEJfNDVfU2FiWHZSR1Z6cVdid2ZVYnZmd0xyWGRweEZXNlpwN1l4WXlwZkhPckFBQWg0WEhKSG1tSUlYNEk4OVhSLWZfUHlzd0RDbXJKbkV5T1NyUURtUEp3TDdSNnpYaHJyTkw1ZzVVN21Wd2k5b3VudXBqang?oc=5` — Commission puts forward European Research Area Act
+  8. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxOajVYQ3dRdGZPRmY2VUlQNFl5YUpnMDdoQ3lwNktrOFNTeXFLejc4QkVxSS1wY0FwdXRUSmtlMGh0RHNDeTlpa2JleENtUmFwTGxmSVVESmFGT1hraG56cHJrUUs0SEV4c0haZUJqTkhxQ2tKcDUxd3V0dXJVdHY0UzNmUXlaRDdzM1R6eVVob0NKelVpN1JIX0dJVllaT3lld0RjZUVKdXlLZEsxTHdvazJ0SVlOTnV0LVY3dDRKNA?oc=5` — Red tape hindering innovation, says central and eastern Europe’s digital industry
+  - … plus 16 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261130T112541Z-98e5fbde1875`
