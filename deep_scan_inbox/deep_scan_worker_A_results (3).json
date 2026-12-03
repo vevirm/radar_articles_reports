@@ -1,0 +1,2157 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "package_id": "worker-a-20261203T091405Z-84e3226e96af",
+  "claims_format": "radar-claims-v1",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.1093/icc/dtag060",
+      "source_hash": "71e54c38",
+      "identity_hash": "5a5a98ecbf300d20",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The DOI resolved to the Oxford Academic article; title, authors and publication date matched.",
+            "url": "https://doi.org/10.1093/icc/dtag060"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Publisher article page and full text were inspected; the 24-interview method and findings were checked.",
+            "url": "https://doi.org/10.1093/icc/dtag060"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Oxford Academic article: Time to accelerate or slow down?",
+            "url": "https://doi.org/10.1093/icc/dtag060",
+            "source_type": "publisher_full_text",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The article is based on 24 interviews and secondary sources. It finds a mixed response involving competition and collaboration with Chinese firms, and identifies how firms’ assessments of their position shape business strategies and policy preferences."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "confidence": "high",
+        "reason": "Keep under A, Route 2: it provides evidence about the trajectory and strategic contestation of a major European automotive innovation system during the transition to electric vehicles."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Time to accelerate or slow down? The politics of responding to Chinese electric vehicles in the German automotive industry",
+      "reader_what": "A peer-reviewed study examines how German automotive actors respond to Chinese electric-vehicle entrants and how perceived latecomer disadvantages and home-market advantages shape strategy and policy preferences.",
+      "reader_why": "Keep under A, Route 2: it provides evidence about the trajectory and strategic contestation of a major European automotive innovation system during the transition to electric vehicles.",
+      "reader_more": "The article is based on 24 interviews and secondary sources. It finds a mixed response involving competition and collaboration with Chinese firms, and identifies how firms’ assessments of their position shape business strategies and policy preferences.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical journal article",
+        "research_question": "How do German automotive firms respond to Chinese EV entrants and the changing global innovation system?",
+        "main_finding": "German automotive actors respond through a mix of competition and collaboration, with perceived latecomer disadvantages and home-market advantages shaping strategies and policy preferences.",
+        "method_or_basis": "24 interviews plus secondary-source analysis; qualitative study of the German automotive industry.",
+        "eu_relevance": "Directly concerns German automotive industrial capability, EV transition and the interaction of European firms with Chinese entrants.",
+        "qualification": "Evidence is based on 24 interviews and secondary sources; it captures actor perceptions and policy preferences, not a measured forecast of German EV market share or a definitive causal effect.",
+        "radar_relevance": "Keep under A, Route 2: it provides evidence about the trajectory and strategic contestation of a major European automotive innovation system during the transition to electric vehicles.",
+        "route_evaluated": "A",
+        "route_reasons": [
+          "European industrial and technological transition is central; the work is a completed peer-reviewed empirical study."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The study finds that German automotive firms are responding to Chinese EV entrants through a mix of competition and collaboration, with perceived latecomer disadvantages and home-market advantages shaping business strategies and policy preferences.",
+          "object": "industrial.ev_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "German automotive firms",
+            "class": "company"
+          },
+          "mechanism": "collaborates",
+          "direction": "becomes_contested",
+          "status": "operating",
+          "status_date": "2026-11-30",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "DE"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Evidence is based on 24 interviews and secondary sources; it captures actor perceptions and policy preferences, not a measured forecast of German EV market share or a definitive causal effect."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf",
+      "source_hash": "eaf1f86b",
+      "identity_hash": "af10afd53fa74fb4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The browser could not render the PDF directly; the exact official EIF PDF had already been retrieved in the package.",
+            "url": "https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf"
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the extracted text of the exact official EIF PDF, including title page, executive summary and concluding pages.",
+            "url": "https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The report title, authors and November 2026 date were matched to the PDF cover and executive summary."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "EIF Working Paper 2026/115: Powering Europe’s defence-tech revolution",
+            "url": "https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf",
+            "source_type": "official_pdf",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The report maps more than 750 EU defence-tech start-ups and 16 unicorns, with €8.2bn invested in Q1–Q3 2026. It reports that EIF-backed funds support more than one quarter of the start-ups mapped and that the €175m DEF 1.0 envelope has been fully allocated."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "confidence": "high",
+        "reason": "Keep under A, Route 1 and Route 3: it is a substantive institutional study of a strategically important European dual-use innovation ecosystem and its funding mechanisms."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Powering Europe’s defence-tech revolution: The EIF at the heart of a transforming market",
+      "reader_what": "An EIF Working Paper maps the European defence-technology start-up and investment ecosystem and examines the EIF’s role in mobilising venture and growth capital.",
+      "reader_why": "Keep under A, Route 1 and Route 3: it is a substantive institutional study of a strategically important European dual-use innovation ecosystem and its funding mechanisms.",
+      "reader_more": "The report maps more than 750 EU defence-tech start-ups and 16 unicorns, with €8.2bn invested in Q1–Q3 2026. It reports that EIF-backed funds support more than one quarter of the start-ups mapped and that the €175m DEF 1.0 envelope has been fully allocated.",
+      "metadata_correction": {
+        "fields": {
+          "title": "Powering Europe’s defence-tech revolution: The EIF at the heart of a transforming market",
+          "authors": [
+            "Ewa Kolodziej",
+            "Antonia Botsari",
+            "Arnaud Bourdais",
+            "Pedro de Faria"
+          ],
+          "date": "2026-11",
+          "type": "EIF Working Paper 2026/115"
+        },
+        "unset": [],
+        "note": "Corrected the scanner’s landing-page title and corporate-author metadata using the official PDF cover; report date is November 2026."
+      },
+      "deep_analysis": {
+        "work_kind": "Institutional working paper / market-mapping report",
+        "research_question": "What is the scale and structure of the EU defence-tech ecosystem, and how does the EIF support its financing?",
+        "main_finding": "The report maps a rapidly expanding EU defence-tech ecosystem and documents the EIF’s role in financing venture and growth funds.",
+        "method_or_basis": "EIF market mapping, fund portfolio data, investment analysis and survey evidence; inspected extracted PDF pages 1–6 and 25–28 from the official EIF working paper.",
+        "eu_relevance": "Directly concerns EU defence innovation, dual-use technology, start-up scale-up and strategic financing.",
+        "qualification": "The report describes 750+ EU defence-tech start-ups, 16 unicorns and €8.2bn of investment in Q1–Q3 2026; DEF 2.0’s up-to-€1bn target is a planned facility, not deployed capital. The working paper’s views are those of its authors and are not necessarily the EIF/EIB Group’s official position.",
+        "radar_relevance": "Keep under A, Route 1 and Route 3: it is a substantive institutional study of a strategically important European dual-use innovation ecosystem and its funding mechanisms.",
+        "route_evaluated": "A",
+        "route_reasons": [
+          "The report is an institutional evidence product about EU defence-tech innovation, investment and scale-up."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The EIF’s €175 million Defence Equity Facility 1.0 has been fully allocated, and EIF-backed funds support more than one quarter of the EU defence-tech start-ups identified in the report’s market mapping.",
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Investment Fund",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-11",
+          "status_date_precision": "month",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "effect",
+          "qualification": "The report describes 750+ EU defence-tech start-ups, 16 unicorns and €8.2bn of investment in Q1–Q3 2026; DEF 2.0’s up-to-€1bn target is a planned facility, not deployed capital. The working paper’s views are those of its authors and are not necessarily the EIF/EIB Group’s official position."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.techsoc.2026.103543",
+      "source_hash": "ad036895",
+      "identity_hash": "c780a2ca3adbfdcc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The DOI/publisher endpoint was not directly readable in the first attempt.",
+            "url": "https://doi.org/10.1016/j.techsoc.2026.103543"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the ScienceDirect publisher record with highlights, abstract and method description."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The publisher record confirmed the title, seven authors, DOI, method components and 30-country application.",
+            "url": "https://doi.org/10.1016/j.techsoc.2026.103543"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Technology in Society article, DOI 10.1016/j.techsoc.2026.103543",
+            "url": "https://doi.org/10.1016/j.techsoc.2026.103543",
+            "source_type": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "title": "ScienceDirect publisher article, DOI 10.1016/j.techsoc.2026.103543",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0160791X26003325",
+            "source_type": "publisher_article",
+            "evidence_used": true,
+            "note": "Publisher record contains highlights, abstract, method description and results."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The publisher’s article record identifies the quartile-based QB-CRITIC method and its integration with CIMAS and ERUNS. The case study compares 30 European countries; the method is not limited to that geography."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_REUSABLE_METHOD",
+        "confidence": "high",
+        "reason": "Keep under B: its principal contribution is a reusable evaluation framework, not simply the country ranking produced by the case study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Green innovation performance assessment in European Countries: A quartile-based decision support framework",
+      "reader_what": "The paper introduces a hybrid decision-support method combining QB-CRITIC, CIMAS and ERUNS in a single-valued neutrosophic setting, then applies it to green-innovation performance in 30 European countries.",
+      "reader_why": "Keep under B: its principal contribution is a reusable evaluation framework, not simply the country ranking produced by the case study.",
+      "reader_more": "The publisher’s article record identifies the quartile-based QB-CRITIC method and its integration with CIMAS and ERUNS. The case study compares 30 European countries; the method is not limited to that geography.",
+      "metadata_correction": {
+        "fields": {
+          "date": "2026-09-04"
+        },
+        "unset": [],
+        "note": "Corrected the scanner’s issue-month date to the publisher-indexed online publication date of 4 September 2026; the article appears in volume 89 (December 2026)."
+      },
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed methods and applied evaluation article",
+        "research_question": "Can a hybrid multi-criteria decision framework assess green-innovation performance under uncertain and incomplete information?",
+        "main_finding": "The paper introduces a quartile-based hybrid decision-support framework and demonstrates it using a 30-country European green-innovation case.",
+        "method_or_basis": "Publisher article page, highlights, abstract and substantive methods/results description; DOI and authors cross-checked against the publisher record.",
+        "eu_relevance": "The case study concerns European green-innovation performance, but the method itself is geography-independent and belongs in the methods library.",
+        "qualification": "The framework is a methodological contribution demonstrated on 30 European countries; the empirical rankings are an application, not an EU-wide policy evaluation. Its transferability depends on the selected indicators, weights and decision context.",
+        "radar_relevance": "Keep under B: its principal contribution is a reusable evaluation framework, not simply the country ranking produced by the case study.",
+        "route_evaluated": "B",
+        "route_reasons": [
+          "The paper proposes a new hybrid evaluation/decision-support method that can be reused beyond the European case study."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The study introduces a quartile-based decision-support framework combining QB-CRITIC, CIMAS and ERUNS in a single-valued neutrosophic setting, and demonstrates it on green-innovation performance data for 30 European countries.",
+          "object": "methods.evaluation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Kara, Yalçın, Özekenci, Simic, Bentyn, Kazancoglu and Pamucar",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-09-04",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "method",
+          "qualification": "The framework is a methodological contribution demonstrated on 30 European countries; the empirical rankings are an application, not an EU-wide policy evaluation. Its transferability depends on the selected indicators, weights and decision context.",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://era.gv.at/news-items/commission-adopts-first-action-plan-to-support-women-in-research-innovation-and-startups/",
+      "source_hash": "5aa76454",
+      "identity_hash": "c403c5e244a36887",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The ERA Portal Austria source page was opened and matched to the Commission announcement.",
+            "url": "https://era.gv.at/news-items/commission-adopts-first-action-plan-to-support-women-in-research-innovation-and-startups/"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The European Commission’s DG Research and Innovation page confirmed the plan and 2035 targets."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "ERA Portal Austria: Commission adopts first action plan to support women in research, innovation and startups",
+            "url": "https://era.gv.at/news-items/commission-adopts-first-action-plan-to-support-women-in-research-innovation-and-startups/",
+            "source_type": "institutional_repost",
+            "evidence_used": true
+          },
+          {
+            "title": "European Commission DG Research and Innovation action-plan announcement",
+            "url": "https://research-and-innovation.ec.europa.eu/",
+            "source_type": "official_eu_page",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The plan sets 2035 ambitions including support for 50,000 women innovators and entrepreneurs, 500,000 women in intellectual-property ownership and 1,000 institutions strengthening Gender Equality Plans."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "high",
+        "reason": "Keep under C: this is a dated EU-level policy action with direct consequences for research careers, innovation and funding conditions."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Commission adopts first action plan to support women in research, innovation and startups",
+      "reader_what": "The Commission adopted an Action Plan to increase women’s participation and leadership in research, innovation and start-ups, with quantified targets for 2035.",
+      "reader_why": "Keep under C: this is a dated EU-level policy action with direct consequences for research careers, innovation and funding conditions.",
+      "reader_more": "The plan sets 2035 ambitions including support for 50,000 women innovators and entrepreneurs, 500,000 women in intellectual-property ownership and 1,000 institutions strengthening Gender Equality Plans.",
+      "metadata_correction": {
+        "fields": {
+          "type": "news article / official policy announcement"
+        },
+        "unset": [],
+        "note": "The supplied item is a portal news repost of a Commission policy announcement, not a research/policy study. The portal publisher and title are retained."
+      },
+      "deep_analysis": {
+        "work_kind": "EU policy action plan / Commission announcement",
+        "research_question": "How will the Commission address gender gaps in research, innovation and start-ups?",
+        "main_finding": "The Commission adopted an action plan with 2035 targets and measures intended to improve women’s participation, leadership and IP ownership.",
+        "method_or_basis": "Official Commission announcement cross-checked against the ERA Portal Austria repost; targets and proposed implementation measures inspected.",
+        "eu_relevance": "Directly concerns EU research careers, gender equality in R&I organisations, innovation and start-up participation.",
+        "qualification": "The 2035 figures are plan targets, not achieved outcomes. Some measures, including eligibility changes for family-care costs and revised gender-plan criteria, are implementation proposals rather than changes already in force.",
+        "radar_relevance": "Keep under C: this is a dated EU-level policy action with direct consequences for research careers, innovation and funding conditions.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "A formal Commission action plan was adopted on 2 December 2026 and contains concrete targets and implementation measures for the EU R&I ecosystem."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The European Commission adopted an Action Plan for Women in Research, Innovation and Startups with 2035 targets to support 50,000 women innovators and entrepreneurs, 500,000 women in intellectual-property ownership and 1,000 institutions strengthening Gender Equality Plans.",
+          "object": "talent.career_structure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "adopts",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-02",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The 2035 figures are plan targets, not achieved outcomes. Some measures, including eligibility changes for family-care costs and revised gender-plan criteria, are implementation proposals rather than changes already in force."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMifkFVX3lxTE94NXNJOXhUUDBVaHZGSUxzRkpuZ3ZOX2RmQTJUeFltQ2pjVmJ1V3BEMmVqaEZzTE5iQ1U4WVZtUGF1SnVoZVNlbnJsTVpJLWRaNUtVRDRiTXNUMjZ3c2FlYkNkdlViUEttWW45OE9EUUdjcHlITDJXX0VnS3MwZw?oc=5",
+      "source_hash": "37b3c7ff",
+      "identity_hash": "4610480c795ab7a6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the European Parliament study record and official summary."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The European Parliament study page confirmed the ESF+/ERDF subject and study scope.",
+            "url": "https://research.europarl.europa.eu/CASP_STU(2026)786644"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Parliament study: Disability inclusion within EU social funding",
+            "url": "https://research.europarl.europa.eu/CASP_STU(2026)786644",
+            "source_type": "official_eu_study",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The European Parliament study is a genuine institutional evidence product, but its focus is disability inclusion in social funding and the 2028–2034 social-funding framework. It does not evaluate R&I programmes or research-system capacity."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "OUTSIDE_RI_SCOPE",
+        "confidence": "high",
+        "reason": "Drop: the substantive subject is social inclusion and cohesion-policy funding, not European research and innovation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Disability inclusion within EU social funding: implementation, monitoring and safeguards",
+      "reader_what": "A European Parliament study examines disability inclusion within EU social funding, particularly implementation, monitoring and safeguards in the ESF+ and ERDF context.",
+      "reader_why": "Drop: the substantive subject is social inclusion and cohesion-policy funding, not European research and innovation.",
+      "reader_more": "The European Parliament study is a genuine institutional evidence product, but its focus is disability inclusion in social funding and the 2028–2034 social-funding framework. It does not evaluate R&I programmes or research-system capacity.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "European Parliament policy study",
+        "research_question": "How are EU social funds implementing, monitoring and safeguarding disability inclusion?",
+        "main_finding": "The study examines disability inclusion in ESF+ and ERDF funding and makes recommendations for the next social-funding period.",
+        "method_or_basis": "European Parliament study page and official summary; the subject and funding instruments were checked.",
+        "eu_relevance": "EU funding is involved, but it is social/cohesion funding rather than research and innovation; the topical bridge is insufficient.",
+        "qualification": "The study concerns disability inclusion and the implementation of EU social/cohesion funding (ESF+ and ERDF), not research and innovation funding, research capability or the R&I system.",
+        "radar_relevance": "Drop: the substantive subject is social inclusion and cohesion-policy funding, not European research and innovation.",
+        "route_evaluated": "A/B/C",
+        "route_reasons": [
+          "A fails because the substantive object is not the R&I system; B fails because no reusable R&I method is the central contribution; C fails because no new R&I policy action is reported."
+        ],
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSjVZMm11aHVFRUwwYzIwcXVhYkJ2QTMtSUVuYzlqVmFrRjhvQ2ZVUTEwSEJRUDhmVnktblhMNzFSVVZNZC01bXQxR25NZXpkanR4ZU1QSGRFV0d0Q2JVTHlCdE1aQ2syOXhUeEhoNENLSGQ1WFZmR3lJQlFfOXgxLWpRdGhWcEUxc1hCWEdKQi1ZQ01FeDFWT194UUxaSmxSOFFqQllUdkM0RnE4bkxON3QxaTZSaG0zYkVlODFaYnlVRkg1MERlai1MdFhGTkxYYVJLMzk2QklLOFJDZmM4VER3Z2JZM1lwYmpabkVrbDNUVmZxendrRWtJRDRqQ19FLVduOVdGV1ZUTVE?oc=5",
+      "source_hash": "c201fe5e",
+      "identity_hash": "b3aee52580b021c7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Council of the EU media advisory."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Council’s official advisory confirmed it is an indicative agenda, not an outcome report.",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/media-advisory-competitiveness-council-internal-market-and-industry-research-and-space-of-3-and-4-december-2026/"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Council of the EU media advisory, 2 December 2026",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/media-advisory-competitiveness-council-internal-market-and-industry-research-and-space-of-3-and-4-december-2026/",
+            "source_type": "official_eu_page",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The advisory lists a Council Recommendation on regulatory sandboxes, an European Innovation Act progress report, European partnerships and space-policy items. These are agenda topics, not decisions reported by this work."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "AGENDA_ONLY",
+        "confidence": "high",
+        "reason": "Drop: an agenda notice is not itself a substantive R&I development or a completed decision; the meeting’s outcomes would need to be assessed separately."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Media advisory – Competitiveness Council (Internal Market and Industry, Research and Space) of 3 and 4 December 2026",
+      "reader_what": "The Council media advisory lists the indicative agenda for the 3–4 December 2026 Competitiveness Council meetings, including research, innovation and space topics.",
+      "reader_why": "Drop: an agenda notice is not itself a substantive R&I development or a completed decision; the meeting’s outcomes would need to be assessed separately.",
+      "reader_more": "The advisory lists a Council Recommendation on regulatory sandboxes, an European Innovation Act progress report, European partnerships and space-policy items. These are agenda topics, not decisions reported by this work.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Council media advisory / indicative agenda",
+        "research_question": "What topics are scheduled for the Competitiveness Council on 3–4 December 2026?",
+        "main_finding": "The advisory provides an indicative schedule and topics for the Internal Market and Industry, Research and Space configurations.",
+        "method_or_basis": "Official Council of the EU media advisory; agenda text inspected.",
+        "eu_relevance": "The agenda includes R&I topics but does not report a new R&I decision or outcome.",
+        "qualification": "The source is an indicative programme for a future Council meeting. It lists debates and agenda items but does not itself report a decision, adopted measure or new R&I evidence.",
+        "radar_relevance": "Drop: an agenda notice is not itself a substantive R&I development or a completed decision; the meeting’s outcomes would need to be assessed separately.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "C requires a real dateable change or development; a forward-looking meeting agenda alone does not meet that threshold."
+        ],
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVkyXzJXbEJfNDVfU2FiWHZSR1Z6cVdid2ZVYnZmd0xyWGRweEZXNlpwN1l4WXlwZkhPckFBQWg0WEhKSG1tSUlYNEk4OVhSLWZfUHlzd0RDbXJKbkV5T1NyUURtUEp3TDdSNnpYaHJyTkw1ZzVVN21Wd2k5b3VudXBqang?oc=5",
+      "source_hash": "53933271",
+      "identity_hash": "760409fc4d1391d3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Science|Business report and official ERA Act announcement."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The European Research Area Platform confirmed the proposal date and provisions.",
+            "url": "https://european-research-area.ec.europa.eu/node/18933"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Research Area Platform: ERA Act",
+            "url": "https://european-research-area.ec.europa.eu/node/18933",
+            "source_type": "official_eu_policy_page",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The proposal includes common minimum standards for research freedom, FAIR access to publicly funded research results, simplified recognition of doctoral degrees, joint EU–Member State R&I priorities and multiannual national R&I plans. It also proposes a targeted amendment to researcher mobility rules."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "high",
+        "reason": "Keep under C: the Commission proposal is a concrete, dated legislative development directly affecting the EU research and innovation system."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Commission puts forward European Research Area Act",
+      "reader_what": "The Commission proposed a European Research Area Act to deepen the single market for research and innovation and improve researcher mobility, research freedom, access to publicly funded results and R&I coordination.",
+      "reader_why": "Keep under C: the Commission proposal is a concrete, dated legislative development directly affecting the EU research and innovation system.",
+      "reader_more": "The proposal includes common minimum standards for research freedom, FAIR access to publicly funded research results, simplified recognition of doctoral degrees, joint EU–Member State R&I priorities and multiannual national R&I plans. It also proposes a targeted amendment to researcher mobility rules.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Commission legislative proposal",
+        "research_question": "How can the EU reduce fragmentation and strengthen the free circulation of researchers, knowledge and technology?",
+        "main_finding": "The Commission proposed the first EU regulation specifically designed to deepen the single market for research and innovation.",
+        "method_or_basis": "Official European Research Area Platform description of the proposal and its key provisions; Science|Business article identity cross-checked.",
+        "eu_relevance": "Directly concerns the European Research Area, researcher mobility, research freedom, open science and national R&I investment planning.",
+        "qualification": "The ERA Act is a Commission proposal, not adopted legislation. Its proposed requirements would still need legislative negotiation and implementation by the EU and Member States.",
+        "radar_relevance": "Keep under C: the Commission proposal is a concrete, dated legislative development directly affecting the EU research and innovation system.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "A new Commission regulation proposal was adopted on 2 December 2026 and directly changes the proposed governance framework for European R&I."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The European Commission proposed a European Research Area Act establishing common minimum standards for research freedom, FAIR access to publicly funded research results, researcher mobility and multiannual national R&I planning.",
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-02",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The ERA Act is a Commission proposal, not adopted legislation. Its proposed requirements would still need legislative negotiation and implementation by the EU and Member States."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivwFBVV95cUxOajVYQ3dRdGZPRmY2VUlQNFl5YUpnMDdoQ3lwNktrOFNTeXFLejc4QkVxSS1wY0FwdXRUSmtlMGh0RHNDeTlpa2JleENtUmFwTGxmSVVESmFGT1hraG56cHJrUUs0SEV4c0haZUJqTkhxQ2tKcDUxd3V0dXJVdHY0UzNmUXlaRDdzM1R6eVVob0NKelVpN1JIX0dJVllaT3lld0RjZUVKdXlLZEsxTHdvazJ0SVlOTnV0LVY3dDRKNA?oc=5",
+      "source_hash": "83b2b665",
+      "identity_hash": "795a1914d7788a5f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Science|Business article and identified the underlying CEE Digital Coalition report."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The complete September 2026 CEEAIChallenger report was inspected on the Coalition’s site.",
+            "url": "https://ceedigital.org/statements/Report_CEE_AI_Challenger_2026.pdf"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "CEE Digital Coalition: #CEEAIChallenger 2026 – A CEE perspective on Europe’s AI future",
+            "url": "https://ceedigital.org/statements/Report_CEE_AI_Challenger_2026.pdf",
+            "source_type": "industry_coalition_report",
+            "evidence_used": true
+          },
+          {
+            "title": "Science|Business article on CEE digital-industry red tape",
+            "url": "https://sciencebusiness.net/",
+            "source_type": "news_coverage",
+            "evidence_used": true,
+            "note": "Publisher title and summary matched the supplied record; report itself was used as the substantive evidence."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The report draws on roundtables in Bucharest, Prague, Vilnius, Bratislava and Brussels and cited external statistics. It identifies scale-up capital, relatively low R&D expenditure in parts of CEE, uneven AI adoption and regulatory fragmentation as constraints on converting regional research and engineering strengths into industrial deployment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "confidence": "medium",
+        "reason": "Keep under A, Route 2: the underlying report provides a regional evidence-based diagnosis of European AI and innovation capacity, including R&D intensity, scale-up finance, research links and AI infrastructure."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Red tape hindering innovation, says central and eastern Europe’s digital industry",
+      "reader_what": "The Science|Business article reports on the CEE Digital Coalition’s September 2026 #CEEAIChallenger report, which diagnoses AI investment, R&D, research-to-business, adoption and regulatory constraints across Central and Eastern Europe.",
+      "reader_why": "Keep under A, Route 2: the underlying report provides a regional evidence-based diagnosis of European AI and innovation capacity, including R&D intensity, scale-up finance, research links and AI infrastructure.",
+      "reader_more": "The report draws on roundtables in Bucharest, Prague, Vilnius, Bratislava and Brussels and cited external statistics. It identifies scale-up capital, relatively low R&D expenditure in parts of CEE, uneven AI adoption and regulatory fragmentation as constraints on converting regional research and engineering strengths into industrial deployment.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Industry-coalition policy and evidence report, covered by a news article",
+        "research_question": "What conditions are needed for Central and Eastern Europe to turn research, engineering and technology strengths into AI investment and deployment?",
+        "main_finding": "The report diagnoses financing, R&D, adoption, infrastructure and regulatory constraints and recommends stronger regional coordination and research-to-business links.",
+        "method_or_basis": "CEE Digital Coalition #CEEAIChallenger 2026 report; inspected foreword, regional scope, R&D and investment sections, and policy recommendations.",
+        "eu_relevance": "Covers 11 CEE countries and directly discusses R&D intensity, research capacity, AI infrastructure, investment and commercialisation within Europe.",
+        "qualification": "The report is an industry-coalition synthesis of regional roundtables and cited secondary statistics, not an independent peer-reviewed evaluation. Its recommendations are advocacy, not adopted EU or national policy.",
+        "radar_relevance": "Keep under A, Route 2: the underlying report provides a regional evidence-based diagnosis of European AI and innovation capacity, including R&D intensity, scale-up finance, research links and AI infrastructure.",
+        "route_evaluated": "A",
+        "route_reasons": [
+          "The underlying completed report has a substantive European AI/innovation-capacity focus and includes evidence and analysis, although it is industry-led rather than peer-reviewed."
+        ],
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The CEE Digital Coalition’s September 2026 report identifies scale-up capital, low R&D expenditure in parts of the region, uneven AI adoption and fragmented regulation as constraints on converting Central and Eastern Europe’s research and engineering strengths into AI companies and industrial deployment.",
+          "object": "innovation.regional_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CEE Digital Coalition",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-09",
+          "status_date_precision": "month",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The report is an industry-coalition synthesis of regional roundtables and cited secondary statistics, not an independent peer-reviewed evaluation. Its recommendations are advocacy, not adopted EU or national policy."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNcG54cWV5VnRpQ3FfMmVGY3pMcmJLUEExVENLTDgwTDJHRFdzNmFqWWJ1dkNiZHgweEV4dUI0QTUyTmVLOTdMTWticHktRGkwX09Nem5QVmVPTzc4eThPT2NyZXc1ckxxMHFQOV9JOGdnUmFjSnY5Zk45WWZBRkZ6Y0tmSkdjX3Z5LXcwZ0ZJSFJ5aDEw?oc=5",
+      "source_hash": "ab3a7d45",
+      "identity_hash": "032e9eca77c71524",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Science|Business article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Eurostat’s official data release confirmed Romania’s 2025 GBARD position.",
+            "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260807-2"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Eurostat: EU R&D government allocations up by 61% in 10 years",
+            "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260807-2",
+            "source_type": "official_statistics",
+            "evidence_used": true
+          },
+          {
+            "title": "Science|Business article on Romania’s low R&D spending",
+            "url": "https://sciencebusiness.net/",
+            "source_type": "news_coverage",
+            "evidence_used": true,
+            "note": "The article title and key point were recovered through exact-title search; Eurostat supplied the primary statistic."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. Eurostat’s government-budget-allocation measure shows Romania at 0.09% of GDP in 2025, the lowest share in the EU. The article distinguishes this from total R&D expenditure, which uses a broader measure and includes private-sector spending."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "confidence": "high",
+        "reason": "Keep under A, Route 2: it provides evidence about a consequential Member State R&I funding trajectory and research-system capacity."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Romania’s low R&D spending stirs anger in scientific community",
+      "reader_what": "The article reports on Romania’s low government R&D budget allocations and concerns about the effect of underinvestment on the national research system.",
+      "reader_why": "Keep under A, Route 2: it provides evidence about a consequential Member State R&I funding trajectory and research-system capacity.",
+      "reader_more": "Eurostat’s government-budget-allocation measure shows Romania at 0.09% of GDP in 2025, the lowest share in the EU. The article distinguishes this from total R&D expenditure, which uses a broader measure and includes private-sector spending.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Evidence-led news report on national R&D investment",
+        "research_question": "How does Romania’s public R&D budget compare with other EU Member States, and what does this mean for its research community?",
+        "main_finding": "Romania recorded the EU’s lowest government budget allocation for R&D as a share of GDP in 2025, according to Eurostat.",
+        "method_or_basis": "Science|Business report checked against Eurostat’s official government-budget-allocation statistics.",
+        "eu_relevance": "Directly concerns a Member State’s public research funding and research-system capacity.",
+        "qualification": "The 0.09% figure is government budget allocation for R&D (GBARD), not total R&D expenditure. The article also cites a separate national total-R&D measure, so the two measures must not be conflated.",
+        "radar_relevance": "Keep under A, Route 2: it provides evidence about a consequential Member State R&I funding trajectory and research-system capacity.",
+        "route_evaluated": "A",
+        "route_reasons": [
+          "The central subject is Romania’s public R&D investment and its consequences for national research capability; official Eurostat data corroborate the key indicator."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "Eurostat’s government budget allocation measure shows Romania’s R&D budget allocations at 0.09% of GDP in 2025, the lowest share in the EU.",
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Romania",
+            "class": "member_state"
+          },
+          "mechanism": "funds",
+          "direction": "contracts",
+          "status": "operating",
+          "status_date": "2025",
+          "status_date_precision": "year",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "RO"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The 0.09% figure is government budget allocation for R&D (GBARD), not total R&D expenditure. The article also cites a separate national total-R&D measure, so the two measures must not be conflated."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnJvTEE5QU96NU9fa212bTROSElfNFRjdTRRWXJHX0lMYlppVzEyZHllOEQ1T0diNFIzYUtCVlZGbm5GTDlZZDYzU2l3eFBhZThMZkZuWTh5SGdFRFR2d0VvV2hHRkVIQzBSbTFxYk5GR3gxRWZBLWNSVnVVU3o4WWRKNm1SdmQ3NGRFRWtoWl9hMmlwVWlJQ3k3RVItbk5NOWZ0bDB3RndrWmo1NGpz?oc=5",
+      "source_hash": "f0bd8f32",
+      "identity_hash": "baf5ae5ba80f1841",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search recovered the full job posting and employer details."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The job listing page confirmed this is a recruitment advertisement, not a research output."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "UDiversity job listing: Postdoctoral Researcher in Optical Wireless Communications",
+            "url": "https://udiversity.co/",
+            "source_type": "job_listing",
+            "evidence_used": true,
+            "note": "Exact-title search recovered the listing; the accessible listing is a recruitment page."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The listing describes a research employment opportunity and associated role requirements. It does not announce a new research facility, funded programme or completed research result."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "VACANCY_ONLY",
+        "confidence": "high",
+        "reason": "Drop: an individual vacancy is not a substantive R&I study or a system-level development under the admission rules."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Postdoctoral Researcher in Optical Wireless Communications",
+      "reader_what": "A job posting advertises a postdoctoral research position in optical wireless communications at the University of Luxembourg.",
+      "reader_why": "Drop: an individual vacancy is not a substantive R&I study or a system-level development under the admission rules.",
+      "reader_more": "The listing describes a research employment opportunity and associated role requirements. It does not announce a new research facility, funded programme or completed research result.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Academic job advertisement",
+        "research_question": "What postdoctoral research role is being advertised in optical wireless communications?",
+        "main_finding": "The item is a vacancy notice for a postdoctoral researcher at the University of Luxembourg.",
+        "method_or_basis": "Exact-title job listing recovered and read; role and employer confirmed.",
+        "eu_relevance": "The role is in an R&I field, but an individual job advertisement is not itself a qualifying European R&I work or system-level development.",
+        "qualification": "This is an individual recruitment advertisement for a postdoctoral research position. It does not report a completed R&I work, a new research programme or a material change in research capability.",
+        "radar_relevance": "Drop: an individual vacancy is not a substantive R&I study or a system-level development under the admission rules.",
+        "route_evaluated": "A/C",
+        "route_reasons": [
+          "A fails because the item is a vacancy rather than a completed evidence product; C fails because it does not report a material new policy, programme or capability development."
+        ],
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmFJS0FUU0hxQzMxV1dKTmgxUjN3ZHVwTk9LS21zNWRiRUxOSVN6SFVKQlVMczk5a2xZWnFKUWtWVUJMZE1Bdm1rR3ZjSTFRZWhvX2dVSFZMVmJ0VTM3YW1RYVR5T2tmUVRTNEJrb3VObzUtRXRjRGZRX1BzMjk2bEJJaGdKaHRYYjFkYmlxQmh0b3lIZHdBSVdHZlM2MDRtLUgxeWVSclg3UQ?oc=5",
+      "source_hash": "609bf381",
+      "identity_hash": "b5a863505ea277c5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Politico analysis and its central enforcement framing."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Commission’s official release confirmed the same prohibition and effective date.",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Commission: EU ban on AI nudification apps starts to apply",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+            "source_type": "official_eu_press_release",
+            "evidence_used": true
+          },
+          {
+            "title": "Politico analysis: Europe’s “nudifier” ban tests limits of policing AI-powered internet",
+            "url": "https://www.politico.eu/",
+            "source_type": "news_analysis",
+            "evidence_used": true,
+            "note": "Exact-title search recovered the headline and enforcement focus; official Commission source used to verify the underlying event."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The article discusses how the newly applicable prohibition may be enforced across AI services and platforms. The Commission’s own 2 December release confirms the ban’s application and the parallel DSA information requests to major platforms."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "REPEATED_EVENT_COVERAGE",
+        "confidence": "medium",
+        "reason": "Drop: it is secondary analysis of the same effective-date event covered by the official Commission release in record 15, with no separate policy or R&I development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Europe’s “nudifier” ban tests limits of policing AI-powered internet",
+      "reader_what": "A Politico analysis discusses enforcement challenges around the EU AI Act prohibition on AI systems generating non-consensual intimate material.",
+      "reader_why": "Drop: it is secondary analysis of the same effective-date event covered by the official Commission release in record 15, with no separate policy or R&I development.",
+      "reader_more": "The article discusses how the newly applicable prohibition may be enforced across AI services and platforms. The Commission’s own 2 December release confirms the ban’s application and the parallel DSA information requests to major platforms.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "News analysis of AI Act enforcement",
+        "research_question": "What enforcement challenges arise as the EU AI Act prohibition on nudification systems starts to apply?",
+        "main_finding": "The article analyses enforcement challenges around the same AI Act prohibition announced in the official Commission release.",
+        "method_or_basis": "Politico headline and article summary cross-checked against the Commission’s official effective-date announcement.",
+        "eu_relevance": "AI governance is relevant, but this record adds no distinct dateable development beyond the official item retained in record 15.",
+        "qualification": "The Politico item is secondary analysis of the same AI Act prohibition effective-date event covered by the official Commission release in record 15. It does not establish a separate policy action or independent R&I development.",
+        "radar_relevance": "Drop: it is secondary analysis of the same effective-date event covered by the official Commission release in record 15, with no separate policy or R&I development.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "The underlying AI Act prohibition is retained once through the official Commission item in record 15; this article is repeated coverage rather than a distinct new development."
+        ],
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMijwFBVV95cUxNOXRZNWtZUnlCYXVjeTRKSlBnakRlcmpvNVh6bEotUVJnYVpXSm82b0R3aDdtd3lVX3RFN1ZRVXpfaDFEdG96OGd0ZHlEaDBxbDRaa0hCazJENFpkQnlGZWVHLWlGV243Zk1aLUdQZmdKaVZQV1ExRjFsSU5QWmZzVDI0YkZXQXRZNF9YdW1UOA?oc=5",
+      "source_hash": "505ff2c1",
+      "identity_hash": "d201921398a0e83c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Science news item and its Gaia DR4 subject."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "ESA’s official 2 December Gaia DR4 release confirmed the dataset scale and thousands of possible exoplanets.",
+            "url": "https://www.esa.int/ga/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "ESA: Gaia unveils two-billion-star map of our galaxy and beyond",
+            "url": "https://www.esa.int/ga/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+            "source_type": "official_space_agency_release",
+            "evidence_used": true
+          },
+          {
+            "title": "Science article: European satellite reveals a trove of giant planets",
+            "url": "https://www.science.org/",
+            "source_type": "science_news",
+            "evidence_used": true,
+            "note": "The Science headline and subject were matched; ESA’s release supplied the primary event evidence."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. ESA released Gaia DR4 on 2 December 2026, containing about 1.5 trillion observations of roughly 2.8 billion sources. The release includes thousands of possible exoplanets and 23 newly identified dormant black holes."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "high",
+        "reason": "Keep under C: the release is a dated, substantial output of a major European research infrastructure and expands the scientific data available for exoplanet research."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "European satellite reveals a trove of giant planets",
+      "reader_what": "The Science article reports on ESA’s Gaia Data Release 4, a major new astronomical dataset that enables the identification of thousands of possible exoplanets.",
+      "reader_why": "Keep under C: the release is a dated, substantial output of a major European research infrastructure and expands the scientific data available for exoplanet research.",
+      "reader_more": "ESA released Gaia DR4 on 2 December 2026, containing about 1.5 trillion observations of roughly 2.8 billion sources. The release includes thousands of possible exoplanets and 23 newly identified dormant black holes.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Science news report on an ESA data release",
+        "research_question": "What new astronomical data and potential exoplanet candidates have become available from Gaia?",
+        "main_finding": "Gaia DR4 makes a very large new astrometric dataset available and enables identification of thousands of possible giant exoplanets.",
+        "method_or_basis": "Science article identity matched to ESA’s official Gaia DR4 release page and mission data-release description.",
+        "eu_relevance": "Directly concerns European space-science infrastructure and a major ESA mission’s data output.",
+        "qualification": "The exoplanets are candidates, not all confirmed discoveries. Gaia DR4 is a release of observations collected by the existing ESA mission, not a newly launched spacecraft.",
+        "radar_relevance": "Keep under C: the release is a dated, substantial output of a major European research infrastructure and expands the scientific data available for exoplanet research.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "A major ESA data release is a concrete research-infrastructure output with new scientific data and research opportunities."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "ESA released Gaia Data Release 4 on 2 December 2026, making about 1.5 trillion observations of roughly 2.8 billion astronomical sources available, including thousands of possible exoplanet candidates.",
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Space Agency",
+            "class": "other"
+          },
+          "mechanism": "adds_capacity",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-02",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "effect",
+          "qualification": "The exoplanets are candidates, not all confirmed discoveries. Gaia DR4 is a release of observations collected by the existing ESA mission, not a newly launched spacecraft."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5",
+      "source_hash": "ea29a5ae",
+      "identity_hash": "8fe85a02121e8766",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Bloomberg headline and confirmed it is a Vanguard investment-strategy item."
+          },
+          {
+            "step": "author_year",
+            "outcome": "success",
+            "note": "A secondary synopsis confirmed the article’s focus on portfolio diversification and AI-market exposure.",
+            "url": "https://app.flash.im/terminal/categories/economy"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Bloomberg headline: Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says",
+            "url": "https://bloomberg.com/money",
+            "source_type": "publisher_headline",
+            "evidence_used": true,
+            "note": "Bloomberg Money search listing confirmed the headline; full article body was not accessible."
+          },
+          {
+            "title": "FLASH AI economy feed synopsis of the Bloomberg item",
+            "url": "https://app.flash.im/terminal/categories/economy",
+            "source_type": "secondary_synopsis",
+            "evidence_used": true,
+            "note": "Synopsis describes the item as investment-allocation commentary."
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The recovered synopsis frames Europe as a diversification option for investors seeking exposure beyond the US AI trade. It does not identify a new European AI investment, company action, research result or public policy measure."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "INVESTMENT_COMMENTARY",
+        "confidence": "medium",
+        "reason": "Drop: this is investment-allocation commentary, not evidence about the European R&I system or a dateable technology, policy or industrial development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says",
+      "reader_what": "A Bloomberg market commentary reports a Vanguard strategist’s view that European assets can diversify investor exposure to the AI boom.",
+      "reader_why": "Drop: this is investment-allocation commentary, not evidence about the European R&I system or a dateable technology, policy or industrial development.",
+      "reader_more": "The recovered synopsis frames Europe as a diversification option for investors seeking exposure beyond the US AI trade. It does not identify a new European AI investment, company action, research result or public policy measure.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Financial-market commentary",
+        "research_question": "How does a Vanguard strategist view European assets in relation to AI investment exposure?",
+        "main_finding": "The item is an investor-allocation commentary about diversification and market exposure.",
+        "method_or_basis": "Bloomberg headline and market synopsis recovered through exact-title search and a secondary market-news summary; full article text was not necessary to determine the work type and lack of R&I signal.",
+        "eu_relevance": "The item discusses financial portfolio allocation rather than European R&I funding, research capacity or industrial development.",
+        "qualification": "The available headline and synopsis describe an investor-allocation view from a Vanguard strategist, not a completed R&I study, new funding instrument, policy decision or industrial-capacity development.",
+        "radar_relevance": "Drop: this is investment-allocation commentary, not evidence about the European R&I system or a dateable technology, policy or industrial development.",
+        "route_evaluated": "A/B/C",
+        "route_reasons": [
+          "A fails because this is not an evidence-led R&I study; B fails because no reusable method is presented; C fails because no new R&I-relevant development is reported."
+        ],
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzJzQ0QwT3NPWEl4UGZXQnNBdm9DRWZzeU4ydjhoRV8tWUo5SlpzTmlpWjdQMEJDbkRzd1NpLXpfRHNER0tuX1ZmVjg5MDBsdkhfdkVTVk1tN21WUEJrNUxzUWpNejJOS2x4Mmk4WlpJc1ZjaTZiY3FQdk9fTThnYVlQNnNpWjlRN2xPcTk5LWRZdHFrcDZmOUhMaXpQei1OQ0RsTmVLak91STctRnc?oc=5",
+      "source_hash": "d11987e9",
+      "identity_hash": "fbd66bac3d138dd5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The Commission fusion-energy landing page was opened; the linked strategy communication was inspected in full.",
+            "url": "https://research-and-innovation.ec.europa.eu/research-area/energy/fusion-energy/eu-research-and-innovation_en"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official 13-page Commission Communication COM(2026)1170 final confirmed title, date, objectives and actions.",
+            "url": "https://research-and-innovation.ec.europa.eu/document/download/b57f60e6-bd54-4708-868c-41d5dd2a7824_en?filename=com_2026_1170_1_en_act.pdf"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Commission Communication COM(2026)1170: European Union strategy for fusion energy leadership",
+            "url": "https://research-and-innovation.ec.europa.eu/document/download/b57f60e6-bd54-4708-868c-41d5dd2a7824_en?filename=com_2026_1170_1_en_act.pdf",
+            "source_type": "official_commission_communication",
+            "evidence_used": true
+          },
+          {
+            "title": "European Commission fusion-energy landing page",
+            "url": "https://research-and-innovation.ec.europa.eu/research-area/energy/fusion-energy/eu-research-and-innovation_en",
+            "source_type": "official_eu_page",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The strategy aims to create the conditions for the EU’s first commercial fusion power plants to be built and enter operation, with the necessary infrastructure, critical technologies and regulatory framework developed by 2034. It proposes two enabling facilities and describes a €150m public-private partnership budget through 2027, including €77m from Euratom matched by industry."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "high",
+        "reason": "Keep under C: this is a dated Commission strategy with concrete actions on fusion research infrastructure, public-private investment, supply chains, regulation and skills."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "European Union strategy for fusion energy leadership",
+      "reader_what": "The Commission adopted a new EU Fusion Strategy to convert Europe’s scientific strength in fusion into industrial capability, infrastructure and commercial deployment.",
+      "reader_why": "Keep under C: this is a dated Commission strategy with concrete actions on fusion research infrastructure, public-private investment, supply chains, regulation and skills.",
+      "reader_more": "The strategy aims to create the conditions for the EU’s first commercial fusion power plants to be built and enter operation, with the necessary infrastructure, critical technologies and regulatory framework developed by 2034. It proposes two enabling facilities and describes a €150m public-private partnership budget through 2027, including €77m from Euratom matched by industry.",
+      "metadata_correction": {
+        "fields": {
+          "title": "European Union strategy for fusion energy leadership",
+          "source": "European Commission",
+          "authors": "European Commission",
+          "type": "Commission communication / strategy"
+        },
+        "unset": [],
+        "note": "The scanner captured the generic landing-page title. Corrected to the actual dated Commission Communication COM(2026)1170 final."
+      },
+      "deep_analysis": {
+        "work_kind": "European Commission communication / technology strategy",
+        "research_question": "What actions will the EU take to move fusion from research into industrial and commercial deployment?",
+        "main_finding": "The strategy proposes enabling facilities, public-private investment, a fusion-specific regulatory framework and supply-chain development to support commercial fusion energy.",
+        "method_or_basis": "Official Commission Communication COM(2026)1170 final, dated 2 December 2026; inspected the full 13-page PDF, including strategic objectives and actions.",
+        "eu_relevance": "Directly concerns EU fusion research infrastructure, industrial capacity, strategic autonomy, R&I funding and the transition from research to deployment.",
+        "qualification": "The strategy is a Commission communication and roadmap. It aims to create the conditions and infrastructure for commercial fusion plants by 2034; the two enabling facilities are proposed, with site selection and construction still ahead.",
+        "radar_relevance": "Keep under C: this is a dated Commission strategy with concrete actions on fusion research infrastructure, public-private investment, supply chains, regulation and skills.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "The Commission communication COM(2026)1170 is a new strategic policy development with concrete R&I, infrastructure and industrialisation actions."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The Commission’s EU Fusion Strategy proposes two new enabling technology facilities and a coordinated research-to-industry pathway to develop the infrastructure, critical technologies and regulatory framework needed for commercial fusion plants by 2034.",
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-02",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The strategy is a Commission communication and roadmap. It aims to create the conditions and infrastructure for commercial fusion plants by 2034; the two enabling facilities are proposed, with site selection and construction still ahead."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWpEOTB0VDNpUVBaMmktU3Rja0UzcGNBYVRlaks0MFJWQU8wVHg5Z25MaHZPMnhvRGF6d1hTSmlSbm5TRUE1cTQ5VTVoT2VSQ2hlX2JjeDhsLTRnUVZDSTVtRmllc2FXMVFsSVVaem15bm51dmJQSzZTRHk4UnNoeWZCY3JrNC1haXhxREhHcw?oc=5",
+      "source_hash": "7451c5b6",
+      "identity_hash": "5208e69751536a6f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The official Shaping Europe’s Digital Future press release was opened and its effective-date provisions read.",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Commission page confirmed the ban, enforcement actors, DSA requests and consultation reference.",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Commission: EU ban on AI nudification apps starts to apply",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+            "source_type": "official_eu_press_release",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The Commission states that the specified systems cannot be placed on the EU market, put into service or used in the EU. It also sent DSA requests for information to Google Play, Apple App Store, Google Search and Meta about the availability and mitigation of nudification apps."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "medium",
+        "reason": "Keep under C: it is a concrete, dateable EU AI-governance change affecting AI-system providers, deployers and the European AI market."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "EU ban on AI “nudification” apps starts to apply",
+      "reader_what": "From 2 December 2026, the AI Act prohibitions apply to AI systems generating non-consensual sexually explicit or intimate material and child sexual abuse material; the Commission also began DSA information requests to major platforms.",
+      "reader_why": "Keep under C: it is a concrete, dateable EU AI-governance change affecting AI-system providers, deployers and the European AI market.",
+      "reader_more": "The Commission states that the specified systems cannot be placed on the EU market, put into service or used in the EU. It also sent DSA requests for information to Google Play, Apple App Store, Google Search and Meta about the availability and mitigation of nudification apps.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "European Commission press release / AI governance implementation",
+        "research_question": "What new AI Act prohibitions began applying in the EU on 2 December 2026?",
+        "main_finding": "The AI Act now prohibits specified AI systems generating non-consensual intimate material and child sexual abuse material, with related DSA oversight requests to major platforms.",
+        "method_or_basis": "Official Commission press release on the effective date, scope, enforcement and related DSA requests; linked draft guidance is treated separately in record 16.",
+        "eu_relevance": "Directly concerns EU AI governance and the regulatory conditions under which AI systems are developed, offered and used in the European market.",
+        "qualification": "This is a specific AI-governance prohibition affecting defined harmful AI systems, not a general ban on generative AI. The Commission also opened a separate consultation on implementation guidance, captured in record 16.",
+        "radar_relevance": "Keep under C: it is a concrete, dateable EU AI-governance change affecting AI-system providers, deployers and the European AI market.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "The AI Act prohibitions became applicable on 2 December 2026 and the Commission initiated parallel DSA oversight actions."
+        ],
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "From 2 December 2026, the AI Act prohibits placing on the EU market, putting into service or using AI systems that generate non-consensual sexually explicit or intimate material and child sexual abuse material.",
+          "object": "ai.governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "regulates",
+          "direction": "contracts",
+          "status": "in_force",
+          "status_date": "2026-12-02",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a specific AI-governance prohibition affecting defined harmful AI systems, not a general ban on generative AI. The Commission also opened a separate consultation on implementation guidance, captured in record 16."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT0FnNVZiNS1JX2FBODhjRW5vU1M4SnhsYndJYlhPM1p5UHVyX0tVdDlqWkdIWjBpLTRtM0NBN0pPWXZDbGdmcGU4bm1oM2dIVi1UM3gzMjZSbEx4SlA4TVZWMm5NU2FDbFE5SE1WWDdBbEpBMVZwdkFneFZKRWdJZGltc0RYQlN4aERJOW42Z1h2blRGQVRjQ21tcXR2d3QtRWpMd3NJbnpRNktTVlk0ZndIZGtIb1NoS0EwalpvbWsxN2ZSRkdxOUJ2NW51S2NHZEhPWmZtSFFudVpoR242M0xRWGt6dw?oc=5",
+      "source_hash": "b980c429",
+      "identity_hash": "261c2ae176013dd9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The official consultation page was opened and read.",
+            "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Commission page confirmed opening/closing dates, legal references and stakeholder scope.",
+            "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Commission consultation on draft guidelines for prohibited AI practices",
+            "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+            "source_type": "official_eu_consultation",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The consultation opened on 2 December 2026 and closes on 8 January 2027. The draft addendum clarifies the scope of the prohibitions, provider and deployer responsibilities, mitigation measures and circumstances in which systems fall within or outside the rules."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "medium",
+        "reason": "Keep under C: this is a separate, dateable implementation step that seeks input from AI providers, developers, academia, research institutions, civil society and public authorities."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Consultation on draft guidelines on prohibited AI practices for systems generating non-consensual intimate material and child sexual abuse material",
+      "reader_what": "The Commission opened a public consultation on draft guidelines explaining how the AI Act prohibitions apply to specified AI systems and their providers and deployers.",
+      "reader_why": "Keep under C: this is a separate, dateable implementation step that seeks input from AI providers, developers, academia, research institutions, civil society and public authorities.",
+      "reader_more": "The consultation opened on 2 December 2026 and closes on 8 January 2027. The draft addendum clarifies the scope of the prohibitions, provider and deployer responsibilities, mitigation measures and circumstances in which systems fall within or outside the rules.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "European Commission public consultation / draft guidelines",
+        "research_question": "How should the new AI Act prohibitions on specified harmful AI systems be interpreted and implemented consistently?",
+        "main_finding": "The Commission seeks stakeholder feedback on draft guidelines for providers, deployers, developers, academia and research institutions.",
+        "method_or_basis": "Official consultation page inspected; opening and closing dates and draft-guideline scope verified.",
+        "eu_relevance": "Directly concerns EU AI governance and obligations for AI system providers, deployers, developers and research institutions.",
+        "qualification": "The consultation concerns draft guidance, not a new amendment to the AI Act. The underlying prohibitions already apply from 2 December 2026; the consultation closes on 8 January 2027.",
+        "radar_relevance": "Keep under C: this is a separate, dateable implementation step that seeks input from AI providers, developers, academia, research institutions, civil society and public authorities.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "The Commission opened a distinct public consultation on implementation guidance, separate from the effective-date announcement in record 15."
+        ],
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The Commission opened a consultation from 2 December 2026 to 8 January 2027 on draft guidelines clarifying the AI Act prohibitions for systems generating non-consensual intimate material and child sexual abuse material.",
+          "object": "ai.governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "call_open",
+          "status_date": "2026-12-02",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The consultation concerns draft guidance, not a new amendment to the AI Act. The underlying prohibitions already apply from 2 December 2026; the consultation closes on 8 January 2027."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVMtSzNWVWVrUGxPdUFaQU9SN3RuWEhNenRBMXFjMUhPT0lvUVYtbkVQVEpHbkJlTHdBMGlldlhjME1wODhhVFRwLUVaejM4RkFHOUlKYUpSckVFWWtSYmNsRzJLWUpzakk4QTZ1aDJZTFppa0psY2Y3blhtcUF1N1hsQ0o2TlJaOVZuY3VHc1M0TjR3dEhjMmc4bXQyd3pYZ1p0WEpOX3lGd1E?oc=5",
+      "source_hash": "64da8f7c",
+      "identity_hash": "2da778cc30957340",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The Commission news item was located and matched to the same effective-date announcement."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search confirmed that the item concerns the same 2 December 2026 AI Act ban."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The detailed Commission press release was used to verify the underlying event.",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Commission: EU ban on AI nudification apps starts to apply",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+            "source_type": "official_eu_press_release",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The announcement describes the same prohibitions on AI systems generating non-consensual intimate material and child sexual abuse material. The more detailed Commission press release in record 15 is retained as the canonical event record."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "REPEATED_EVENT_COVERAGE",
+        "confidence": "high",
+        "reason": "Drop: this is a second official news page covering the same effective-date event already retained in record 15; no separate R&I policy development is identified."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "AI Act ban on nudification apps starts applying",
+      "reader_what": "A Commission news item announces that the AI Act ban on nudification apps starts applying on 2 December 2026.",
+      "reader_why": "Drop: this is a second official news page covering the same effective-date event already retained in record 15; no separate R&I policy development is identified.",
+      "reader_more": "The announcement describes the same prohibitions on AI systems generating non-consensual intimate material and child sexual abuse material. The more detailed Commission press release in record 15 is retained as the canonical event record.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Commission news item / repeated event coverage",
+        "research_question": "When did the AI Act prohibition on nudification apps start applying?",
+        "main_finding": "The item announces the same 2 December 2026 effective date covered by record 15.",
+        "method_or_basis": "Commission news item compared with the more detailed official Shaping Europe’s Digital Future press release.",
+        "eu_relevance": "AI governance is relevant, but this record does not add a distinct signal beyond record 15.",
+        "qualification": "The Commission article reports the same 2 December 2026 effective-date event already represented by the more detailed Shaping Europe’s Digital Future press release in record 15; it adds no distinct action.",
+        "radar_relevance": "Drop: this is a second official news page covering the same effective-date event already retained in record 15; no separate R&I policy development is identified.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "This record repeats the same effective-date event and does not add a distinct decision, implementation action or independent evidence product."
+        ],
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXZTTDAxaWQzazBhM0xLQ3c3N1ExLVc5MFNvS1BRQVBlVWxHT0wxN1l1VjFfQjNNdktHblZIZDIyd0RTU2pvaHVoX2NwVjY4X3FGTFN3SGFRQUppdTFSMjVZazRCSGtianhyeGVqSFJkdVdsVnVVS0dicUZaNEFreHBQWkZrNUQxWXdWOXZLcXBTV1d1REtYd1htbmEzVE02djB3RGQyLWRJV3JU?oc=5",
+      "source_hash": "66a6e9df",
+      "identity_hash": "f9086e65dabc4b2a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Euronews article and its direct page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The full Euronews article was inspected and confirmed as a stock-performance ranking.",
+            "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Euronews: European AI stocks – 10 biggest winners since ChatGPT’s launch",
+            "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch",
+            "source_type": "news_article",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The article compares listed companies and share-price winners across AI-related infrastructure and technology markets. Market returns alone do not establish changes in European research capacity, innovation performance or industrial capability."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "FINANCIAL_MARKET_RANKING",
+        "confidence": "high",
+        "reason": "Drop: this is a stock-market performance ranking, not a substantive R&I study or a dateable R&I development."
+      },
+      "duplicate": {
+        "status": "review",
+        "duplicate_of": null,
+        "note": "Likely same Euronews article as record 19: same publication date and substantially identical title, but the package did not supply an explicit canonical duplicate relation. Kept unique work status unresolved and flagged for review."
+      },
+      "reader_title": "European AI stocks: Here are the 10 biggest winners since ChatGPT’s launch",
+      "reader_what": "A Euronews market article ranks European-listed AI-related stocks by share-price performance since ChatGPT launched.",
+      "reader_why": "Drop: this is a stock-market performance ranking, not a substantive R&I study or a dateable R&I development.",
+      "reader_more": "The article compares listed companies and share-price winners across AI-related infrastructure and technology markets. Market returns alone do not establish changes in European research capacity, innovation performance or industrial capability.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Financial-market ranking article",
+        "research_question": "Which European-listed AI-related stocks have gained most since ChatGPT’s launch?",
+        "main_finding": "The article ranks stock-market winners by share-price performance.",
+        "method_or_basis": "Euronews article read; content confirmed as a market ranking rather than an R&I evidence product.",
+        "eu_relevance": "The article concerns listed-equity performance rather than European R&I systems or new technological capacity.",
+        "qualification": "The article ranks publicly traded companies by share-price performance since ChatGPT’s launch. It does not provide an evidence-led assessment of European R&I capacity or report a new policy, research or industrial development.",
+        "radar_relevance": "Drop: this is a stock-market performance ranking, not a substantive R&I study or a dateable R&I development.",
+        "route_evaluated": "A/C",
+        "route_reasons": [
+          "A fails because the article is not an evidence-led R&I study; C fails because it reports no new policy, research output or capacity change."
+        ],
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch",
+      "source_hash": "79f5ea70",
+      "identity_hash": "f195791dd8105564",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The direct Euronews page stored in the package was opened and read.",
+            "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The article text confirmed that the work is a share-price ranking.",
+            "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Euronews: European AI stocks – 10 biggest winners since ChatGPT’s launch",
+            "url": "https://www.euronews.com/2026/12/02/european-ai-stocks-here-are-the-10-biggest-winners-since-chatgpts-launch",
+            "source_type": "news_article",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The direct Euronews page covers listed companies and share-price performance. The source does not establish changes in European research capacity, innovation performance or industrial capability."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "FINANCIAL_MARKET_RANKING",
+        "confidence": "high",
+        "reason": "Drop: this is a stock-market performance ranking, not a substantive R&I study or a dateable R&I development."
+      },
+      "duplicate": {
+        "status": "review",
+        "duplicate_of": null,
+        "note": "Likely same Euronews article as record 18: this record has the direct article URL while record 18 has a Google News pointer. The package did not supply an explicit canonical duplicate relation, so flagged for review rather than asserting duplicate status."
+      },
+      "reader_title": "European AI stocks: Here are the 10 biggest winners since ChatGPT’s launch",
+      "reader_what": "A Euronews article ranks European-listed AI-related stocks by share-price performance since ChatGPT launched.",
+      "reader_why": "Drop: this is a stock-market performance ranking, not a substantive R&I study or a dateable R&I development.",
+      "reader_more": "The direct Euronews page covers listed companies and share-price performance. The source does not establish changes in European research capacity, innovation performance or industrial capability.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Financial-market ranking article",
+        "research_question": "Which European-listed AI-related stocks have gained most since ChatGPT’s launch?",
+        "main_finding": "The article ranks stock-market winners by share-price performance.",
+        "method_or_basis": "The direct Euronews page stored in the package was inspected; its subject is a market ranking.",
+        "eu_relevance": "The article concerns listed-equity performance rather than European R&I systems or new technological capacity.",
+        "qualification": "The article ranks publicly traded companies by share-price performance since ChatGPT’s launch. It does not provide an evidence-led assessment of European R&I capacity or report a new policy, research or industrial development.",
+        "radar_relevance": "Drop: this is a stock-market performance ranking, not a substantive R&I study or a dateable R&I development.",
+        "route_evaluated": "A/C",
+        "route_reasons": [
+          "A fails because the article is not an evidence-led R&I study; C fails because it reports no new policy, research output or capacity change."
+        ],
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/02/planet-labs-expands-berlin-satellite-production-for-german-defence-and-economy",
+      "source_hash": "b0a2aafd",
+      "identity_hash": "7d808d29b6b1418c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The direct Euronews article in the package was opened and read.",
+            "url": "https://www.euronews.com/2026/12/02/planet-labs-expands-berlin-satellite-production-for-german-defence-and-economy"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Planet’s investor/news release confirmed the facility opening on 22 September 2026 and its manufacturing purpose.",
+            "url": "https://investors.planet.com/news/default.aspx?LanguageId=1"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Euronews: Planet Labs expands Berlin satellite production",
+            "url": "https://www.euronews.com/2026/12/02/planet-labs-expands-berlin-satellite-production-for-german-defence-and-economy",
+            "source_type": "news_article",
+            "evidence_used": true
+          },
+          {
+            "title": "Planet Labs investor news release listing",
+            "url": "https://investors.planet.com/news/default.aspx?LanguageId=1",
+            "source_type": "company_primary_source",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The Berlin facility is Planet Labs’ first manufacturing site outside the United States and is expected to increase production capacity, with up to 60 satellites a year in the longer-term plan. The company is US-owned, and the opening was announced on 22 September 2026; the 2 December Euronews article is subsequent coverage."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "high",
+        "reason": "Keep under C: the facility is a concrete change in European space-industrial capacity with civilian and defence-relevant applications."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Planet Labs expands Berlin satellite production for German defence and economy",
+      "reader_what": "Planet Labs opened a satellite manufacturing facility in Berlin, adding local production capacity for its Earth-observation satellite business and German public-sector customers.",
+      "reader_why": "Keep under C: the facility is a concrete change in European space-industrial capacity with civilian and defence-relevant applications.",
+      "reader_more": "The Berlin facility is Planet Labs’ first manufacturing site outside the United States and is expected to increase production capacity, with up to 60 satellites a year in the longer-term plan. The company is US-owned, and the opening was announced on 22 September 2026; the 2 December Euronews article is subsequent coverage.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "News report on satellite manufacturing facility opening",
+        "research_question": "Does Planet Labs’ Berlin site add satellite manufacturing capacity in Europe?",
+        "main_finding": "The Berlin facility adds local production capacity for a US-owned satellite operator and is relevant to German space and defence-related industrial activity.",
+        "method_or_basis": "Euronews article inspected and cross-checked against Planet’s official September 2026 facility announcement; event date corrected to 22 September 2026.",
+        "eu_relevance": "Directly concerns satellite manufacturing and dual-use space-industrial capacity in Germany, with an explicit caveat about US ownership and control.",
+        "qualification": "Planet Labs is a US-owned company. The Berlin facility adds manufacturing activity in Germany, but it does not confer EU ownership or independent European control of the satellite fleet; the official company announcement dates the opening to 22 September 2026.",
+        "radar_relevance": "Keep under C: the facility is a concrete change in European space-industrial capacity with civilian and defence-relevant applications.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "A new satellite manufacturing facility opened in Germany, representing a dateable addition to European space-industrial capacity."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "Planet Labs opened a satellite manufacturing facility in Berlin on 22 September 2026, adding local production capacity in Germany for its Earth-observation satellite business.",
+          "object": "innovation.dual_use",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Planet Labs",
+            "class": "company"
+          },
+          "mechanism": "adds_capacity",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2026-09-22",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "company_in_eu",
+            "countries": [
+              "DE"
+            ]
+          },
+          "kind": "effect",
+          "qualification": "Planet Labs is a US-owned company. The Berlin facility adds manufacturing activity in Germany, but it does not confer EU ownership or independent European control of the satellite fleet; the official company announcement dates the opening to 22 September 2026."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFJDMGxCcFNlUVYxNzhTcHVGX3Nvc0JjakRtWGpsWVFBSXNtU0YxRGhaOV9Da0ZLSU1zTzVpWHd3RlU2VVhFOUhQby1GZ3MwSFBHYXZlLUd4MlZMeGFyZEhqOFpSb1VNNlZ1NjdMVFg3QWZ0V0tQMTBEUGIyME1MaWpxb2NHRXVuZE5fTklaWklWdjNOa2dsdDVUQ2VLS0laamo1MWF6eWtsV2hYbGZnU2xSeGlDNm5qMVN4Sg?oc=5",
+      "source_hash": "5120d2fb",
+      "identity_hash": "c0ed1a365d83df6c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Reuters report and the company’s funding announcement."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Quandela’s official newsroom announcement confirmed the €130m round and planned facilities.",
+            "url": "https://www.quandela.com/fr/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Quandela official announcement: €130m to scale fault-tolerant quantum computing",
+            "url": "https://www.quandela.com/fr/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/",
+            "source_type": "company_primary_source",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. Quandela says the funding will support production scale-up, a new Munich cleanroom and expanded manufacturing at Paris-Saclay. The company describes an increase from thousands to millions of components per year as a target, not completed output."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "high",
+        "reason": "Keep under C: this is a concrete financing and industrial-scale-up development in a strategic European quantum technology sector."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Quandela raises €130 million to expand quantum chip production in Europe",
+      "reader_what": "French quantum company Quandela raised €130m to scale photonic quantum-computing manufacturing in France and Germany.",
+      "reader_why": "Keep under C: this is a concrete financing and industrial-scale-up development in a strategic European quantum technology sector.",
+      "reader_more": "Quandela says the funding will support production scale-up, a new Munich cleanroom and expanded manufacturing at Paris-Saclay. The company describes an increase from thousands to millions of components per year as a target, not completed output.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Company funding and industrialisation announcement",
+        "research_question": "How will Quandela use its €130m funding round to scale European photonic quantum-computing production?",
+        "main_finding": "The company plans to expand manufacturing in France and Germany, including a Munich cleanroom and a larger Paris-Saclay line.",
+        "method_or_basis": "Quandela’s own newsroom announcement confirmed the €130m round, manufacturing plans and future roadmap milestones.",
+        "eu_relevance": "Directly concerns European quantum hardware manufacturing, pilot-line scale-up and industrial capability.",
+        "qualification": "The €130m funding round is raised, but the Munich cleanroom and expanded Paris-Saclay manufacturing capacity are planned next steps, not completed facilities. The company’s 2028–2029 fault-tolerant-computing milestones remain roadmap targets.",
+        "radar_relevance": "Keep under C: this is a concrete financing and industrial-scale-up development in a strategic European quantum technology sector.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "A €130m financing round was completed and is explicitly tied to European quantum manufacturing capacity and industrialisation."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "Quandela raised €130 million to scale photonic quantum-computing manufacturing in France and Germany, including a planned Munich cleanroom and expanded Paris-Saclay production line.",
+          "object": "quantum.pilot_line",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Quandela",
+            "class": "company"
+          },
+          "mechanism": "invests",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-01",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "company_in_eu",
+            "countries": [
+              "FR",
+              "DE"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The €130m funding round is raised, but the Munich cleanroom and expanded Paris-Saclay manufacturing capacity are planned next steps, not completed facilities. The company’s 2028–2029 fault-tolerant-computing milestones remain roadmap targets."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXFwNEtRdVFjaFROSVFCUVVGSkk2Zlk2OEk1Y2txa2FjNktyQUNnOXU3ZXpqZi1kRmhxQ0d5T0llWlo4X3VPVXI2aEtlYVgwQVhoXzhENEVXb3Zoa1VXUWF4dmtsRHhfV0lxeVRSMmw3UVJydG9TNThiUUwtSzdOWjlpR2xtd2dwampERnNxR2tSNlNsc1BJRU1JT0Z3TFgxOWhmcXhfNTdpRjJuNlpET3pNaUhXMWl3cEhscG5wbjY?oc=5",
+      "source_hash": "84795d37",
+      "identity_hash": "6eac2f4fbf5b9d55",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS pointer did not resolve in the reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the Reuters report and the Commission statement."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Commission press statement confirmed receipt of the industrial AI blueprint and its author.",
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "European Commission press statement: President von der Leyen receives blueprint to power Europe’s economy with industrial AI",
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
+            "source_type": "official_eu_press_statement",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The blueprint recommends action on data sharing, compute capacity, financing, skills and sectoral deployment. The Commission said it would review the recommendations and assess next steps in March 2027."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "confidence": "medium",
+        "reason": "Keep under C: the delivery of a Commission-commissioned industrial-AI blueprint is a dateable policy-development signal directly tied to European AI capability and industrial adoption."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "EU official sounds alarm on Europe’s AI lag",
+      "reader_what": "The Commission’s special envoy for industrial AI delivered a blueprint with ten initiatives to accelerate industrial AI adoption and strengthen Europe’s industrial AI position.",
+      "reader_why": "Keep under C: the delivery of a Commission-commissioned industrial-AI blueprint is a dateable policy-development signal directly tied to European AI capability and industrial adoption.",
+      "reader_more": "The blueprint recommends action on data sharing, compute capacity, financing, skills and sectoral deployment. The Commission said it would review the recommendations and assess next steps in March 2027.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Special-envoy policy blueprint / news report",
+        "research_question": "What measures does the Commission’s special envoy recommend to accelerate industrial AI adoption in Europe?",
+        "main_finding": "The envoy delivered a ten-initiative blueprint addressing compute, data, financing, skills and industrial deployment.",
+        "method_or_basis": "Reuters reporting cross-checked against the Commission’s official press statement announcing receipt of the blueprint.",
+        "eu_relevance": "Directly concerns European industrial AI adoption, compute and data capacity, technology deployment and competitiveness.",
+        "qualification": "The blueprint is advisory, not adopted Commission policy. The Commission said it would review the recommendations and assess next steps in March 2027; the envoy’s urgency assessment is not an EU target.",
+        "radar_relevance": "Keep under C: the delivery of a Commission-commissioned industrial-AI blueprint is a dateable policy-development signal directly tied to European AI capability and industrial adoption.",
+        "route_evaluated": "C",
+        "route_reasons": [
+          "A new advisory blueprint was delivered to the Commission and sets out concrete proposals for European industrial AI adoption; the recommendations are not yet adopted policy."
+        ],
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The Commission’s special envoy for industrial AI delivered a blueprint with ten initiatives to accelerate industrial AI adoption in Europe, including proposals on compute, data, financing, skills and sectoral deployment.",
+          "object": "ai.adoption",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Jim Hagemann Snabe, Special Envoy for Industrial AI",
+            "class": "other"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-11-30",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The blueprint is advisory, not adopted Commission policy. The Commission said it would review the recommendations and assess next steps in March 2027; the envoy’s urgency assessment is not an EU target."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiX0FVX3lxTE82U1BhVkI3QzVKYTNLZTZlZ3BmXy0wNko1QWJ0Z0h3a3NTcXlqZl9iNUJhZjZ0WWE3NnU4VWpCZnRicGw1aFNWMGEzMExOc2t4bVpGNlh6aWEtcVRIX3o4?oc=5",
+      "source_hash": "77dae5fb",
+      "identity_hash": "405375b7adad0675",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The Nature Communications article was opened and the abstract and results inspected.",
+            "url": "https://www.nature.com/articles/s41467-026-78681-9"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The full Nature article confirmed the eight-model ensemble and 2050 scenario range.",
+            "url": "https://www.nature.com/articles/s41467-026-78681-9"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Nature Communications: A multi-model analysis of hydrogen uptake in a climate-neutral Europe",
+            "url": "https://www.nature.com/articles/s41467-026-78681-9",
+            "source_type": "publisher_full_text",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. Across the eight models, hydrogen uptake in 2050 ranges from 0.3 to 11.7 EJ, with an average of about 4 EJ. Use is concentrated mainly in industry and synthetic fuels, with limited direct use in power, transport and buildings."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "confidence": "medium",
+        "reason": "Keep under A, Route 2: it provides substantive evidence about the potential trajectory of a strategic clean technology in Europe, while remaining a scenario analysis rather than an R&D-capacity study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "A multi-model analysis of hydrogen uptake in a climate-neutral Europe",
+      "reader_what": "A Nature Communications study compares eight integrated-assessment models to estimate hydrogen’s role in a climate-neutral European energy system.",
+      "reader_why": "Keep under A, Route 2: it provides substantive evidence about the potential trajectory of a strategic clean technology in Europe, while remaining a scenario analysis rather than an R&D-capacity study.",
+      "reader_more": "Across the eight models, hydrogen uptake in 2050 ranges from 0.3 to 11.7 EJ, with an average of about 4 EJ. Use is concentrated mainly in industry and synthetic fuels, with limited direct use in power, transport and buildings.",
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "note": ""
+      },
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed multi-model energy-system study",
+        "research_question": "How much hydrogen could be used in a climate-neutral European energy system, and in which sectors?",
+        "main_finding": "Eight integrated-assessment models produce a wide range of 2050 hydrogen uptake scenarios, with most use concentrated in industry and synthetic fuels.",
+        "method_or_basis": "Nature Communications full article and abstract inspected; model ensemble, scenario range and sectoral results checked.",
+        "eu_relevance": "The paper concerns a strategic clean technology and Europe’s long-term transition pathway; it does not directly measure European R&D spending or current industrial capacity.",
+        "qualification": "These are modelled scenario ranges from eight integrated-assessment models, not observed uptake or a single forecast. The study finds limited direct hydrogen use in power, transport and buildings and an average 2050 share of about 7% of final energy.",
+        "radar_relevance": "Keep under A, Route 2: it provides substantive evidence about the potential trajectory of a strategic clean technology in Europe, while remaining a scenario analysis rather than an R&D-capacity study.",
+        "route_evaluated": "A",
+        "route_reasons": [
+          "The completed peer-reviewed study is Europe-focused and provides evidence on the trajectory and potential role of hydrogen as a strategic clean technology."
+        ],
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "An ensemble of eight integrated-assessment models estimates hydrogen uptake in a climate-neutral Europe at 0.3–11.7 EJ by 2050, with an average of about 4 EJ and use concentrated mainly in industry and synthetic fuels.",
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Authors of the Nature Communications study",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-10-15",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "These are modelled scenario ranges from eight integrated-assessment models, not observed uptake or a single forecast. The study finds limited direct hydrogen use in power, transport and buildings and an average 2050 share of about 7% of final energy."
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:07ff6ca3b021f2c1",
+      "source_hash": "471a575b",
+      "identity_hash": "549e3d94a55dbac1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The DOI endpoint was not directly readable in the first attempt.",
+            "url": "https://doi.org/10.1016/j.techfore.2025.124416"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Exact DOI/title search located the publisher record and abstract/results."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The institutional repository PDF excerpt and publisher record confirmed title, sample and online publication date.",
+            "url": "https://content.openalex.org/works/W4416219806.pdf"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "title": "Technological Forecasting and Social Change article, DOI 10.1016/j.techfore.2025.124416",
+            "url": "https://doi.org/10.1016/j.techfore.2025.124416",
+            "source_type": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "title": "Institutional repository copy of the article",
+            "url": "https://content.openalex.org/works/W4416219806.pdf",
+            "source_type": "repository_pdf",
+            "evidence_used": true
+          }
+        ],
+        "identity_note": "Identity matched to the supplied record by title/date/source and corroborating publisher or institutional material. The article links patent and proposal information for EU-28 SME Instrument applicants. It finds that innovation coherence and financial slack are positively associated with funding success; the core patenting-applicant analysis uses 4,900 proposals from 2,682 firms."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "confidence": "high",
+        "reason": "Keep as the historical A item: its substantive object is an EU R&I funding instrument and the factors associated with SME success in competitive innovation funding."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": null,
+        "note": "No exact same-work duplicate was supplied in the package duplicate candidates."
+      },
+      "reader_title": "Innovation coherence, financial slack, and SMEs’ success in competitive innovation policies",
+      "reader_what": "A peer-reviewed study analyses how innovation coherence and firms’ financial slack relate to success in the Horizon 2020 SME Instrument.",
+      "reader_why": "Keep as the historical A item: its substantive object is an EU R&I funding instrument and the factors associated with SME success in competitive innovation funding.",
+      "reader_more": "The article links patent and proposal information for EU-28 SME Instrument applicants. It finds that innovation coherence and financial slack are positively associated with funding success; the core patenting-applicant analysis uses 4,900 proposals from 2,682 firms.",
+      "metadata_correction": {
+        "fields": {
+          "date": "2025-11-12"
+        },
+        "unset": [],
+        "note": "Corrected to the article’s first online publication date (12 November 2025); the article was later assigned to the February 2026 journal issue."
+      },
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical article / historical programme evaluation",
+        "research_question": "How do innovation coherence and financial slack relate to SME success in competitive innovation funding?",
+        "main_finding": "The study finds positive associations between proposal–patent innovation coherence, financial slack and funding success in the Horizon 2020 SME Instrument.",
+        "method_or_basis": "Full article abstract and methods/results descriptions checked against the publisher DOI record and the institutional repository copy; the PDF excerpt confirms the online publication date.",
+        "eu_relevance": "Directly concerns EU competitive R&I funding and SME innovation policy, but the programme and application data are historical.",
+        "qualification": "The study concerns the historical Horizon 2020 SME Instrument and applications from 2014–2019. The innovation-coherence analysis uses a patenting-applicant subset of 4,900 proposals from 2,682 firms; findings should not be treated as current EIC eligibility or grant-selection criteria.",
+        "radar_relevance": "Keep as the historical A item: its substantive object is an EU R&I funding instrument and the factors associated with SME success in competitive innovation funding.",
+        "route_evaluated": "A",
+        "route_reasons": [
+          "The work is a completed empirical study of an EU research and innovation funding instrument, with a clear historical funding-policy focus."
+        ],
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "id": "claim_1",
+          "text": "The study finds that innovation coherence between SMEs’ patent portfolios and Horizon 2020 SME Instrument proposals, together with firms’ financial slack, is positively associated with funding success.",
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Authors of the Technological Forecasting and Social Change study",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2025-11-12",
+          "status_date_precision": "day",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The study concerns the historical Horizon 2020 SME Instrument and applications from 2014–2019. The innovation-coherence analysis uses a patenting-applicant subset of 4,900 proposals from 2,682 firms; findings should not be treated as current EIC eligibility or grant-selection criteria."
+        }
+      ]
+    }
+  ]
+}
