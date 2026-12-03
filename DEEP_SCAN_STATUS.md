@@ -16,7 +16,7 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261203T091405Z-84e3226e96af`
+- Current package: `worker-a-20261203T103322Z-84e3226e96af`
 - Assigned unresolved records: **24**
   1. `link:https://doi.org/10.1093/icc/dtag060` — Time to accelerate or slow down: how the German automotive industry copes with the entry of Chinese electric vehicles into the European market
   2. `link:https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf` — EIF Markets and Impact | Research and Market Insights
