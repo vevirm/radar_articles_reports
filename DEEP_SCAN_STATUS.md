@@ -6,9 +6,9 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4396** (Main **2394** + Historical **2002**)
-- Automatic queue still needing V2 verification: **100** (Main **59** + Historical **41**)
-- Currently assigned to workers: **100** (Main **59** + Historical **41**)
+- Authoritative V2 verified: **4429** (Main **2422** + Historical **2007**)
+- Automatic queue still needing V2 verification: **67** (Main **31** + Historical **36**)
+- Currently assigned to workers: **67** (Main **31** + Historical **36**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **53**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,8 +16,8 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261205T142010Z-f06f159c775a`
-- Assigned unresolved records: **29**
+- Current package: `worker-a-20261205T143550Z-f86d8e5741ee`
+- Assigned unresolved records: **32**
   1. `link:https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf` — EIF Markets and Impact | Research and Market Insights
   2. `link:https://doi.org/10.1016/j.techsoc.2026.103543` — Green innovation performance assessment in European Countries: A quartile-based decision support framework
   3. `link:https://era.gv.at/news-items/commission-adopts-first-action-plan-to-support-women-in-research-innovation-and-startups/` — Commission adopts first action plan to support women in research, innovation and startups
@@ -26,20 +26,11 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
   6. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVkyXzJXbEJfNDVfU2FiWHZSR1Z6cVdid2ZVYnZmd0xyWGRweEZXNlpwN1l4WXlwZkhPckFBQWg0WEhKSG1tSUlYNEk4OVhSLWZfUHlzd0RDbXJKbkV5T1NyUURtUEp3TDdSNnpYaHJyTkw1ZzVVN21Wd2k5b3VudXBqang?oc=5` — Commission puts forward European Research Area Act
   7. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxOajVYQ3dRdGZPRmY2VUlQNFl5YUpnMDdoQ3lwNktrOFNTeXFLejc4QkVxSS1wY0FwdXRUSmtlMGh0RHNDeTlpa2JleENtUmFwTGxmSVVESmFGT1hraG56cHJrUUs0SEV4c0haZUJqTkhxQ2tKcDUxd3V0dXJVdHY0UzNmUXlaRDdzM1R6eVVob0NKelVpN1JIX0dJVllaT3lld0RjZUVKdXlLZEsxTHdvazJ0SVlOTnV0LVY3dDRKNA?oc=5` — Red tape hindering innovation, says central and eastern Europe’s digital industry
   8. `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNcG54cWV5VnRpQ3FfMmVGY3pMcmJLUEExVENLTDgwTDJHRFdzNmFqWWJ1dkNiZHgweEV4dUI0QTUyTmVLOTdMTWticHktRGkwX09Nem5QVmVPTzc4eThPT2NyZXc1ckxxMHFQOV9JOGdnUmFjSnY5Zk45WWZBRkZ6Y0tmSkdjX3Z5LXcwZ0ZJSFJ5aDEw?oc=5` — Romania’s low R&D spending stirs anger in scientific community
-  - … plus 21 more in the package manifest
+  - … plus 24 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261205T142015Z-b4a6b96d6022`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1093/icc/dtag060` — Time to accelerate or slow down: how the German automotive industry copes with the entry of Chinese electric vehicles into the European market
-  2. `link:https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3Ffdmp6TGI5UTRmZGdqeDRxS3VMNGp0cTkyc2JZTERMdHowczl4M2Y5MnJtMWpMN2JLU2lqX3ZJRUlCOURWcFRYNGN3YkNVQVhWTnJkRlNUM1dIcms3S1RhYWI3SEF5X2VyM1RBdjJKTDVzaV9CazN3TFJtcVBGNk9DWWtpaTJsV0JtaWNtTGpZeThzRXR6LTBjcUZxM0NJZHp6WkZFTXFHejl2X0VKZVpPRjkxUUJaU2RoeGtQVDRRSFNq?oc=5` — Can Europe secure advanced materials? Ask the Euronews AI chatbot
-  3. `link:https://doi.org/10.1002/ejp.70466` — Recommendations to Improve Translational Validity in Chronic Pain Research
-  4. `link:https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTd3Z0xJX0xFMDFnd0pLdjVjSEZzclJfUVZQM29GV2pGb3M4eUlaWUduYmUxWVVURXFoVWFMMVlYM2Y4aUJiM0x2SHhMbkp5dGlDUVlHYU5QSFJDV2VDOHJsUnlDQ3dYa2l5QXdkTWZnS2dsUUtRYjdFTTBiZERBWndhQjB1Q1BwQkV0R3hna0o4SkZBX19OMk9vb01VVnMyMndWaUN4UVBpWFNwcFFpUzVfdw?oc=5` — EU to extend visa restrictions on Georgian officials until 2029
-  5. `link:https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSEV6S3JZQ01pTk1NRWlBZ1RUcVMwOWhDMzJZdEZQZ2ZFYWNrbEZoZnFYeGdJTmUxeTZoQmlNRWVNa0FGeTNfSVFyS1dXZ09JdFpqZDBUNUVUQUI3bml1dkhhVk1uMDN0Qmt0OGZUMDQ2LXpVbHJLazR1enFBZng3NHp3NGFJYi1IT3VWS3dLS3JBaVVwcmxpaUNhT0FHVzkxaDM0OFlBMmJ0U1daTDF1VzIxNUpub3A1MnVjRmNYMU1BSUpzbkdpYWRuZUh1eUlsbVEtS0FhZTBVOW90LVZOQXhWWlhZLXdtejhRV0Y2bnhnSkFNbkZZVTl2aw?oc=5` — Regulatory sandboxes: Council agrees common principles to support innovation and regulatory learning - Council, European Union
-  6. `link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWhEY1p2N0t3VURfZFpITVhIQjk1S1hBX3o3djBPLUhOcEQ2X3VpUTFTX2VGdU5mWkZqZkhRWmZWS0FJb2tPM1o1TnhORm10S1dnLU5Ga1hsV3k1MFpSdEtLdHZDcnlpMFJwWjA5VzFselpaekFNZnZOeW5seXJzNDFRVlBSeGhfRVZBZk9PR1R1cl9aVnFKZ1JCUnlaaWt5ZWhMSjU4M2dGX0N1WVNBaVY2MEpBbklrRFlvM1NzWXZRX3M?oc=5` — Portugal could attract $28 billion in data centre investment by 2032, industry says
-  7. `link:https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTVA5UWd0WWctaHA2b21wbFpBUGg2RXZEQUZ0VmY3V2Z2MmRyZ0xlemFSUUhKU1Q3aWpSNDd3dGF4dUQ5c0dSMU5uWjlSNmlvWmRTZ1N5LXFGc0FlSE5ZTTZ3RUxTMExqTnNOZ2hDdUVkMFIzY2Vqb09YcFkwbXBWeUdDTU51bkRwZ2ZMOU1tT0V1RldqbGJyZmZSS2JQRVNqWFk1STBiN1d2WUJZU3cyOXVtRXhzdm1VRXRMbjVEYzVjVm92NjlmLVhOLTJiME82?oc=5` — Key MEP says EU should be open to wider global FP10 deals
-  8. `link:https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0lQUjJCbHpDa0V1VHJpa0ZOR0dBVnpSVGJETWF4eVZWaDFwRXJ1QlZkdURkT1hjVmNKZlBONDFfOG12eF92ZmtkSjZKT29PRkt3ai0zbkZRWWdPWGROMHkxZDJfRWt4ZnN0LXpWLVNPRDlJbk5xV1ZUQVRta2M3RFZUNlVNdFg3NGQxTmZWRFhxV3NvbGRwQ2NsSWFCQlc1TUZJWGx4aw?oc=5` — Goodbye, Research Europe
-  - … plus 28 more in the package manifest
+- Assigned unresolved records: **0**
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
