@@ -7,30 +7,39 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4365** (Main **2363** + Historical **2002**)
-- Automatic queue still needing V2 verification: **59** (Main **23** + Historical **36**)
-- Currently assigned to workers: **59** (Main **23** + Historical **36**)
+- Automatic queue still needing V2 verification: **131** (Main **90** + Historical **41**)
+- Currently assigned to workers: **107** (Main **67** + Historical **40**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **53**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **24**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261203T103322Z-84e3226e96af`
-- Assigned unresolved records: **24**
-  1. `link:https://doi.org/10.1093/icc/dtag060` — Time to accelerate or slow down: how the German automotive industry copes with the entry of Chinese electric vehicles into the European market
-  2. `link:https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf` — EIF Markets and Impact | Research and Market Insights
-  3. `link:https://doi.org/10.1016/j.techsoc.2026.103543` — Green innovation performance assessment in European Countries: A quartile-based decision support framework
-  4. `link:https://era.gv.at/news-items/commission-adopts-first-action-plan-to-support-women-in-research-innovation-and-startups/` — Commission adopts first action plan to support women in research, innovation and startups
-  5. `link:https://news.google.com/rss/articles/CBMifkFVX3lxTE94NXNJOXhUUDBVaHZGSUxzRkpuZ3ZOX2RmQTJUeFltQ2pjVmJ1V3BEMmVqaEZzTE5iQ1U4WVZtUGF1SnVoZVNlbnJsTVpJLWRaNUtVRDRiTXNUMjZ3c2FlYkNkdlViUEttWW45OE9EUUdjcHlITDJXX0VnS3MwZw?oc=5` — Research for EMPL Committee - Disability inclusion within EU social funding: implementation, monitoring and safeguards
-  6. `link:https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSjVZMm11aHVFRUwwYzIwcXVhYkJ2QTMtSUVuYzlqVmFrRjhvQ2ZVUTEwSEJRUDhmVnktblhMNzFSVVZNZC01bXQxR25NZXpkanR4ZU1QSGRFV0d0Q2JVTHlCdE1aQ2syOXhUeEhoNENLSGQ1WFZmR3lJQlFfOXgxLWpRdGhWcEUxc1hCWEdKQi1ZQ01FeDFWT194UUxaSmxSOFFqQllUdkM0RnE4bkxON3QxaTZSaG0zYkVlODFaYnlVRkg1MERlai1MdFhGTkxYYVJLMzk2QklLOFJDZmM4VER3Z2JZM1lwYmpabkVrbDNUVmZxendrRWtJRDRqQ19FLVduOVdGV1ZUTVE?oc=5` — Media advisory - Competitiveness Council (Internal Market and Industry, Research and Space) of 3 and 4 December 2026 - Council, European Union
-  7. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVkyXzJXbEJfNDVfU2FiWHZSR1Z6cVdid2ZVYnZmd0xyWGRweEZXNlpwN1l4WXlwZkhPckFBQWg0WEhKSG1tSUlYNEk4OVhSLWZfUHlzd0RDbXJKbkV5T1NyUURtUEp3TDdSNnpYaHJyTkw1ZzVVN21Wd2k5b3VudXBqang?oc=5` — Commission puts forward European Research Area Act
-  8. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxOajVYQ3dRdGZPRmY2VUlQNFl5YUpnMDdoQ3lwNktrOFNTeXFLejc4QkVxSS1wY0FwdXRUSmtlMGh0RHNDeTlpa2JleENtUmFwTGxmSVVESmFGT1hraG56cHJrUUs0SEV4c0haZUJqTkhxQ2tKcDUxd3V0dXJVdHY0UzNmUXlaRDdzM1R6eVVob0NKelVpN1JIX0dJVllaT3lld0RjZUVKdXlLZEsxTHdvazJ0SVlOTnV0LVY3dDRKNA?oc=5` — Red tape hindering innovation, says central and eastern Europe’s digital industry
-  - … plus 16 more in the package manifest
+- Current package: `worker-a-20261205T131221Z-56ecc73e5211`
+- Assigned unresolved records: **36**
+  1. `link:https://europeanleadershipnetwork.org/wp-content/uploads/2026/12/12703_ELN_GettingDeterrenceRight_26.11.2026_1514.pdf` — Getting deterrence right: How bias influences Russian nuclear thinking
+  2. `link:https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/fusion-energy-eu-leads-research-china-drives-innovation-us-tops-investments-2026-12-03_en` — Fusion energy: EU leads research, China drives innovation, the US tops investments
+  3. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials
+  4. `link:https://doi.org/10.1111/jcms.70209` — Securitisation of EU–China Relations? China's Interpretation of the EU's Post‐Ukraine Security Turn and Its Policy Implications
+  5. `link:https://doi.org/10.82135/tno-2026-18133` — Demand development for fuels, materials and chemicals: Implications for industrial value chains towards 2050 and the future role of Dutch industry
+  6. `link:https://doi.org/10.1186/s13705-026-00622-7` — Securing sustainable energy supply for corporations in the 21st century: a systematic literature review
+  7. `link:https://www.era-learn.eu/news-events/news/european-commission-proposes-era-act-to-strengthen-cross-border-research-cooperation` — European Commission proposes ERA Act to strengthen Cross-border Research Cooperation
+  8. `link:https://doi.org/10.1093/isagsq/ksag157` — The Quantum Race Imaginary: A Comparative Study of the EU, the US, and Australia
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261130T112541Z-98e5fbde1875`
-- Assigned unresolved records: **0**
+- Current package: `worker-b-20261205T131226Z-a80d64238256`
+- Assigned unresolved records: **36**
+  1. `link:https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3Ffdmp6TGI5UTRmZGdqeDRxS3VMNGp0cTkyc2JZTERMdHowczl4M2Y5MnJtMWpMN2JLU2lqX3ZJRUlCOURWcFRYNGN3YkNVQVhWTnJkRlNUM1dIcms3S1RhYWI3SEF5X2VyM1RBdjJKTDVzaV9CazN3TFJtcVBGNk9DWWtpaTJsV0JtaWNtTGpZeThzRXR6LTBjcUZxM0NJZHp6WkZFTXFHejl2X0VKZVpPRjkxUUJaU2RoeGtQVDRRSFNq?oc=5` — Can Europe secure advanced materials? Ask the Euronews AI chatbot
+  2. `link:https://doi.org/10.1002/ejp.70466` — Recommendations to Improve Translational Validity in Chronic Pain Research
+  3. `link:https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTd3Z0xJX0xFMDFnd0pLdjVjSEZzclJfUVZQM29GV2pGb3M4eUlaWUduYmUxWVVURXFoVWFMMVlYM2Y4aUJiM0x2SHhMbkp5dGlDUVlHYU5QSFJDV2VDOHJsUnlDQ3dYa2l5QXdkTWZnS2dsUUtRYjdFTTBiZERBWndhQjB1Q1BwQkV0R3hna0o4SkZBX19OMk9vb01VVnMyMndWaUN4UVBpWFNwcFFpUzVfdw?oc=5` — EU to extend visa restrictions on Georgian officials until 2029
+  4. `link:https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSEV6S3JZQ01pTk1NRWlBZ1RUcVMwOWhDMzJZdEZQZ2ZFYWNrbEZoZnFYeGdJTmUxeTZoQmlNRWVNa0FGeTNfSVFyS1dXZ09JdFpqZDBUNUVUQUI3bml1dkhhVk1uMDN0Qmt0OGZUMDQ2LXpVbHJLazR1enFBZng3NHp3NGFJYi1IT3VWS3dLS3JBaVVwcmxpaUNhT0FHVzkxaDM0OFlBMmJ0U1daTDF1VzIxNUpub3A1MnVjRmNYMU1BSUpzbkdpYWRuZUh1eUlsbVEtS0FhZTBVOW90LVZOQXhWWlhZLXdtejhRV0Y2bnhnSkFNbkZZVTl2aw?oc=5` — Regulatory sandboxes: Council agrees common principles to support innovation and regulatory learning - Council, European Union
+  5. `link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWhEY1p2N0t3VURfZFpITVhIQjk1S1hBX3o3djBPLUhOcEQ2X3VpUTFTX2VGdU5mWkZqZkhRWmZWS0FJb2tPM1o1TnhORm10S1dnLU5Ga1hsV3k1MFpSdEtLdHZDcnlpMFJwWjA5VzFselpaekFNZnZOeW5seXJzNDFRVlBSeGhfRVZBZk9PR1R1cl9aVnFKZ1JCUnlaaWt5ZWhMSjU4M2dGX0N1WVNBaVY2MEpBbklrRFlvM1NzWXZRX3M?oc=5` — Portugal could attract $28 billion in data centre investment by 2032, industry says
+  6. `link:https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTVA5UWd0WWctaHA2b21wbFpBUGg2RXZEQUZ0VmY3V2Z2MmRyZ0xlemFSUUhKU1Q3aWpSNDd3dGF4dUQ5c0dSMU5uWjlSNmlvWmRTZ1N5LXFGc0FlSE5ZTTZ3RUxTMExqTnNOZ2hDdUVkMFIzY2Vqb09YcFkwbXBWeUdDTU51bkRwZ2ZMOU1tT0V1RldqbGJyZmZSS2JQRVNqWFk1STBiN1d2WUJZU3cyOXVtRXhzdm1VRXRMbjVEYzVjVm92NjlmLVhOLTJiME82?oc=5` — Key MEP says EU should be open to wider global FP10 deals
+  7. `link:https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0lQUjJCbHpDa0V1VHJpa0ZOR0dBVnpSVGJETWF4eVZWaDFwRXJ1QlZkdURkT1hjVmNKZlBONDFfOG12eF92ZmtkSjZKT29PRkt3ai0zbkZRWWdPWGROMHkxZDJfRWt4ZnN0LXpWLVNPRDlJbk5xV1ZUQVRta2M3RFZUNlVNdFg3NGQxTmZWRFhxV3NvbGRwQ2NsSWFCQlc1TUZJWGx4aw?oc=5` — Goodbye, Research Europe
+  8. `link:https://news.google.com/rss/articles/CBMiugFBVV95cUxQanRYdHNpNVFMdzhkWWFkY0lyeUxCV1BVVHItVnd4N2VHYkZCYWhNN2hTZndYbUU1UUd3TzNyODBvcEtpTXVsZlBhY2xBZ1B6R0xZQ3N6b3cwWVRFdnRNTDIwMmlSb0c1RG9HemtWN05UdFRfb3hGSk5ETkxPZEJ2Z0w1a0dPYzgtUi1WOFRXeFRwUGVMUDhWZ1A2dUtrMndRNkl4NG16eGVRUXlzT19McmVxVUt6WFFxSkE?oc=5` — Eight European groups join forces at Paris Tech Creators summit to 'win the AI race'
+  - … plus 28 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
