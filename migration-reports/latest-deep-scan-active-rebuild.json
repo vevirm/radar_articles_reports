@@ -1,52 +1,52 @@
 {
   "profile": "radar-active-corpus-rebuild-v1",
-  "completed_at": "2026-12-03T10:32:00Z",
+  "completed_at": "2026-12-05T14:17:57Z",
   "raw_counts": {
-    "strand_a": 936,
-    "strand_b": 241,
-    "strand_c": 862,
+    "strand_a": 951,
+    "strand_b": 242,
+    "strand_c": 883,
     "frontier_evidence": 0
   },
   "active_counts": {
-    "strand_a": 596,
-    "strand_b": 179,
-    "strand_c": 436,
+    "strand_a": 602,
+    "strand_b": 180,
+    "strand_c": 475,
     "frontier_evidence": 0
   },
   "decision_counts": {
-    "provisional": 26,
-    "keep": 1165,
-    "review": 46,
-    "drop": 709,
-    "drop_unverifiable": 56,
+    "provisional": 62,
+    "keep": 1174,
+    "review": 47,
+    "drop": 699,
+    "drop_unverifiable": 59,
     "duplicate": 5,
-    "needs_manual_verification": 32
+    "needs_manual_verification": 30
   },
   "deep_scan_v2": {
-    "total_records": 2005,
-    "v2_verified": 1947,
-    "v2_pending": 58
+    "total_records": 2042,
+    "v2_verified": 1950,
+    "v2_pending": 92
   },
   "historical_deep_scan_v2": {
-    "total_records": 2048,
+    "total_records": 2053,
     "v2_verified": 2002,
-    "v2_pending": 46,
-    "active_a_context": 1052
+    "v2_pending": 51,
+    "active_a_context": 1056
   },
   "downstream_diagnostics": {
-    "derived_objects_checked": 1021,
-    "unchanged": 1021,
-    "rebuilt": 0,
-    "materially_rewritten": 0,
-    "newly_inferred": 0,
-    "retired": 0,
-    "stale_evidence_references_before": 0,
-    "stale_evidence_references_removed": 0,
+    "derived_objects_checked": 1117,
+    "unchanged": 858,
+    "rebuilt": 75,
+    "materially_rewritten": 25,
+    "newly_inferred": 64,
+    "retired": 95,
+    "stale_evidence_references_before": 67,
+    "stale_evidence_references_removed": 67,
     "orphan_references_remaining": 0,
-    "active_evidence_reference_occurrences_checked": 4821,
+    "active_evidence_reference_occurrences_checked": 4820,
     "shock_support_chains_changed_after_a_removal": 0,
     "active_dynamic_shocks": 13,
-    "active_high_order_candidates": 932,
+    "active_high_order_candidates": 933,
     "active_strategic_pathways": 1,
     "active_possible_external_shocks": 0,
     "standalone_matrix_objects": 0,
