@@ -6,9 +6,9 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4429** (Main **2422** + Historical **2007**)
-- Automatic queue still needing V2 verification: **77** (Main **41** + Historical **36**)
-- Currently assigned to workers: **77** (Main **41** + Historical **36**)
+- Authoritative V2 verified: **4465** (Main **2457** + Historical **2008**)
+- Automatic queue still needing V2 verification: **42** (Main **6** + Historical **36**)
+- Currently assigned to workers: **42** (Main **6** + Historical **36**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **53**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,27 +16,19 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261206T095305Z-035486d197f6`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1017/s1474745626101645` — The AI (Regulation) Race, Industrial Development, and International Economic Law: Towards New Digital Economy Frameworks
-  2. `link:https://doi.org/10.1016/j.tifs.2026.106290` — HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS
-  3. `link:https://doi.org/10.5281/zenodo.22914638` — From cross-border power links to a digitalized regional market: A critical review of the ASEAN power grid as a catalyst for decarbonization
-  4. `link:https://doi.org/10.1093/isagsq/ksag158` — From the Brussels Effect to Simplification: Narrative Practices and the Remaking of the European Union’s Digital Rulebook
-  5. `link:https://doi.org/10.5753/jbcs.2026.8319` — TALENT: A Pipeline for Aligning Theses and Dissertations with Strategic Themes Framework to Evaluate National Installed Human Capacity – An Empirical Evaluation on AI in Brazil
-  6. `link:https://www.eif.org/press/all/europe-launches-investment-alliance-to-mobilise-eur80-billion-for-tech-scale-ups` — Europe launches €80 billion investment alliance to scale up tech leaders
-  7. `link:https://www.eif.org/press/all/eif-invests-eur300-million-in-spain-based-seaya-growth-tech-fund-to-boost-europes-cutting-edge-technology-scale-ups-under-the-european-tech-champions-initiative` — The EIF invests €300m Seaya Growth Tech Fund to boost Europe’s technology scale ups under the ETCI
-  8. `link:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXlBSjJLYVI0MWtYMmhFQXQ3dGs0aWxHNG94a2t1VmxLQmxtcjVWc3FlOGhtV1ZrTTVYeFR5UGtvZGRlaHNNSmUxVmlXQlIwUkdQMWJLRHZqTlRJMmNWU2pvUzBoNVdBNENWTEI1QTR2NjJWQTByb2w3YXVSelYyNWZiVkRDc3E0ZWQ3WTRZSzM3cGlkZUIzUnM3VUtZa1VFc29BU0s3LTRrYVFzRXp3UXJ0WjZHSmkw?oc=5` — Italy urges firms to map encryption systems as AI, quantum threats grow
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261206T114304Z-c60795253fc7`
+- Assigned unresolved records: **7**
+  1. `historical:id:009f2fadc1423dd5` — New Report | Catching Up: Europe’s Path to Strategic Autonomy in the Defence Industry - HCSS
+  2. `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says — recovery attempt 2/3
+  3. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5` — Extreme Weather Seen Driving Up EU Food Prices in Coming Months — recovery attempt 3/3
+  4. `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM25KV1NqN21uc0l2d0NTalRuLTYwWWdpM3Vxbk53MVVXaFI5LXUyNjZlc2Y1RGJOazhfUWdGaWp4WG9CenJKWmR3dW1mRHVqMVFjX25NU1l5MjVkSHROdkZQQk02QnlRUGR2cWZ6U2xBTE5PUmJyV3VIQS11MnB4VE1xOWdCS1BaWTVxQjZWVmVKS0Z2dGU4eFVJZ09Sd3dKSXJsR3VhQnQ0LUk0RlNRc0pnVWFtSGdlamtTd2ZQdE9mVF9mNTFTOFZwdHZnTnVYNUE5c2NkOW0?oc=5` — EU advised to consider prioritising investment in dual-use tech — recovery attempt 3/3
+  5. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials — recovery attempt 3/3
+  6. `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5` — European Research Area Act ‘must do more’ — recovery attempt 3/3
+  7. `link:https://doi.org/10.1016/j.tifs.2026.106290` — HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261206T095320Z-934570999fe1`
-- Assigned unresolved records: **6**
-  1. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials — recovery attempt 2/3
-  2. `link:https://doi.org/10.1111/jcms.70209` — Securitisation of EU–China Relations? China's Interpretation of the EU's Post‐Ukraine Security Turn and Its Policy Implications — recovery attempt 2/3
-  3. `link:https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk9MRnFzNzhUZEJFaEVpX3FGQjZnTmJEeEllaHNtWmlIY3gwOURWUDNhZWZLeFJaSVRLcXUxejZzYmVqMktfMFZ3ekNXVzA5NWN3Tkd0WUducmFINTVsT3prWkg3MkpJVWp1Y0VtRXBVbHdrYjQxeXdjdFk0VkFGX2NGQ1BJaXZ5b3RfZkpXV2s0WVE2Nmx4NnRGYw?oc=5` — Europe battles US drug pricing threats — and China’s biotech rise — recovery attempt 2/3
-  4. `link:https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5` — EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence — recovery attempt 2/3
-  5. `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5` — European Research Area Act ‘must do more’ — recovery attempt 2/3
-  6. `historical:id:07ff6ca3b021f2c1` — Innovation coherence, financial slack, and SMEs' success in competitive innovation policies: Evidence from the EU SME-instrument
+- Assigned unresolved records: **0**
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`

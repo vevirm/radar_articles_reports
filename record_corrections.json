@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "radar-record-corrections-v1",
-  "updated_at": "2026-12-05T14:26:00Z",
+  "updated_at": "2026-12-06T11:31:42Z",
   "records": {
     "link:https://doi.org/10.55186/25876740_2026_69_3_373": {
       "fields": {
@@ -19540,6 +19540,53 @@
       ],
       "updated_at": "2026-12-05T14:25:59Z",
       "deep_scan_package_id": "worker-b-20261205T131226Z-a80d64238256"
+    },
+    "link:https://doi.org/10.5281/zenodo.22914638": {
+      "fields": {
+        "authors": "Ohn Zin Lin, Eftichios Koutroulis, Hnin Yee Aye, Wai Yan Moe, Marlon de Luna Era, Boonyang Plangklang, Feby Agung Pamuji, Libor Štěpanec, Dagmar Juchelková"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "Publisher article PDF identifies nine authors; repository creator list is shorter.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://zenodo.org/records/22914639",
+        "https://content.openalex.org/works/W7214101717.pdf"
+      ],
+      "updated_at": "2026-12-06T11:31:31Z",
+      "deep_scan_package_id": "worker-a-20261206T095305Z-035486d197f6"
+    },
+    "link:https://doi.org/10.1093/isagsq/ksag158": {
+      "fields": {
+        "date": "2026-12-04"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "Oxford Academic article states Published 04 December 2026; issue label is October 2026.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://academic.oup.com/isagsq/article/6/4/ksag158/9190684?searchresult=1"
+      ],
+      "updated_at": "2026-12-06T11:31:32Z",
+      "deep_scan_package_id": "worker-a-20261206T095305Z-035486d197f6"
+    },
+    "link:https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf": {
+      "fields": {
+        "title": "Powering Europe’s defence-tech revolution: The EIF at the heart of a transforming market",
+        "authors": "Ewa Kolodziej, Antonia Botsari, Daniela Stefanova, Nabil Ben Mahdi"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "Matching EIF working paper identifies actual title and authors rather than generic research landing-page title.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://www.eif.org/files/publications/eif-working-paper-2026-115.pdf"
+      ],
+      "updated_at": "2026-12-06T11:31:34Z",
+      "deep_scan_package_id": "worker-a-20261206T095305Z-035486d197f6"
     }
   }
 }
