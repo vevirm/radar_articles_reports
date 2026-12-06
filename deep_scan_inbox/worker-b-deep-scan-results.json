@@ -1,0 +1,470 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261206T095320Z-934570999fe1",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.1080/23745118.2026.2762325",
+      "source_hash": "15679028",
+      "identity_hash": "2ce295b276c80165",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1080/23745118.2026.2762325 inaccessible; no primary text in ZIP."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "DOI resolver, Crossref API, OpenAlex API and https://openalex.org/W7242225282 inaccessible."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "found",
+            "note": "Exact title search recovered Taylor & Francis journal latest-articles listing, not article body."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "found",
+            "note": "Exact title plus Dmytro Ivanok located publisher listing with author; Cyrillic author/year search did not recover text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Taylor & Francis /doi/full and /doi/abs links plus journal latest-articles page could not open; author and ResearchGate search returned other works."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "DOI-only, DOI fragment plus Scilit, resource security and Dmytro Ivanok university/preprint search returned no matching substantive article."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Publisher listing supports identity; no matching primary abstract/body was accessible. Scanner summary is not used as evidence."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Bibliographic identity corroborated, but matching substantive evidence was not accessible after the recorded recovery searches."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1111/jcms.70209",
+      "source_hash": "d2a5fa06",
+      "identity_hash": "d19ee76723328de9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1111/jcms.70209: live URL inaccessible or package retrieval yielded no substantive text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Scilit journal listing opened and full matching author abstract read (title, DOI, date, authors, methods and findings); Wiley and DOI links inaccessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "published_abstract_reproduced_in_bibliographic_index",
+            "url": "https://www.scilit.com/sources/019f25de531873638b4f841895103448",
+            "title": "Securitisation of EU–China Relations? China's Interpretation of the EU's Post‐Ukraine Security Turn and Its Policy Implications",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive author abstract reproduced with exact DOI in Scilit, not scanner prose; Wiley full text inaccessible."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1: empirical study of Chinese reception of EU economic-security instruments explicitly addresses technology dependence, export controls and strategic dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "China contests EU economic-security policies",
+      "reader_what": "Chinese elite perspectives increasingly contest EU de-risking and export controls while recognising its market power.",
+      "reader_why": "Informs the strategic context of European technology policy and external dependencies.",
+      "reader_more": "The study combines elite interviews and Chinese official statements across several periods. It proposes a securitisation penalty in which economic security framing can undermine external acceptance despite ongoing interdependence.",
+      "deep_analysis": {
+        "work_kind": "qualitative international relations study",
+        "research_question": "How does China interpret the EU post-Ukraine security turn?",
+        "main_finding": "Recognition of EU market power persists alongside resistance to economic-security measures.",
+        "method_or_basis": "Thematic analysis of four elite interview waves and 95 official Chinese releases from 2007–2025.",
+        "qualification": "Evidence concerns perceptions and public positions; not measured effects on EU innovation output. Full article inaccessible.",
+        "radar_relevance": "EU strategic technology dependencies and economic security.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "export_control.regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Chinese elites and official actors",
+            "class": "third_country"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "third_country",
+            "countries": [
+              "CN"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Evidence concerns perceptions and public positions; not measured effects on EU innovation output. Full article inaccessible.",
+          "text": "The study finds growing Chinese contestation of EU export controls and critical-dependency policies.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk9MRnFzNzhUZEJFaEVpX3FGQjZnTmJEeEllaHNtWmlIY3gwOURWUDNhZWZLeFJaSVRLcXUxejZzYmVqMktfMFZ3ekNXVzA5NWN3Tkd0WUducmFINTVsT3prWkg3MkpJVWp1Y0VtRXBVbHdrYjQxeXdjdFk0VkFGX2NGQ1BJaXZ5b3RfZkpXV2s0WVE2Nmx4NnRGYw?oc=5",
+      "source_hash": "0402b9f4",
+      "identity_hash": "7a9ba3665b28a4a2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk9MRnFzNzhUZEJFaEVpX3FGQjZnTmJEeEllaHNtWmlIY3gwOURWUDNhZWZLeFJaSVRLcXUxejZzYmVqMktfMFZ3ekNXVzA5NWN3Tkd0WUducmFINTVsT3prWkg3MkpJVWp1Y0VtRXBVbHdrYjQxeXdjdFk0VkFGX2NGQ1BJaXZ5b3RfZkpXV2s0WVE2Nmx4NnRGYw?oc=5: live URL inaccessible or package retrieval yielded no substantive text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Matching POLITICO story reproduced with attribution and date at https://soz6.com/news/europe-battles-us-drug-pricing-threats-and-china-s-biotech-rise; original Google News URL inaccessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "attributed_republication",
+            "url": "https://soz6.com/news/europe-battles-us-drug-pricing-threats-and-china-s-biotech-rise",
+            "title": "Europe battles US drug pricing threats — and China’s biotech rise",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original article identity matched to attributed reproduction; assessed as conference discussion, not independent evidence of claimed impacts."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_NEW_SUBSTANTIVE_CHANGE",
+        "reason": "C gate: matching POLITICO summit account describes pressure and competition, and repeats existing or planned policies; it does not establish a newly adopted R&I instrument or a discrete new capability development. A: not a research evidence product."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU biotech competition and drug pricing debate",
+      "reader_what": "Summit participants discuss US drug-price pressure and rising Chinese biotech competition.",
+      "reader_why": "",
+      "reader_more": "The reporting describes policy concerns voiced at a health summit and mentions the planned EU Biotech Act. The article does not establish a new formal measure.",
+      "deep_analysis": {
+        "work_kind": "news report",
+        "research_question": "",
+        "main_finding": "Participants warn about competitive pressure on European medicines innovation.",
+        "method_or_basis": "Attributed reporting of POLITICO Health Care Summit discussions.",
+        "qualification": "Statements and prospective risks, not enacted measures or measured impacts.",
+        "radar_relevance": "Relevant backdrop but no distinct new R&I development.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5",
+      "source_hash": "01c39e21",
+      "identity_hash": "2fdc991013062de7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5: live URL inaccessible or package retrieval yielded no substantive text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Opened matching dated reproduction with explicit POLITICO attribution, text and underlying draft citation at https://mingooland.com/2026/12/eu-to-slash-exports-on-critical-minerals-scrap-metal-in-bid-to-tackle-chinese-dependence/"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "attributed_republication",
+            "url": "https://mingooland.com/2026/12/eu-to-slash-exports-on-critical-minerals-scrap-metal-in-bid-to-tackle-chinese-dependence/",
+            "title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original Google News link inaccessible; matching attributed article body read; draft itself not independently opened."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_RI_CHANGE",
+        "reason": "C: matching report identifies a specific forthcoming draft measure concerning strategic inputs for European battery and renewable technology industries."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Draft EU scrap and critical-material export restrictions",
+      "reader_what": "Reported draft Circular Economy Act would allow restrictions on exports of critical-material-rich waste.",
+      "reader_why": "Could change availability of strategic materials for European clean-technology industries.",
+      "reader_more": "The draft reportedly seeks to improve availability of recycled materials within the EU. It is an anticipated Commission proposal rather than an enacted restriction.",
+      "deep_analysis": {
+        "work_kind": "reported draft policy development",
+        "research_question": "",
+        "main_finding": "A draft would provide for restrictions on selected waste exports to address material supply risks.",
+        "method_or_basis": "POLITICO reporting of an upcoming draft Circular Economy Act, reproduced with source attribution.",
+        "qualification": "Leaked draft as reported; not yet formally proposed or adopted, and effects are unknown.",
+        "radar_relevance": "Strategic input dependencies for European clean technology.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "materials.critical_raw",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_conditional",
+          "status": "intention",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Leaked draft as reported; not yet formally proposed or adopted, and effects are unknown.",
+          "text": "The Commission is reported to be preparing restrictions on exports of waste containing critical raw materials.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5",
+      "source_hash": "03a608d0",
+      "identity_hash": "7ffe03b3e9d9d87b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Exact Google News RSS URL in assignment could not be opened."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Research Professional News current-news item has no DOI in assignment."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "found",
+            "note": "Exact headline search found Erudite News RSS listing attributing the story to Research Professional News on 4 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "failed",
+            "note": "Exact title plus Research Professional News, 2026, and research careers returned only aggregator headline/short description."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Search restricted to researchprofessionalnews.com and attempted plausible publisher article route; no article body accessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "ERA Act research careers December 4 2026 and sector groups/research careers queries did not recover matching article; related EU debate not substituted."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Identity corroborated by dated RSS listing. No matching substantive article beyond headline and short teaser; no reader judgement."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "C",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Bibliographic identity corroborated, but matching substantive evidence was not accessible after the recorded recovery searches."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:07ff6ca3b021f2c1",
+      "source_hash": "471a575b",
+      "identity_hash": "549e3d94a55dbac1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "not_applicable",
+            "note": "No reader-facing link in historical scanner record; read supplied OpenAlex PDF excerpt https://content.openalex.org/works/W4416219806.pdf"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title recovered matching ScienceDirect article, DOI 10.1016/j.techfore.2025.124416 and Sant’Anna institutional repository copy."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W4416219806.pdf",
+            "title": "Innovation coherence, financial slack, and SMEs' success in competitive innovation policies: Evidence from the EU SME-instrument",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_article_identity_and_extract",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0040162525004470",
+            "title": "Innovation coherence, financial slack, and SMEs' success in competitive innovation policies: Evidence from the EU SME-instrument",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Package PDF title/authors and journal match publisher and institutional repository; 2026 volume with 2025 DOI, original historical date retained."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Historical A Route 3: empirical study of funding evaluation in the EU Horizon 2020 SME Instrument; direct evidence about innovation-policy selection mechanisms."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Innovation coherence and SME funding success",
+      "reader_what": "Patent–proposal alignment and available financial slack are positively associated with EU SME Instrument evaluation outcomes.",
+      "reader_why": "Helps explain how firm capabilities relate to competitive European innovation funding decisions.",
+      "reader_more": "The paper derives a measure of technological alignment from patents and funding proposals. It examines how financial slack relates to assessment outcomes in the Horizon 2020 SME Instrument.",
+      "deep_analysis": {
+        "work_kind": "empirical innovation policy study",
+        "research_question": "How do innovation coherence and financial slack relate to public funding evaluation?",
+        "main_finding": "Both coherence and financial slack positively relate to evaluation success.",
+        "method_or_basis": "Text analysis of patent portfolios and proposals combined with statistical evaluation-outcome models.",
+        "qualification": "Associational evidence in a specific programme; not proof that funding caused improved innovation.",
+        "radar_relevance": "Historical EU innovation funding and assessment evidence.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.assessment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Alessandra Costa, Antonio Crupi, Saverio Barabuffi and Alberto Di Minin",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2025-11-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Associational evidence in a specific programme; not proof that funding caused improved innovation.",
+          "text": "The study finds positive associations of innovation coherence and financial slack with SME Instrument evaluations.",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}
