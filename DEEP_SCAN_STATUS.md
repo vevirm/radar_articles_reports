@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4465** (Main **2457** + Historical **2008**)
-- Automatic queue still needing V2 verification: **42** (Main **6** + Historical **36**)
-- Currently assigned to workers: **42** (Main **6** + Historical **36**)
+- Automatic queue still needing V2 verification: **50** (Main **13** + Historical **37**)
+- Currently assigned to workers: **50** (Main **13** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **53**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,15 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261206T114304Z-c60795253fc7`
-- Assigned unresolved records: **7**
-  1. `historical:id:009f2fadc1423dd5` — New Report | Catching Up: Europe’s Path to Strategic Autonomy in the Defence Industry - HCSS
-  2. `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says — recovery attempt 2/3
-  3. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5` — Extreme Weather Seen Driving Up EU Food Prices in Coming Months — recovery attempt 3/3
-  4. `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM25KV1NqN21uc0l2d0NTalRuLTYwWWdpM3Vxbk53MVVXaFI5LXUyNjZlc2Y1RGJOazhfUWdGaWp4WG9CenJKWmR3dW1mRHVqMVFjX25NU1l5MjVkSHROdkZQQk02QnlRUGR2cWZ6U2xBTE5PUmJyV3VIQS11MnB4VE1xOWdCS1BaWTVxQjZWVmVKS0Z2dGU4eFVJZ09Sd3dKSXJsR3VhQnQ0LUk0RlNRc0pnVWFtSGdlamtTd2ZQdE9mVF9mNTFTOFZwdHZnTnVYNUE5c2NkOW0?oc=5` — EU advised to consider prioritising investment in dual-use tech — recovery attempt 3/3
-  5. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials — recovery attempt 3/3
-  6. `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5` — European Research Area Act ‘must do more’ — recovery attempt 3/3
-  7. `link:https://doi.org/10.1016/j.tifs.2026.106290` — HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS — recovery attempt 2/3
+- Current package: `worker-a-20261207T102307Z-c81673f503f2`
+- Assigned unresolved records: **15**
+  1. `link:https://doi.org/10.1016/j.jrurstud.2026.104540` — Decentralised composting within a living knowledge lab: Differentiated rural innovation ecosystems in Cáceres province (Spain)
+  2. `link:https://doi.org/10.1016/j.ijis.2026.100198` — A multi-method analysis to foresight role of marketing intelligence, strategic and tactical decision-making in enhancing customer loyalty
+  3. `link:https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXdNNTI1ZlIzeVZCWnE1NGx0RWotZ3IwSFhoSVBHNU91X1BVU20zZEhrdjJEbU1SZXBDUkQxclVkNHF5WHhVRUlyT3NpODZVTUMwYzh6ZlRUZ0NhVTgwTjRwZzhxZkVmN2I0bVhYTDZoS1RiMFJvWWlZamdGbVF6TzZ6dXFnVXY5R3E2RXFiT05COEp4d0F0cDUtR2dnZmJOcF9Zakg0OFhIQl9Y?oc=5` — Amundi’s Mortier Says ‘Europe Is Not Dead’ for AI Investors
+  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — AOB for the meeting of the Competitiveness Council of 03 December 2026: Current legislative proposals: A common European quantum ambition – From research excellence to industrial scale - Information from Belgium, the Czech Republic, Denmark, Estonia, Finland, France, Germany, Hungary, Italy, Latvia, the Netherlands, Poland, Slovakia and Spain - Publications Office of the EU
+  5. `link:https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JTGk3LWxhZWtzNVZaS1ItVW8zSlNCRXZKVzA5ZGNoemlUVUZKN2x6ckFDbkx3NW9waGNUUkszVTltbEg4YV9pT3JfSEM?oc=5` — Home | Turning Europe’s AI Opportunity into Growth
+  6. `link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHl6S0pNQ1BrRV9hZ1gzdEZzNFdUSWROZ0pYRFVRR1QxVHJmVC1CLU02di0xWmFQZTNEMi1kZFloNndvNzJqLUkxdVZ2am1vcHlWMS1vVC1GeTl5UjlNRHIyN3FJMnVjT2dUbUwwbnZaZFNQTlE4YWJrVUxmRmFZMGlqdU1GR1VNakVxc0x6dkJQU3h1cVE?oc=5` — Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims
+  7. `link:https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWW1fRVlSck93SUMydWZsR3E4ZVFkd1pJYUgyY1JBVE5TRlFpLTN2V012X2RwXy1RbTRmVVo3X0d0cGpSLTFVWkNWWmpSOUE4TkJIV0owWGItWnlKeHNQM0h5VjFPMkV5QXpXWVhVbnJnR3NpMXp3dEp4YnV5UQ?oc=5` — Research for TRAN Committee - European Port Strategy
+  8. `historical:id:90e249cae4487438` — European procurement schemes and the European Defence Fund (EDF): how should academic research develop?
+  - … plus 7 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261206T095320Z-934570999fe1`
