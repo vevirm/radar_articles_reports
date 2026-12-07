@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-12-06T11:31:42Z",
+  "generated_at": "2026-12-07T10:50:59Z",
   "records": {
     "link:https://doi.org/10.1057/s41599-026-08819-z": {
       "profile": "deep-reader-v2-authoritative",
@@ -370982,8 +370982,1016 @@
         }
       ],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.jrurstud.2026.104540": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "653c7107",
+      "identity_hash": "d3272efa356ccf13",
+      "reader_title": "Living Knowledge Labs and rural innovation ecosystems in Cáceres",
+      "reader_what": "A two-territory Spanish study finds living knowledge labs support coordination and learning, conditional on local governance.",
+      "reader_why": "It provides comparative evidence on participatory governance as a place-based innovation-ecosystem mechanism.",
+      "reader_more": "The study examines decentralised composting as a nature-based solution in two rural territories in Cáceres under the Horizon Europe TRANS-lighthouses project. Using participatory action research, interviews, observation and project materials, it finds that Living Knowledge Labs supported coordination among public authorities, civic actors and community practitioners. Their effects depended on local governance capacity and institutional engagement.",
+      "deep_analysis": {
+        "work_kind": "Qualitative comparative study of rural innovation ecosystems and participatory governance",
+        "research_question": "How do Living Knowledge Labs support implementation and coordination across differentiated rural innovation ecosystems?",
+        "main_finding": "Living Knowledge Labs supported coordination, negotiation and collective learning among public authorities, civic actors and community practitioners, but their effects depended on local governance capacities and institutional engagement.",
+        "method_or_basis": "Qualitative comparative design grounded in Participatory Action Research; semi-structured interviews, participant observation, workshop materials, project documentation and digital participation sources in two rural territories in Cáceres.",
+        "qualification": "The evidence is a qualitative two-territory case study of a composting intervention in Cáceres, not a general evaluation of Spain’s or the EU’s R&I system.",
+        "radar_relevance": "The paper’s substantive object is rural innovation-ecosystem governance through a Living Knowledge Lab, a regional collaboration and coordination mechanism; composting is the empirical lens.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The DOI resolver did not expose the publisher page in this session; the work was recovered through the DOI-matched OpenAlex full-text route.",
+            "url": "https://doi.org/10.1016/j.jrurstud.2026.104540"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "OpenAlex DOI lookup matched the exact article title, authors, journal and DOI.",
+            "query": "10.1016/j.jrurstud.2026.104540"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The cached PDF title and bibliographic block match the supplied title exactly.",
+            "query": "\"Decentralised composting within a living knowledge lab\""
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the OpenAlex repository PDF; it contains the abstract, research questions, comparative design and findings.",
+            "url": "https://content.openalex.org/works/W7242647496.pdf"
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the package-provided cached PDF and independently matched authors, University of Extremadura affiliation, Journal of Rural Studies, DOI and online publication date.",
+            "url": "https://content.openalex.org/works/W7242647496.pdf"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7242647496.pdf",
+            "title": "Decentralised composting within a living knowledge lab: Differentiated rural innovation ecosystems in Cáceres province (Spain)",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The OpenAlex PDF contains the matching article, author affiliations, DOI, abstract, questions and method. The abstract and methods identify the Living Knowledge Lab as an empirical object embedded in rural innovation ecosystems."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Keep under A Route 2: the article’s substantive object is rural innovation-ecosystem governance through a Living Knowledge Lab, a place-based collaboration and coordination mechanism; decentralised composting is the empirical lens, not the sole contribution."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:57Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [
+        {
+          "object": "innovation.regional_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Living Knowledge Lab (TRANS-lighthouses project)",
+            "class": "other"
+          },
+          "mechanism": "coordinates",
+          "direction": "becomes_conditional",
+          "status": "operating",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "ES"
+            ]
+          },
+          "kind": "effect",
+          "qualification": "The evidence is a qualitative two-territory case study of a composting intervention in Cáceres, not a general evaluation of Spain’s or the EU’s R&I system.",
+          "text": "The Living Knowledge Lab supported coordination among public authorities, civic actors and community practitioners, while its effects remained contingent on local governance capacity and institutional engagement.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1016/j.jrurstud.2026.104540",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:d3272efa356ccf13:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.ijis.2026.100198": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_b",
+      "corpus_scope": "main",
+      "source_hash": "eb1776a9",
+      "identity_hash": "7e0e0b567bad98c4",
+      "reader_title": "Marketing-intelligence SEM–ANN study, not a foresight method",
+      "reader_what": "A survey of 366 professionals applies SEM and ANN to model customer loyalty and satisfaction.",
+      "reader_more": "The study uses structural equation modelling followed by an artificial neural network to examine marketing intelligence and strategic/tactical decision-making. Its contribution is a business-management application and predictive model, not a transferable futures or foresight method for R&I decisions.",
+      "deep_analysis": {
+        "work_kind": "Empirical marketing and management study",
+        "research_question": "How do marketing intelligence and strategic/tactical decision-making relate to customer satisfaction and loyalty?",
+        "main_finding": "The study models relationships among marketing intelligence, strategic and tactical decisions, customer satisfaction and loyalty using a 366-professional survey.",
+        "method_or_basis": "Survey of 366 industry professionals; two-stage analysis using structural equation modelling followed by an artificial neural network.",
+        "qualification": "The article applies standard predictive analytics to customer-loyalty questions; it does not introduce a foresight method or analyze European R&I futures.",
+        "radar_relevance": "Fails Strand B: SEM and ANN are used as explanatory/predictive business analytics, not as a new or improved foresight method for future R&I decisions.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The DOI resolver did not open the publisher page directly; matching publisher and repository records were recovered by DOI/title search.",
+            "url": "https://doi.org/10.1016/j.ijis.2026.100198"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI matches the ScienceDirect article and the cached OpenAlex PDF.",
+            "query": "10.1016/j.ijis.2026.100198"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact title appears on the ScienceDirect record and in the PDF title page.",
+            "query": "\"A multi-method analysis to foresight role of marketing intelligence\""
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher/repository records match the five named authors and 2026 publication record; the PDF reports the sample and methods.",
+            "query": "\"A multi-method analysis to foresight role of marketing intelligence\" Vishnoi Mathur Virmani 2026"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the OpenAlex repository PDF and the ScienceDirect article record; the work is a marketing study using SEM and ANN.",
+            "url": "https://content.openalex.org/works/W7242225282.pdf"
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the package-provided PDF, which matches the title, authors, DOI and International Journal of Innovation Studies citation.",
+            "url": "https://content.openalex.org/works/W7242225282.pdf"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7242225282.pdf",
+            "title": "A multi-method analysis to foresight role of marketing intelligence, strategic and tactical decision-making in enhancing customer loyalty",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_record",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2096248726000305",
+            "title": "A multi-method analysis to foresight role of marketing intelligence, strategic and tactical decision-making in enhancing customer loyalty",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The full-text PDF identifies the five authors, DOI, journal and a survey of 366 professionals; its methods are SEM and ANN applied to customer satisfaction and loyalty."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "B",
+        "reason_code": "B_NOT_TRANSFERABLE_FORESIGHT_METHOD",
+        "reason": "Drop from B: the recovered article surveys 366 industry professionals and applies structural equation modelling followed by an artificial neural network to marketing/customer-loyalty relationships. It does not introduce, improve or scrutinise a transferable futures or foresight method for R&I decisions."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:57Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXdNNTI1ZlIzeVZCWnE1NGx0RWotZ3IwSFhoSVBHNU91X1BVU20zZEhrdjJEbU1SZXBDUkQxclVkNHF5WHhVRUlyT3NpODZVTUMwYzh6ZlRUZ0NhVTgwTjRwZzhxZkVmN2I0bVhYTDZoS1RiMFJvWWlZamdGbVF6TzZ6dXFnVXY5R3E2RXFiT05COEp4d0F0cDUtR2dnZmJOcF9Zakg0OFhIQl9Y?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "64a3bec4",
+      "identity_hash": "0b00a9ba1f7c6035",
+      "reader_title": "Amundi CIO offers an optimistic view on European AI investment",
+      "reader_what": "Vincent Mortier argues that European firms could benefit from AI adoption and should not be written off.",
+      "reader_more": "Bloomberg reports an interview with Amundi’s chief investment officer. Mortier’s point concerns the potential for European companies to use AI to become more efficient and innovative. The article does not announce a new European AI investment, R&D programme, policy measure or capability-building commitment.",
+      "deep_analysis": {
+        "work_kind": "Current investment-market interview and news report",
+        "research_question": "",
+        "main_finding": "The article reports Vincent Mortier’s view that Europe remains a plausible AI investment opportunity and should not be dismissed.",
+        "method_or_basis": "Bloomberg interview/news report quoting Amundi’s chief investment officer; no new investment transaction, funding commitment or policy action is reported.",
+        "qualification": "This is investor commentary on potential market winners, not evidence of actual capital deployment or a change in European AI R&I capacity.",
+        "radar_relevance": "Fails Strand C: no new policy, investment commitment, technical development or institutional action is reported; it is commentary on investor sentiment.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL did not resolve to the original article in this session.",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXdNNTI1ZlIzeVZCWnE1NGx0RWotZ3IwSFhoSVBHNU91X1BVU20zZEhrdjJEbU1SZXBDUkQxclVkNHF5WHhVRUlyT3NpODZVTUMwYzh6ZlRUZ0NhVTgwTjRwZzhxZkVmN2I0bVhYTDZoS1RiMFJvWWlZamdGbVF6TzZ6dXFnVXY5R3E2RXFiT05COEp4d0F0cDUtR2dnZmJOcF9Zakg0OFhIQl9Y?oc=5"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Bloomberg news article; no DOI is assigned."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Bloomberg’s indexed article record matches the exact headline and names Vincent Mortier as the subject.",
+            "query": "\"Amundi’s Mortier Says ‘Europe Is Not Dead’ for AI Investors\""
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Bloomberg record and search-indexed article excerpt match the December 2026 title/date and identify Mortier as Amundi CIO.",
+            "query": "\"Amundi’s Mortier Says ‘Europe Is Not Dead’ for AI Investors\" Bloomberg December 4 2026 Vincent Mortier"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Recovered the Bloomberg publisher article record and its substantive excerpt; the article reports an interview/opinion, not a new programme or transaction.",
+            "url": "https://bloomberg.com/news/articles/2026-12-04/amundi-s-mortier-says-europe-is-not-dead-for-ai-investors"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A broader search for Mortier’s European AI-investment remarks returned the same Bloomberg interview context and no associated EU R&I action.",
+            "query": "Vincent Mortier Europe AI investor opinion Amundi December 2026"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article",
+            "url": "https://bloomberg.com/news/articles/2026-12-04/amundi-s-mortier-says-europe-is-not-dead-for-ai-investors",
+            "title": "Amundi’s Mortier Says ‘Europe Is Not Dead’ for AI Investors",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bloomberg’s indexed publisher article identifies the interview, speaker and central argument: Europe should not be dismissed as an AI investment opportunity. No new investment or policy action is reported."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_RI_DEVELOPMENT",
+        "reason": "Drop from C: Bloomberg reports an Amundi CIO’s opinion that Europe should not be written off as an AI investment opportunity. The article reports sentiment and potential corporate efficiency gains, not a new investment commitment, R&D programme, policy measure or capability-building action."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:57Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "2f4e3c8c",
+      "identity_hash": "cd498be662b4cbaf",
+      "reader_title": "Fourteen states press for an ambitious European Quantum Act",
+      "reader_what": "Fourteen member states urge infrastructure, funding, procurement and coordination measures to move quantum research into industry.",
+      "reader_why": "The submission puts EU research excellence, quantum infrastructure and industrial scale-up into the Act negotiations.",
+      "reader_more": "The Council note is an AOB contribution for the 3 December 2026 Competitiveness Council meeting. Belgium, Czechia, Denmark, Estonia, Finland, France, Germany, Hungary, Italy, Latvia, the Netherlands, Poland, Slovakia and Spain set out priorities for the proposed Quantum Act. Their asks include coordinated EU and national funding, private capital, strategic infrastructure, quantum foundries, piloting, standards and procurement. This is a negotiating position, not an adopted Act.",
+      "deep_analysis": {
+        "work_kind": "Council note / Member State position on a pending legislative proposal",
+        "research_question": "What should the proposed European Quantum Act prioritize to translate research excellence into industrial scale?",
+        "main_finding": "Fourteen Member States advocate a coordinated European quantum ecosystem built on research and talent, complementary funding, private capital, strategic infrastructure, foundries, piloting, procurement, standardisation and governance.",
+        "method_or_basis": "Official Council Secretariat note for the Competitiveness Council; formal information from 14 Member States, not an empirical study.",
+        "qualification": "The document is a Member State negotiating position on a proposed Act, not an adopted law or evidence of implemented funding, infrastructure or procurement.",
+        "radar_relevance": "Direct current EU R&I policy development on strategic quantum research, infrastructure, investment, procurement, standards and industrial uptake.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The original Publications Office download-handler URL did not open directly; the matching Council document was recovered through its official Cellar record and PDF.",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part="
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The official PDF title and document number match the supplied quantum-ambition item.",
+            "query": "\"A common European quantum ambition – From research excellence to industrial scale\" 16479/1/26"
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Council document identifies the 14 Member State contributors and is dated 2 December 2026.",
+            "query": "\"A common European quantum ambition\" Belgium Czech Republic Denmark Finland 2026"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the official Publications Office/Council PDF, document 16479/1/26 REV 1.",
+            "url": "https://publications.europa.eu/resource/cellar/cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1.0001.02/DOC_1"
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the package-provided official PDF text and matched the Council document identifier, date, signatories and quantum policy content.",
+            "url": "https://publications.europa.eu/resource/cellar/cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1.0001.02/DOC_1"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.europa.eu/resource/cellar/cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1.0001.02/DOC_1",
+            "title": "A common European quantum ambition – From research excellence to industrial scale (Council document 16479/1/26 REV 1)",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official Council document 16479/1/26 REV 1, dated 2 December 2026, confirms 14 signatories and explicit quantum research, funding, infrastructure, procurement and industrial-scale priorities; the full document was inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_DEVELOPMENT",
+        "reason": "Keep in C: an official Council note records a new, substantive position from 14 Member States on the proposed European Quantum Act, with explicit priorities for quantum research, infrastructure, funding, procurement, standards and industrial uptake."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:58Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [
+        {
+          "object": "quantum.testing_infrastructure",
+          "secondary_objects": [
+            "quantum.pilot_line"
+          ],
+          "actor": {
+            "name": "14 EU Member States",
+            "class": "member_state"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The document is a Member State negotiating position on a proposed Act, not an adopted law or evidence of implemented funding, infrastructure or procurement.",
+          "text": "The 14 signatories call for continued investment in strategic quantum infrastructure, new quantum foundries and piloting initiatives.",
+          "confidence": "high",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:cd498be662b4cbaf:1",
+          "attributes": {}
+        },
+        {
+          "object": "finance.strategic_investment",
+          "secondary_objects": [
+            "quantum.machine"
+          ],
+          "actor": {
+            "name": "14 EU Member States",
+            "class": "member_state"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The document is a Member State negotiating position on a proposed Act, not an adopted law or evidence of implemented funding, infrastructure or procurement.",
+          "text": "The signatories urge complementary EU and national funding and greater private capital to move quantum research toward industrial deployment.",
+          "confidence": "high",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:cd498be662b4cbaf:2",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JTGk3LWxhZWtzNVZaS1ItVW8zSlNCRXZKVzA5ZGNoemlUVUZKN2x6ckFDbkx3NW9waGNUUkszVTltbEg4YV9pT3JfSEM?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "0ba6ed0c",
+      "identity_hash": "3cc1949324cde007",
+      "reader_title": "FT–Google AI event listing, not a policy development",
+      "reader_what": "The item advertises a full-day FT Live event on AI investment, regulation and deployment.",
+      "reader_more": "The official FT Live description identifies a Brussels/online event on 3 December 2026, hosted with Google. It brings together public, private and academic participants for discussion. It does not report an adopted EU measure, funding commitment, research result or technology deployment.",
+      "deep_analysis": {
+        "work_kind": "Promotional event listing",
+        "research_question": "",
+        "main_finding": "The source advertises a full-day Financial Times Live event in partnership with Google.",
+        "method_or_basis": "Official FT Live event description published on 3 December 2026.",
+        "qualification": "The source is an event page, not an announcement of a concrete EU policy, investment, R&D programme or capability development.",
+        "radar_relevance": "Fails Strand C: the event itself is not a substantive development; generic AI discussion is not a verified EU action.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL did not expose the original FT page.",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JTGk3LWxhZWtzNVZaS1ItVW8zSlNCRXZKVzA5ZGNoemlUVUZKN2x6ckFDbkx3NW9waGNUUkszVTltbEg4YV9pT3JfSEM?oc=5"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Financial Times Live event listing; no DOI is assigned."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The official FT Live channel publishes the event under the exact title “Turning Europe’s AI Opportunity into Growth”.",
+            "query": "\"Turning Europe’s AI Opportunity into Growth\" FT Live"
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official FT Live description identifies the 3 December 2026 event and Google partnership.",
+            "query": "\"Turning Europe’s AI Opportunity into Growth\" Financial Times Live Google 3 December 2026"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the official FT Live event description; it presents a convening and discussion programme, not a policy action.",
+            "url": "https://www.youtube.com/watch?v=wz2TJVYSBZM"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A broader FT Live/Google event search returned the same event description and date, with no associated formal EU decision.",
+            "query": "FT Live Google AI growth event Brussels online December 2026"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_event_description",
+            "url": "https://www.youtube.com/watch?v=wz2TJVYSBZM",
+            "title": "Turning Europe’s AI Opportunity into Growth | FT Live",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official FT Live event description confirms a 3 December 2026 discussion event in partnership with Google; no policy document or R&I action is announced."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_PROMOTIONAL_EVENT_ONLY",
+        "reason": "Drop from C: the recovered Financial Times Live page advertises a full-day AI event in partnership with Google. A discussion programme is not itself a substantive EU R&I development, policy decision, funding commitment or technology deployment."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:58Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHl6S0pNQ1BrRV9hZ1gzdEZzNFdUSWROZ0pYRFVRR1QxVHJmVC1CLU02di0xWmFQZTNEMi1kZFloNndvNzJqLUkxdVZ2am1vcHlWMS1vVC1GeTl5UjlNRHIyN3FJMnVjT2dUbUwwbnZaZFNQTlE4YWJrVUxmRmFZMGlqdU1GR1VNakVxc0x6dkJQU3h1cVE?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "4c1e6fe0",
+      "identity_hash": "8f2fefb1391d7712",
+      "reader_title": "Dutch GDPR complaint over Microsoft’s data-centre processing",
+      "reader_what": "Rights groups plan a Dutch privacy complaint over alleged personal-data processing in Microsoft’s Middenmeer data centre.",
+      "reader_more": "POLITICO reports that Ekō and The Rights Forum intend to ask the Dutch regulator to investigate alleged GDPR violations involving the Al Munasseq app. Microsoft disputed that it provides technology for mass surveillance and said it would respond to regulators. The report concerns privacy compliance and human-rights allegations; it does not establish a change to European compute capacity, research infrastructure or R&I policy.",
+      "deep_analysis": {
+        "work_kind": "Current legal and policy news report",
+        "research_question": "",
+        "main_finding": "The article reports a planned complaint to the Dutch data-protection authority about alleged personal-data processing at Microsoft’s Middenmeer data centre.",
+        "method_or_basis": "POLITICO report based on a complaint seen by the outlet, internal Microsoft documents provided by a whistleblower, and responses from Microsoft and the Israeli authority.",
+        "qualification": "The complaint contains allegations, not an established regulatory finding; the reported issue concerns data protection and human rights, not European R&I capacity.",
+        "radar_relevance": "Fails Strand C: despite the Dutch data-centre and GDPR connection, the report does not evidence an R&I, research-infrastructure or compute-capacity consequence.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL did not resolve to the original POLITICO page.",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHl6S0pNQ1BrRV9hZ1gzdEZzNFdUSWROZ0pYRFVRR1QxVHJmVC1CLU02di0xWmFQZTNEMi1kZFloNndvNzJqLUkxdVZ2am1vcHlWMS1vVC1GeTl5UjlNRHIyN3FJMnVjT2dUbUwwbnZaZFNQTlE4YWJrVUxmRmFZMGlqdU1GR1VNakVxc0x6dkJQU3h1cVE?oc=5"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "POLITICO news article; no DOI is assigned."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact POLITICO headline was found in a full-text syndicated copy and matching article metadata.",
+            "query": "\"Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center\""
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The syndicated copy identifies POLITICO Europe and the 7 December 2026 article; the headline and named organisations match.",
+            "query": "\"Microsoft enabling large-scale surveillance\" Politico Europe December 7 2026"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failure",
+            "note": "The direct POLITICO URL was opened but was inaccessible via the browser; a full-text mirror of the POLITICO report was recovered separately.",
+            "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/"
+          },
+          {
+            "step": "secondary_syndication_recovery",
+            "outcome": "success",
+            "note": "Inspected a full-text mirror explicitly attributing the report to POLITICO; allegations and Microsoft’s response are both represented.",
+            "url": "https://situation.mto.sh/read/66079196"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A broader search for the named rights groups, Microsoft and the Dutch data-protection complaint returned matching coverage of the same planned complaint.",
+            "query": "Ekō The Rights Forum Microsoft Netherlands data centre Dutch data protection complaint December 2026"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "secondary_syndication",
+            "url": "https://situation.mto.sh/read/66079196",
+            "title": "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center — POLITICO Europe",
+            "evidence_used": true
+          },
+          {
+            "kind": "secondary_corroboration",
+            "url": "https://www.medianews.tech/article.php?id=6acf029c88e6&lang=en",
+            "title": "Microsoft enabling large-scale surveillance of Palestinians via Dutch data center",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The direct POLITICO page was inaccessible, but a full-text mirror attributed to POLITICO supplied the article body, complaint context and Microsoft response. The article reports allegations, not a regulator’s finding."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_EVIDENCED_RI_CONNECTION",
+        "reason": "Drop from C: the report concerns a planned Dutch data-protection complaint about alleged personal-data processing at a Microsoft data centre. The EU/GDPR and Dutch data-centre connection is real, but the article does not evidence an effect on R&I policy, research infrastructure or European compute capacity."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:58Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWW1fRVlSck93SUMydWZsR3E4ZVFkd1pJYUgyY1JBVE5TRlFpLTN2V012X2RwXy1RbTRmVVo3X0d0cGpSLTFVWkNWWmpSOUE4TkJIV0owWGItWnlKeHNQM0h5VjFPMkV5QXpXWVhVbnJnR3NpMXp3dEp4YnV5UQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "0db4e17b",
+      "identity_hash": "923ede9b21924248",
+      "reader_title": "European Port Strategy: innovation and digital capability",
+      "reader_what": "The study recommends port-innovation deployment, digital scale-up, interoperable data exchange and stronger cyber resilience.",
+      "reader_why": "It informs EU strategic-infrastructure capability, although research-system relevance is indirect.",
+      "reader_more": "Commissioned for the European Parliament’s TRAN Committee, the study reviews implementation of the EU Ports Strategy. It treats technological capabilities and innovation deployment as part of port competitiveness, alongside connectivity, energy transition and resilience. Its recommendations include scale-up programmes, peer learning, interoperable data governance and stronger cybersecurity. The report tests its recommendations against four scenarios to 2040.",
+      "deep_analysis": {
+        "work_kind": "European Parliament-commissioned policy study",
+        "research_question": "How should the EU implement its Ports Strategy across competitiveness, security, sustainability, digitalisation and hinterland connectivity?",
+        "main_finding": "The study finds that implementation of the EU Ports Strategy is the main challenge; digitalisation, innovation deployment, interoperability, cybersecurity and investment conditions shape port competitiveness and resilience.",
+        "method_or_basis": "Study by MEMEX, CE Delft and CERTH; evidence review and stakeholder interviews; recommendations tested against four scenarios to 2040.",
+        "qualification": "The report is primarily a transport and port-strategy study; its R&I relevance comes from explicit recommendations on port innovation deployment, digital scale-up, interoperability and technological leadership, not from analysis of the EU research system.",
+        "radar_relevance": "Borderline A: it addresses EU strategic port infrastructure and concrete innovation/digital scale-up recommendations, but does not examine research funding, institutions or the EU R&I system itself.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL did not expose the original European Parliament study page.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWW1fRVlSck93SUMydWZsR3E4ZVFkd1pJYUgyY1JBVE5TRlFpLTN2V012X2RwXy1RbTRmVVo3X0d0cGpSLTFVWkNWWmpSOUE4TkJIV0owWGItWnlKeHNQM0h5VjFPMkV5QXpXWVhVbnJnR3NpMXp3dEp4YnV5UQ?oc=5"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "European Parliament commissioned study; no DOI is assigned."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The official European Parliament Research page matches the exact study title and committee.",
+            "query": "\"Research for TRAN Committee - European Port Strategy\""
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official page names MEMEX, CE Delft and CERTH and identifies the summary as last updated 7 October 2026.",
+            "query": "\"European Port Strategy\" MEMEX CE Delft CERTH 2026"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the European Parliament executive summary, including key findings, methods/scenarios and policy recommendations.",
+            "url": "https://research.europarl.europa.eu/CASP_STU(2026)783530?locale=EN"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A broader search confirmed the study’s treatment of technological capabilities, innovation deployment, cybersecurity and digital scale-up in the EU port system.",
+            "query": "European Parliament European Port Strategy innovation deployment technological leadership digital scale-up 2026"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_study_summary",
+            "url": "https://research.europarl.europa.eu/CASP_STU(2026)783530?locale=EN",
+            "title": "European Port Strategy — European Parliament Research",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official European Parliament summary identifies the authors, committee, date and concrete recommendations on port innovation, technological leadership, cybersecurity and digital scale-up."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_BORDERLINE_STRATEGIC_INFRASTRUCTURE",
+        "reason": "Review for A: the European Parliament study is mainly about transport and port strategy, but it contains substantive analysis of technological capabilities and explicit recommendations for port innovation deployment, digital scale-up, interoperable data exchange and technological leadership. Human judgement is needed on whether this strategic-infrastructure innovation link meets the Radar’s R&I boundary."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:58Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [
+        {
+          "object": "digital.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "MEMEX, CE Delft and CERTH",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-10-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The report is primarily a transport and port-strategy study; its R&I relevance comes from explicit recommendations on port innovation deployment, digital scale-up, interoperability and technological leadership, not from analysis of the EU research system.",
+          "text": "The study recommends dedicated scale-up programmes and interoperable data exchange to accelerate proven digital solutions across European ports and hinterland supply chains.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWW1fRVlSck93SUMydWZsR3E4ZVFkd1pJYUgyY1JBVE5TRlFpLTN2V012X2RwXy1RbTRmVVo3X0d0cGpSLTFVWkNWWmpSOUE4TkJIV0owWGItWnlKeHNQM0h5VjFPMkV5QXpXWVhVbnJnR3NpMXp3dEp4YnV5UQ?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:923ede9b21924248:1",
+          "attributes": {}
+        },
+        {
+          "object": "critical_infrastructure.resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "MEMEX, CE Delft and CERTH",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-10-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The report is primarily a transport and port-strategy study; its R&I relevance comes from explicit recommendations on port innovation deployment, digital scale-up, interoperability and technological leadership, not from analysis of the EU research system.",
+          "text": "The study recommends stronger cybersecurity, critical-infrastructure resilience and common risk assessment across EU ports and logistics chains.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWW1fRVlSck93SUMydWZsR3E4ZVFkd1pJYUgyY1JBVE5TRlFpLTN2V012X2RwXy1RbTRmVVo3X0d0cGpSLTFVWkNWWmpSOUE4TkJIV0owWGItWnlKeHNQM0h5VjFPMkV5QXpXWVhVbnJnR3NpMXp3dEp4YnV5UQ?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:923ede9b21924248:2",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:90e249cae4487438": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "05b3e0da",
+      "identity_hash": "7a0c9f87c6a47da3",
+      "reader_title": "European procurement schemes and the European Defence Fund",
+      "reader_what": "The review argues defence research should better combine political-economic analysis with military-capability and procurement evidence.",
+      "reader_why": "It connects EDF research funding and procurement to the evidence base needed for defence capability development.",
+      "reader_more": "The eight-page article reviews three books on European procurement, national military-industrial complexes and post-Brexit security cooperation. It argues that defence research designs should include stronger interdisciplinarity and empirical/military-capability analysis to inform policy shaping and capability development. It is a review article, not an empirical evaluation of EDF outcomes.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed scholarly review article",
+        "research_question": "How should academic research on European procurement schemes and the European Defence Fund develop?",
+        "main_finding": "Fedorchak argues for greater interdisciplinarity and stronger empirical/military-capability components in defence research designs to improve policy shaping and capability development.",
+        "method_or_basis": "Review of three academic books and wider academic/professional debate on EU defence cooperation, procurement and the EDF.",
+        "qualification": "This is a scholarly review of three books and associated debate, not an empirical evaluation of EDF outcomes.",
+        "radar_relevance": "Directly links European defence R&D, EDF objectives, industrial cooperation and capability development; relevant as historical evidence about the research base supporting defence policy.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The DOI resolver did not expose the publisher page directly; the exact Taylor & Francis article was recovered through publisher search and the package PDF.",
+            "url": "https://doi.org/10.1080/07036337.2021.1974164"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI matches the exact title, author, Journal of European Integration citation and publisher article.",
+            "query": "10.1080/07036337.2021.1974164"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The Taylor & Francis article page and PDF match the supplied title exactly.",
+            "query": "\"European procurement schemes and the European Defence Fund (EDF): how should academic research develop?\""
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher full text identifies Viktoriya Fedorchak, Journal of European Integration 43(6), pages 773–780, and online publication on 2 September 2021.",
+            "query": "\"European procurement schemes and the European Defence Fund\" Viktoriya Fedorchak 2021"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the full Taylor & Francis article; it explicitly discusses EDF collaborative research funding and recommends more interdisciplinary, empirical/military-capability research.",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/07036337.2021.1974164"
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the package-provided OpenAlex PDF and matched the publisher citation, DOI, author, publication date and full article content.",
+            "url": "https://content.openalex.org/works/W3197861037.pdf"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/07036337.2021.1974164",
+            "title": "European procurement schemes and the European Defence Fund (EDF): how should academic research develop?",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W3197861037.pdf",
+            "title": "European procurement schemes and the European Defence Fund (EDF): how should academic research develop?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher full text and cached PDF match the same peer-reviewed article. The article explicitly describes EDF support for collaborative defence research and argues for stronger interdisciplinary and empirical/military-capability research designs."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Keep in A under Route 1: the peer-reviewed review directly examines European defence industrial cooperation, the European Defence Fund’s collaborative R&D objectives and the research designs needed to inform procurement and capability development. Its historical date does not remove its value as evidence about the European defence R&I agenda."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:59Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [
+        {
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2021-09-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a scholarly review of three books and associated debate, not an empirical evaluation of EDF outcomes.",
+          "text": "The article describes the 2021–2027 European Defence Fund as supporting collaborative research in innovative defence products and technologies and subsequent development, including prototypes.",
+          "confidence": "high",
+          "record_key": "historical:id:90e249cae4487438",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:7a0c9f87c6a47da3:1",
+          "attributes": {}
+        },
+        {
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Viktoriya Fedorchak",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2021-09-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is a scholarly review of three books and associated debate, not an empirical evaluation of EDF outcomes.",
+          "text": "Fedorchak argues for more interdisciplinary and empirical/military-capability research designs to inform EDF priorities, procurement and capability development.",
+          "confidence": "medium",
+          "record_key": "historical:id:90e249cae4487438",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:7a0c9f87c6a47da3:2",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "cef7d078",
+      "identity_hash": "44794f71a3b0f347",
+      "reader_title": "Extreme weather and EU food prices: a climate-economics finding",
+      "reader_what": "A Nature study estimates 2026 weather extremes cut EU output by €112bn and lift euro-area food prices.",
+      "reader_more": "The Bloomberg story reports on a Nature paper that introduces a quasi-real-time method for estimating weather-related output losses and food-price effects. The paper estimates €112 billion lower EU gross value added in 2026 and a 0.3–0.8 percentage-point increase in euro-area food prices after one year. The method is for climate-impact nowcasting, not a transferable foresight method for R&I decisions.",
+      "deep_analysis": {
+        "work_kind": "Bloomberg news report about a peer-reviewed climate-economics study",
+        "research_question": "How did summer 2026 weather extremes affect European economic output and food prices?",
+        "main_finding": "The underlying Nature study estimates €112 billion lower EU gross value added in 2026 and a 0.3–0.8 percentage-point increase in euro-area food prices after one year.",
+        "method_or_basis": "Quasi-real-time estimates using ERA5 weather data and historical impact models, including a local-projections difference-in-differences model applied to sub-national regions.",
+        "qualification": "The estimates are model-based and uncertain; the work concerns climate-impact nowcasting, not European R&I-system capacity or foresight for R&I decisions.",
+        "radar_relevance": "Fails Strand C because no new EU R&I policy, funding, infrastructure or strategic-technology action is reported; fails B because the method estimates current climate impacts, not future R&I decisions.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL did not expose the Bloomberg article directly; the exact Bloomberg URL was recovered from a news index.",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Bloomberg news article; no DOI is assigned."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact Bloomberg headline and article URL were found in an indexed news round-up.",
+            "query": "\"Extreme Weather Seen Driving Up EU Food Prices in Coming Months\""
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Bloomberg URL and 3 December 2026 date match the article title and the reported 0.3–0.8 percentage-point estimate.",
+            "query": "\"Extreme Weather Seen Driving Up EU Food Prices in Coming Months\" Bloomberg December 3 2026"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the full underlying Nature paper, which the Bloomberg article reports; it confirms the study’s method, results and uncertainty limits.",
+            "url": "https://www.nature.com/articles/s43247-026-04258-5"
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A broader search for the Nature paper title and Bloomberg headline matched the same 2026 climate-impact study; no R&I policy or capability development was identified.",
+            "query": "\"European summer weather extremes lowered economic output and raised food prices\" Nature Bloomberg 2026"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-03/extreme-weather-seen-driving-up-eu-food-prices-in-coming-months",
+            "title": "Extreme Weather Seen Driving Up EU Food Prices in Coming Months",
+            "evidence_used": false
+          },
+          {
+            "kind": "underlying_peer_reviewed_research",
+            "url": "https://www.nature.com/articles/s43247-026-04258-5",
+            "title": "European summer weather extremes lowered economic output and raised food prices",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Bloomberg headline and article URL match the Nature study. The full Nature article confirms the reported estimates and describes a quasi-real-time climate-impact method; it is not an EU R&I-system development or R&I foresight method."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_OUTSIDE_EU_RI_DEVELOPMENT",
+        "reason": "Drop from C: Bloomberg reports a new climate-economics study estimating the effects of 2026 extreme weather on EU output and food prices. The underlying paper proposes quasi-real-time impact estimation, but this is not a new EU R&I policy, funding, infrastructure or strategic-technology development. It also does not qualify for B: the method estimates climate impacts, not future R&I decisions."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No exact-title/DOI duplicate appears in the supplied possible-duplicates list."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:50:59Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-12-06T11:31:42Z"
+  "claims_updated_at": "2026-12-07T10:50:59Z"
 }

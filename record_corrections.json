@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "radar-record-corrections-v1",
-  "updated_at": "2026-12-06T11:31:42Z",
+  "updated_at": "2026-12-07T10:50:59Z",
   "records": {
     "link:https://doi.org/10.55186/25876740_2026_69_3_373": {
       "fields": {
@@ -19587,6 +19587,71 @@
       ],
       "updated_at": "2026-12-06T11:31:34Z",
       "deep_scan_package_id": "worker-a-20261206T095305Z-035486d197f6"
+    },
+    "link:https://doi.org/10.1016/j.ijis.2026.100198": {
+      "fields": {
+        "date": "2026-05-21"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "The article PDF and Lund University repository record identify 21 May 2026 as the online publication date; December 2026 is the journal issue date, not the first-online date.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://content.openalex.org/works/W7242225282.pdf"
+      ],
+      "updated_at": "2026-12-07T10:50:57Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "fields": {
+        "title": "A common European quantum ambition – From research excellence to industrial scale",
+        "source": "Council of the European Union (General Secretariat)",
+        "type": "Council note / Member State information for the Competitiveness Council"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "The official document identifies the Council as issuer; the Publications Office is the repository. The long scanner headline includes meeting metadata rather than the work’s title.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://publications.europa.eu/resource/cellar/cbbdf2cd-ee55-11f1-a9c0-01aa75ed71a1.0001.02/DOC_1"
+      ],
+      "updated_at": "2026-12-07T10:50:58Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2"
+    },
+    "link:https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JTGk3LWxhZWtzNVZaS1ItVW8zSlNCRXZKVzA5ZGNoemlUVUZKN2x6ckFDbkx3NW9waGNUUkszVTltbEg4YV9pT3JfSEM?oc=5": {
+      "fields": {
+        "title": "Turning Europe’s AI Opportunity into Growth",
+        "source": "Financial Times Live (in partnership with Google)",
+        "type": "Event listing"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "The scanner title contains the webpage navigation prefix “Home |”; the official FT Live description gives the event title and identifies the partnership.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "evidence": [
+        "https://www.youtube.com/watch?v=wz2TJVYSBZM"
+      ],
+      "updated_at": "2026-12-07T10:50:58Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2"
+    },
+    "historical:id:90e249cae4487438": {
+      "fields": {
+        "date": "2021-09-02"
+      },
+      "unset": [],
+      "reason_code": "DEEP_SCAN_V2_METADATA_CORRECTION",
+      "reason": "The publisher article page and PDF state “Published online: 02 Sep 2021”; the scanner date 18 August 2021 is not the publisher’s online publication date.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "historical",
+      "evidence": [
+        "https://www.tandfonline.com/doi/full/10.1080/07036337.2021.1974164",
+        "https://content.openalex.org/works/W3197861037.pdf"
+      ],
+      "updated_at": "2026-12-07T10:50:59Z",
+      "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2"
     }
   }
 }
