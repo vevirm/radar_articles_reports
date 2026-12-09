@@ -16,20 +16,20 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261209T174921Z-3c274c7be2bc`
+- Current package: `worker-a-20261209T182341Z-9ccb3374d85e`
 - Assigned unresolved records: **35**
-  1. `historical:id:251a61a41b2033a9` — EU’s strategic autonomy in a resource-constrained world - EU’s global role - A focus on mutual benefit
-  2. `historical:id:1f7bdfa83bc3e89e` — The knowledge cost approach as a theory of endogenous technological change: evidence from European regions
-  3. `historical:id:071de8edd56668aa` — Legal measures for the construction of Critical Raw Material supply chain in EU under its twin transition
-  4. `historical:id:8332bd996fafa167` — Cell factories boost Finland's food exports – report lists eight measures to renew the food system and realize growth potential | VTT
-  5. `historical:id:4f3e7a0b16309af7` — Security meets science governance
-  6. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment
-  7. `link:https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf` — Changes in comparison to the Commission proposal, document ST 10094/26 + ADD1, are marked in bold for additions and in strikethrough for deletions.
-  8. `link:https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
+  1. `link:https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf` — Changes in comparison to the Commission proposal, document ST 10094/26 + ADD1, are marked in bold for additions and in strikethrough for deletions.
+  2. `link:https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
+  3. `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says — recovery attempt 3/3
+  4. `link:https://doi.org/10.1016/j.tifs.2026.106290` — HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS — recovery attempt 3/3
+  5. `link:https://doi.org/10.1016/j.hlpt.2026.101374` — Institutional regulatory operationalisation of the converging EU digital rulebook for AI-in-health research
+  6. `link:https://doi.org/10.1016/j.clsr.2026.106445` — From federated analytics to federated learning in health AI: regulatory continuity without unity
+  7. `link:https://www.iss.europa.eu/sites/default/files/2026-12/Brief_2026-17_Defence-financing.pdf` — From spending to strength: How EU defence-industrial policy can be more effective
+  8. `link:https://danmarksinnovationsfond.dk/en/articles/innovation-fund-denmark-invests-dkk-524-million-in-defence-and-security-technologies/` — Innovation Fund Denmark invests DKK 524 million in defence and security technologies
   - … plus 27 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261209T174935Z-3f1e9b889f9a`
+- Current package: `worker-b-20261209T182355Z-3f1e9b889f9a`
 - Assigned unresolved records: **19**
   1. `link:https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech` — The Big Question: Meet the most powerful woman in European tech
   2. `link:https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk` — Which assets are most at risk from the AI threat to encryption?
