@@ -1,0 +1,2561 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+  "results": [
+    {
+      "record_key": "link:https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf",
+      "source_hash": "804a973c",
+      "identity_hash": "b44a501ebee8f73d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The exact Council PDF URL is present in package source_material; its cover and substantive pages 1–6 were examined. A full matching 208-page copy was also recovered at the mirror below."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "A full text copy of Council document ST 13545/1/26 REV 1 was opened; the document number, 20 October 2026 date, Secretariat authorship and Chips Act 2.0 text match the package excerpt."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_council_pdf",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf",
+            "title": "Council document ST 13545/1/26 REV 1 — Presidency compromise text on Chips Act 2.0",
+            "evidence_used": true
+          },
+          {
+            "kind": "full_text_copy",
+            "url": "https://aeur.eu/f/o0m#page=1",
+            "title": "Council document ST 13545/1/26 REV 1 — full text copy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The supplied Council PDF is confirmed by its document number, issuer, date and text. The browser could not open the original Council URL, but the package contains matching first-party PDF text and a complete matching copy was inspected. The scanner title was a body sentence, not the document title; the PDF cover supplies the correct title and authoring office."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_CURRENT_DEVELOPMENT",
+        "reason": "This is a dateable Council Presidency compromise text in the live Chips Act 2.0 legislative process. It proposes a revised EU semiconductor framework that would strengthen innovation capacity and bridge advanced research to industrial-scale production; it is a negotiation text, not adopted law."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Proposal for a Regulation strengthening the Union's semiconductor ecosystem (Chips Act 2.0) — Presidency compromise text, ST 13545/1/26 REV 1",
+          "authors": "General Secretariat of the Council",
+          "date": "2026-10-20",
+          "source": "Council of the European Union",
+          "type": "Council working document / Presidency compromise text"
+        },
+        "unset": [],
+        "reason": "The PDF cover identifies the proposal, document number, General Secretariat of the Council and Brussels date of 20 October 2026; the scanner had extracted a sentence from the body as the title and misidentified the authorship/date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Chips Act 2.0: Council Presidency compromise text",
+      "reader_what": "The Council Presidency compromise text proposes replacing the 2023 Chips Act with a revised framework that strengthens semiconductor innovation capacity and connects advanced research to industrial-scale production and market deployment in the EU.",
+      "reader_why": "This is a live legislative development affecting the EU semiconductor research-to-industry pipeline and its strategic technology capacity.",
+      "reader_more": "The text is a Presidency compromise, not an adopted regulation. It says the Chips for Europe Initiative 2.0 should continue building capacity for next-generation chip design, production and systems integration. It also frames semiconductor supply-chain resilience and reduced third-country dependence as objectives.",
+      "deep_analysis": {
+        "work_kind": "Council Presidency compromise text / draft legislative proposal",
+        "research_question": "How should the EU framework for semiconductors be revised to strengthen the Union ecosystem and move research capabilities into industrial deployment?",
+        "main_finding": "The compromise text proposes continued capacity-building through the Chips for Europe Initiative 2.0 and a stronger bridge between advanced research and industrial-scale production, while aiming to reduce supply-chain dependencies.",
+        "method_or_basis": "Primary Council working document and marked draft regulation; the source text includes the document cover and relevant recitals describing the proposed objectives. ",
+        "qualification": "The document is a Presidency compromise text dated 20 October 2026, prepared for Council working-party discussion; it is not an adopted regulation, and the proposed measures must not be reported as implemented outcomes.",
+        "radar_relevance": "A current legislative negotiation with an explicit EU semiconductor R&I and industrial-capability link; target strand C because it is a new policy development, not a completed analytical report.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [
+            "chips.fab"
+          ],
+          "actor": {
+            "name": "Council Presidency",
+            "class": "eu_body"
+          },
+          "mechanism": "builds",
+          "direction": "expands",
+          "status": "in_negotiation",
+          "status_date": "2026-10-20",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The document is a Presidency compromise text dated 20 October 2026, prepared for Council working-party discussion; it is not an adopted regulation, and the proposed measures must not be reported as implemented outcomes.",
+          "text": "The Council Presidency compromise text proposes that Chips for Europe Initiative 2.0 continue building EU capacity in next-generation chip design, production and systems integration and bridge advanced research with industrial-scale production.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf",
+      "source_hash": "8a9b0c76",
+      "identity_hash": "7523ed829a31a16e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied Council document URL opened as a seven-page official PDF; the cover, date, issuing office and full explanatory note were inspected."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_council_working_document",
+            "url": "https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf",
+            "title": "WK 16215/2026 INIT — Explanatory Note on the first Presidency compromise text of Chips Act 2.0",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official seven-page Council PDF matches the record. It is an explanatory note on Block II/Pillar III of the first Presidency compromise text; it itemises proposed changes to strategic mapping, the research dimension, talent and semiconductor ecosystem coordination."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_CURRENT_DEVELOPMENT",
+        "reason": "This is a dateable explanatory note accompanying the first Presidency compromise text for Chips Act 2.0. It records proposed changes to strategic mapping, explicitly adds the semiconductor sector’s research dimension, and sharpens the talent and coordination provisions. These remain draft provisions under negotiation."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Explanatory note on the first Presidency compromise text of the European Chips Act 2.0",
+          "authors": "General Secretariat of the Council",
+          "source": "Council of the European Union",
+          "type": "Council working document / explanatory note"
+        },
+        "unset": [],
+        "reason": "The official PDF cover gives the explanatory-note title and General Secretariat of the Council as sender; the scanner title was a distribution disclaimer rather than the work title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Chips Act 2.0: explanatory note on Presidency amendments",
+      "reader_what": "The Council note lists amendments to Pillar III of the first Presidency compromise text, including an explicit research dimension in semiconductor-sector strategic mapping and provisions to account for specialised capabilities across Member States.",
+      "reader_why": "The changes connect semiconductor industrial mapping to research capability and talent across the EU, including smaller ecosystems.",
+      "reader_more": "The note also adds references to start-ups, scale-ups, SMEs and small mid-caps in strategic mapping. It says efforts to address skills shortages should focus on attracting, mobilising, developing and retaining talent. These are proposed amendments, not enacted requirements.",
+      "deep_analysis": {
+        "work_kind": "Council explanatory note / legislative negotiation document",
+        "research_question": "What changes were introduced in the first Presidency compromise text for Pillar III of Chips Act 2.0?",
+        "main_finding": "The note records an added research dimension in strategic mapping of the Union semiconductor sector, broader coverage of specialised and niche capabilities across Member States, and a stronger talent-retention and development framing.",
+        "method_or_basis": "Official seven-page Council working document summarising amendments by recital and article, including Article 33.1(fa) and Article 47.1(a)(iii).",
+        "qualification": "The note describes changes in a first Presidency compromise text dated 20 October 2026; it is a working document for Council discussions, not an adopted regulation or evidence that the proposed mapping and talent measures are already operating.",
+        "radar_relevance": "A current legislative negotiation with a direct EU semiconductor research-capability and talent-policy link; target strand C because it documents proposed changes to an active legislative file.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [
+            "chips.fab"
+          ],
+          "actor": {
+            "name": "Council Presidency",
+            "class": "eu_body"
+          },
+          "mechanism": "requires",
+          "direction": "expands",
+          "status": "in_negotiation",
+          "status_date": "2026-10-20",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The note describes changes in a first Presidency compromise text dated 20 October 2026; it is a working document for Council discussions, not an adopted regulation or evidence that the proposed mapping and talent measures are already operating.",
+          "text": "The first Presidency compromise text adds a research dimension to strategic mapping of the Union semiconductor sector and says the mapping should consider specialised and niche capabilities across all Member States.",
+          "confidence": "high"
+        },
+        {
+          "object": "talent.retention",
+          "secondary_objects": [
+            "research.workforce_quality"
+          ],
+          "actor": {
+            "name": "Council Presidency",
+            "class": "eu_body"
+          },
+          "mechanism": "prioritises",
+          "direction": "expands",
+          "status": "in_negotiation",
+          "status_date": "2026-10-20",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The talent wording is proposed in the compromise text and remains subject to Council negotiation.",
+          "text": "The proposed amendments frame efforts to address semiconductor skills shortages around attracting, mobilising, developing and retaining talent in the Union.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.hlpt.2026.101374",
+      "source_hash": "d7f003c4",
+      "identity_hash": "dccdb047b18b50ff",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI URL could not be opened directly by the browser tool; no full text was returned from the DOI resolver."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI 10.1016/j.hlpt.2026.101374 matched the Scilit publication record for this title, author list, Elsevier publisher and Health Policy and Technology journal."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search found the matching journal record and the ChatMED project page identifying the earlier preprint title."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Title, six authors and 2026 publication date match the Scilit record; the ChatMED project page links the same paper as a preprint."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "A full OpenAlex-hosted repository PDF was inspected; the ChatMED project page also describes the same six-layer architecture and benchmarking basis."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A further search of the distinctive preprint title and ChatMED project identified the same authors and study, linking the preprint version to the published DOI record."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7165668177.pdf",
+            "title": "Institutional Operationalisation of the Converging EU Digital Rulebook for Trustworthy AI-in-Health Research (preprint PDF)",
+            "evidence_used": true
+          },
+          {
+            "kind": "journal_metadata_record",
+            "url": "https://www.scilit.com/publications/7c007c10a39b93734447a465c9ec2749",
+            "title": "Institutional regulatory operationalisation of the converging EU digital rulebook for AI-in-health research — published journal record",
+            "evidence_used": false
+          },
+          {
+            "kind": "author_project_page",
+            "url": "https://chatmed-project.eu/how-the-brussels-effect-shapes-institutional-practice-for-trustworthy-ai-in-health-research/",
+            "title": "ChatMED project description of the same paper and its six-layer architecture",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The full-text PDF is an earlier preprint with a slightly different title. The ChatMED project page explicitly identifies that preprint, while Scilit verifies the final published title, six authors, Elsevier/Health Policy and Technology outlet, DOI and 3 December 2026 publication date. Substance is drawn from the full preprint; metadata is corrected to the published record."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This is a peer-reviewed study of institutional governance capacity for EU-regulated AI-in-health research. Its formative assessment and cross-border institutional benchmarking examine how research-performing institutions translate GDPR, NIS2, the AI Act and EHDS obligations into roles, workflows, registers and auditable controls, qualifying under Strand A Route 3 (research-system governance)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Institutional regulatory operationalisation of the converging EU digital rulebook for AI-in-health research",
+          "authors": "Valentina Trajanova, Tadej Horvat, Anton Gradišek, Matjaž Gams, Kostadin Mishev, Monika Simjanoska Misheva",
+          "date": "2026-12-03",
+          "source": "Health Policy and Technology (Elsevier)",
+          "type": "Peer-reviewed journal article"
+        },
+        "unset": [],
+        "reason": "The published journal record verifies the final title, author list, outlet and 3 December 2026 publication date. The supplied full-text PDF is the earlier preprint version, whose title differs slightly."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Institutional governance for trustworthy AI-in-health research",
+      "reader_what": "The study proposes a six-layer Institutional Accountability Architecture to help research-performing institutions translate the GDPR, NIS2, the AI Act and the European Health Data Space into practical governance roles, registers, workflows, safeguards and audit-ready procedures.",
+      "reader_why": "It treats institutional governance capacity as part of research capacity, especially for cross-border AI-in-health work and institutions in Widening and candidate countries.",
+      "reader_more": "The work is based on a formative single-case assessment and cross-border institutional benchmarking within a Horizon Europe Twinning capacity-building initiative. Its architecture is a practical proposal, not a validated regulatory standard. The paper argues that reusable artefacts, such as data-management plans and AI-system registers, can support several overlapping obligations.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed institutional governance study / conceptual framework",
+        "research_question": "How can research-performing institutions operationalise overlapping EU digital rules for trustworthy AI-in-health research?",
+        "main_finding": "The study argues that regulatory awareness is insufficient without institutional roles, reusable procedures, data and AI registers, cybersecurity controls, interoperability workflows and audit readiness; it proposes a six-layer Institutional Accountability Architecture.",
+        "method_or_basis": "Formative single-case assessment and cross-border benchmarking within the Horizon Europe ChatMED Twinning initiative, supported by a full-text preprint and matching published journal record.",
+        "qualification": "The paper reports a formative single-case assessment and cross-border benchmarking exercise; the six-layer Institutional Accountability Architecture is a proposed practical framework, not a multi-institutional validation study, adopted standard or proof that the listed controls are already implemented across institutions.",
+        "radar_relevance": "A substantive study of European research governance and institutional capacity for AI-in-health research; it qualifies under Strand A Route 3, not merely because it mentions EU law.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "ai.research_governance",
+          "secondary_objects": [
+            "research.system_governance"
+          ],
+          "actor": {
+            "name": "ChatMED research team",
+            "class": "university_group"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The paper reports a formative single-case assessment and cross-border benchmarking exercise; the six-layer Institutional Accountability Architecture is a proposed practical framework, not a multi-institutional validation study, adopted standard or proof that the listed controls are already implemented across institutions.",
+          "text": "The ChatMED study proposes a six-layer Institutional Accountability Architecture to operationalise GDPR, NIS2, AI Act and EHDS obligations within research-performing institutions developing AI-in-health systems.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.clsr.2026.106445",
+      "source_hash": "4ff024d0",
+      "identity_hash": "44e1a1527d5fae3f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI URL could not be opened directly by the browser tool; the publisher DOI route returned an access error."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI 10.1016/j.clsr.2026.106445 matched the Scilit record for the exact article title, authors, Elsevier publisher, Computer Law & Security Review and 5 December 2026 date."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search found the matching journal article record."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The title and author list match the Scilit publication record and the full-text repository copy."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "A full OpenAlex-hosted PDF of the matching article was inspected; the Scilit record links the same DOI to Elsevier and the journal."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A search combining the distinctive title, DOI and author names found no competing work and confirmed the same journal record and repository copy."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7243620028.pdf",
+            "title": "From federated analytics to federated learning in health AI: regulatory continuity without unity — full-text repository PDF",
+            "evidence_used": true
+          },
+          {
+            "kind": "journal_metadata_record",
+            "url": "https://www.scilit.com/publications/39060bdba4e5a8b49a7e50a6af94b35e",
+            "title": "From federated analytics to federated learning in health AI: regulatory continuity without unity — journal record",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The OpenAlex PDF contains the matching article text. Scilit independently verifies the exact title, author list, Elsevier publication in Computer Law & Security Review, volume 64 and 5 December 2026 date; the publisher DOI page itself was inaccessible in the browser."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This peer-reviewed article analyses regulatory governance of a European health-AI research infrastructure under GDPR, the AI Act and the European Health Data Space. It examines how responsibilities, purpose, authorisation and cumulative inference risk persist across federated analytics and federated learning, qualifying under Strand A Route 3 as research-governance evidence."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Computer Law & Security Review",
+          "type": "Peer-reviewed journal article"
+        },
+        "unset": [],
+        "reason": "The matching journal record confirms the journal’s proper title casing and the article type; the other scanner metadata matches the record."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Federated analytics to federated learning: regulatory continuity in health AI",
+      "reader_what": "The article argues that moving from federated analytics to federated learning does not by itself remove EU data-protection and AI-governance obligations; continuity depends on purpose, authorisation, cumulative inference risk and allocation of responsibility across the research lifecycle.",
+      "reader_why": "This is directly relevant to the governance conditions under which European cross-border health-data infrastructures can support AI research.",
+      "reader_more": "The paper uses the HEREDITARY research infrastructure as a technically grounded case study. It distinguishes regulatory continuity from regulatory uniformity: GDPR, the AI Act and EHDS can apply across the lifecycle, but their duties depend on processing roles and specific workflows. The fully integrated federated-analytics/federated-learning lifecycle remains prospective.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed legal and technical analysis of research infrastructure governance",
+        "research_question": "How do EU legal obligations carry across the transition from federated analytics to federated learning in health AI?",
+        "main_finding": "The article finds that the FA–FL transition does not create regulatory unity: GDPR, AI Act and EHDS obligations continue to depend on purpose, authorisation, cumulative inference risk and responsibility allocation across the lifecycle.",
+        "method_or_basis": "Technically grounded case study of the HEREDITARY research infrastructure, analysed against GDPR, the EU AI Act and the European Health Data Space.",
+        "qualification": "The analysis is grounded in the HEREDITARY research infrastructure; federated analytics is implemented and individual federated-learning workflows are tested, but a fully integrated FA–FL lifecycle remains prospective. The article does not claim that a technical transition automatically triggers identical legal duties in every workflow; obligations remain role-, purpose- and authorisation-dependent.",
+        "radar_relevance": "A substantive analysis of regulatory governance for European cross-border health-AI research infrastructure; qualifies under Strand A Route 3.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "ai.research_governance",
+          "secondary_objects": [
+            "research.infrastructure"
+          ],
+          "actor": {
+            "name": "Authors of the study",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "operating",
+          "status_date": "2026-12-05",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The analysis is grounded in the HEREDITARY research infrastructure; federated analytics is implemented and individual federated-learning workflows are tested, but a fully integrated FA–FL lifecycle remains prospective. The article does not claim that a technical transition automatically triggers identical legal duties in every workflow; obligations remain role-, purpose- and authorisation-dependent.",
+          "text": "The HEREDITARY case analysis finds that regulatory obligations across federated analytics and federated learning remain dependent on processing purpose, authorisation, cumulative inference risk and responsibility allocation.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/30497531261508109",
+      "source_hash": "06f1bf2e",
+      "identity_hash": "a339726a2033c966",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "none",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI URL https://doi.org/10.1177/30497531261508109 did not return a readable article or bibliographic record."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_found",
+            "note": "The exact DOI 10.1177/30497531261508109 was searched and the DOI/Crossref and SAGE journal routes were attempted; no matching registration or publisher metadata was recovered."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "not_found",
+            "note": "Exact-phrase searches for “SME competitiveness in Europe: What can be done?” returned no matching article or publisher record."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "not_found",
+            "note": "Searches combining the title with Giovanni Zazzerini, Dialogues in Entrepreneurship and Innovation and 2026 produced no matching work."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "The SAGE Journals DOI page was attempted but did not yield an accessible article record; no author, university or repository copy matching the title was found."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches of distinctive title fragments, the author name and DOI fragments surfaced unrelated SME competitiveness material, but no identity match for this claimed article."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The full six-step recovery ladder was completed. The claimed article could not be independently substantiated: the DOI and publisher routes yielded no record, exact title and title/author/year searches found no match, and broader searches returned only unrelated SME material. The scanner summary is not treated as source evidence."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "SOURCE_IDENTITY_UNVERIFIABLE",
+        "reason": "The claimed peer-reviewed article cannot be substantiated after the complete retrieval ladder. No matching DOI record, publisher page, author/institution page or repository copy was found; therefore its title, authorship, journal identity and substantive claims remain unverified."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.iss.europa.eu/sites/default/files/2026-12/Brief_2026-17_Defence-financing.pdf",
+      "source_hash": "da2fd57c",
+      "identity_hash": "c877491101090771",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied EUISS PDF text is present in package source_material and matches the official EUISS publication page; the complete brief text was inspected."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EUISS publication page confirms title, 7 December 2026 publication date, author Luigi Scazzieri, agency status and the full brief text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_publisher_full_text",
+            "url": "https://www.iss.europa.eu/publications/briefs/spending-strength-how-eu-defence-industrial-policy-can-be-more-effective",
+            "title": "From spending to strength: How EU defence-industrial policy can be more effective — EUISS brief",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_pdf",
+            "url": "https://www.iss.europa.eu/sites/default/files/2026-12/Brief_2026-17_Defence-financing.pdf",
+            "title": "EUISS Brief 2026/17 — From spending to strength",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official EUISS page confirms this is an EU agency brief by Luigi Scazzieri, published 7 December 2026, and provides the full text. The PDF cover carries “BRIEF / 17 Dec 2026”, which conflicts with the official page date; the official publication page is treated as authoritative for the publication date."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This EUISS brief is a substantive analysis of European defence R&D, EU funding instruments, capability adoption and industrial bottlenecks. It evaluates how EU-level funding can complement national defence R&D and recommends more focused, agile support; it is Strand A evidence about a consequential European strategic-technology and innovation-capability trajectory, not a new budget decision."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Luigi Scazzieri",
+          "source": "European Union Institute for Security Studies (EUISS)",
+          "type": "EUISS policy brief / policy analysis"
+        },
+        "unset": [],
+        "reason": "The official EUISS publication page identifies the individual author, the EU agency as issuer and the document as a brief; the PDF cover date conflicts with the official page date, so the verified 7 December date is retained."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "EU defence-industrial funding: from spending to capability",
+      "reader_what": "The EUISS brief argues that EU funding can help close Europe’s defence innovation gap, support joint procurement and address industrial bottlenecks, but will be more effective when concentrated on a limited number of priorities and projects where EU support makes a tangible difference.",
+      "reader_why": "It provides direct evidence and analysis on the European defence R&D funding system, innovation adoption and strategic industrial capacity.",
+      "reader_more": "The brief reports that EU-level defence R&D spending in 2025 was equivalent to 5% of national defence R&D spending. It notes that the European Defence Fund financed more than 280 projects between 2021 and 2025 and describes the €115 million AGILE programme, adopted in October 2026, as a faster and more agile model. The brief’s recommendations are not adopted EU budget decisions.",
+      "deep_analysis": {
+        "work_kind": "EUISS policy brief / strategic analysis",
+        "research_question": "How can EU-level defence-industrial funding most effectively support European defence innovation, joint procurement and industrial capacity?",
+        "main_finding": "EUISS argues that EU funding should be concentrated on faster defence innovation and adoption, effective armaments cooperation and supply bottlenecks, prioritising projects that Member States could not deliver as effectively alone. It presents AGILE as an adopted €115 million agile funding instrument and a possible model for future support.",
+        "method_or_basis": "Policy analysis drawing on European Defence Agency and Commission data, existing EU instruments (EDF, EIB, EIC, AGILE, EDIRPA, SAFE, EDIP) and the 2028–2034 MFF debate.",
+        "qualification": "This is an EUISS policy recommendation, not an adopted 2028–2034 EU budget decision; proposed funding envelopes and future priorities remain subject to negotiation. The €115 million AGILE programme is reported as adopted in October 2026, but the brief’s proposed extension of its funding model is advocacy, not an implemented expansion.",
+        "radar_relevance": "A substantive assessment of EU defence R&D funding and industrial-capability mechanisms; qualifies under Strand A Route 1/2 as strategic-technology capability and funding evidence. The report itself is analytical, so it remains A rather than C.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union Institute for Security Studies (EUISS)",
+            "class": "eu_body"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is an EUISS policy recommendation, not an adopted 2028–2034 EU budget decision; proposed funding envelopes and future priorities remain subject to negotiation. The €115 million AGILE programme is reported as adopted in October 2026, but the brief’s proposed extension of its funding model is advocacy, not an implemented expansion.",
+          "text": "EUISS recommends concentrating EU defence funding on rapid innovation and adoption, effective joint procurement and supply-chain bottlenecks, prioritising projects where EU support changes what Member States can achieve.",
+          "confidence": "high"
+        },
+        {
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The brief states that AGILE was adopted in October 2026 and is worth €115 million; its future expansion is only recommended.",
+          "text": "The EU’s Programme for Agile and Rapid Defence Innovation (AGILE) was adopted in October 2026 with a budget of €115 million and a faster funding model linking projects more closely to military users.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://danmarksinnovationsfond.dk/en/articles/innovation-fund-denmark-invests-dkk-524-million-in-defence-and-security-technologies/",
+      "source_hash": "dfa17b04",
+      "identity_hash": "a681242f77742cb3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied Innovation Fund Denmark page was recovered through the fund’s reader-facing English page; its full announcement, named centres, project allocations and conditional investment language were examined."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official fund page confirms the headline, issuing fund, 7 December 2026 publication date and the DKK 524 million total."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_national_funder_announcement",
+            "url": "https://danmarksinnovationsfond.dk/en/articles/innovation-fund-denmark-invests-dkk-524-million-in-defence-and-security-technologies/",
+            "title": "Innovation Fund Denmark invests DKK 524 million in defence and security technologies",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official national fund announcement matches the supplied title and date. It specifies DKK 410 million for two centres, about DKK 114 million for six Grand Solutions projects, and conditions the offers on investment agreements."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_CURRENT_DEVELOPMENT",
+        "reason": "Innovation Fund Denmark announced offers totalling about DKK 524 million for two strategic defence research-and-innovation centres and six projects. The funded work is explicitly intended to translate Danish research into tested technologies for defence and allied security. The offers remain conditional on investment agreements; the source also says at least DKK 175 million will be allocated to defence in 2027."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Innovation Fund Denmark invests DKK 524 million in defence and security technologies",
+          "authors": "Innovation Fund Denmark",
+          "date": "2026-12-07",
+          "source": "Innovation Fund Denmark",
+          "type": "National research and innovation funding announcement"
+        },
+        "unset": [],
+        "reason": "The official page confirms the full title, issuing fund and date; the record’s original strand A was corrected to C because this is a new funding action, not a completed evidence study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Defence research and innovation funding in Denmark: two strategic centres and six projects",
+      "reader_what": "Innovation Fund Denmark offered approximately DKK 524 million for two defence research-and-innovation centres and six projects, including work on combat trauma care, quantum navigation, sensor technology and autonomous systems.",
+      "reader_why": "This is a current, dateable funding decision with an explicit research-to-technology pathway and stated benefits for Danish and European defence capability. It belongs in C as a new funding action, rather than A as a completed evidence report.",
+      "reader_more": "The offers are conditional on investment agreements. The source says at least DKK 175 million more will be allocated in 2027; that future allocation is not yet a delivered award.",
+      "deep_analysis": {
+        "work_kind": "National research and innovation funding announcement",
+        "research_question": "How will Denmark fund research centres and projects to translate research into defence technologies?",
+        "main_finding": "The fund offered DKK 410 million to two strategic centres and about DKK 114 million to six Grand Solutions projects, with at least DKK 175 million more planned for 2027.",
+        "method_or_basis": "Official Innovation Fund Denmark announcement; named centre descriptions, funding allocations, selection process and conditions.",
+        "qualification": "Investment offers are conditional on agreements; the future 2027 allocation is not yet awarded.",
+        "radar_relevance": "A substantive national funding action connecting research, universities, firms and defence technology deployment; explicit European security connection.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.innovation_funding",
+          "actor": {
+            "name": "Innovation Fund Denmark",
+            "class": "national_funder"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Denmark"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The fund has offered investment, but the centres and projects must still sign investment agreements.",
+          "text": "Innovation Fund Denmark offered about DKK 524 million for two strategic defence research-and-innovation centres and six projects, including combat-trauma and quantum-defence work.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.delorscentre.eu/en/policy-areas/security-foreign-policy-and-geo-economics",
+      "source_hash": "7b87981e",
+      "identity_hash": "82615d2a3975650c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied Jacques Delors Centre policy-area page opened; the overview text and linked-work list were inspected."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact title matches a Jacques Delors Centre policy-area landing page rather than a dated standalone publication."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_landing_page",
+            "url": "https://www.delorscentre.eu/en/policy-areas/security-foreign-policy-and-geo-economics",
+            "title": "Security, foreign policy, and geo-economics — Jacques Delors Centre",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The page describes a policy area and lists separate reports and policy positions. Its overview is not itself a substantive R&I analysis; the linked works are distinct records and were not substituted."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NON_WORK_OR_LANDING_PAGE",
+        "reason": "Routes 1 and 2 were checked: the page gives broad context on EU geopolitical and geo-economic policy and lists several linked policy positions and reports. Route 3 was also checked: it contains no substantive analysis of the European R&I system, research funding, careers, infrastructure or innovation mechanisms as a standalone work. It is a policy-area landing page, not the claimed research or policy product; no linked report is substituted for it. It is not a new C development or a transferable B method."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Security, foreign policy, and geo-economics",
+          "source": "Jacques Delors Centre",
+          "type": "Policy-area landing page"
+        },
+        "unset": [],
+        "reason": "The supplied URL is a policy-area overview, not a standalone report; linked publications remain separate works."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Security, foreign policy, and geo-economics — policy-area landing page",
+      "reader_what": "The page introduces the Jacques Delors Centre’s work on European security, foreign policy and geo-economics, then lists separate policy positions, reports and briefs.",
+      "reader_why": "The overview is broadly about EU geopolitics and economic interdependence, but it does not itself supply substantive evidence about the European R&I system or its strategic research/technology position.",
+      "reader_more": "The page’s linked policy products may be relevant individually, but they are not the claimed work and were not used as substitutes.",
+      "deep_analysis": {
+        "work_kind": "Policy-area landing page",
+        "research_question": "",
+        "main_finding": "The page provides a general policy-field overview and a list of separate publications, not one substantive research product.",
+        "method_or_basis": "Official Jacques Delors Centre page inspected.",
+        "qualification": "No linked publication was substituted for the page itself.",
+        "radar_relevance": "Fails A Routes 1–3 as a standalone work: geopolitical framing is generic, no specific European R&I-system evidence is presented, and it is not a transferable futures method or new C action.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.2478/seeur-2026-0049",
+      "source_hash": "2c9018d5",
+      "identity_hash": "e2b086d98580ea24",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI reader route yielded the publisher-hosted PDF at reference-global.com; the cover, title, authors, journal/issue, DOI and substantive methods, results and conclusion pages were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF identifies SEEU Review, volume 21, number 2, the exact title, seven authors and DOI 10.2478/seeur-2026-0049; the publisher-owned document URL matches the supplied DOI."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://reference-global.com/download/article/10.2478/seeur-2026-0049.pdf",
+            "title": "Assessing Technology Transfer Readiness in Western Balkans Universities: A Survey-Based Gap Analysis of Tech2Link Partner Institutions",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher-hosted PDF matches the supplied title and DOI. The inspected article reports a readiness survey across Tech2Link institutions and provides institution-level findings, prioritised actions and limitations."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This peer-reviewed empirical study provides a baseline of technology-transfer readiness across Tech2Link partner universities in North Macedonia, Kosovo and Albania, with an EU partner as reference. Its four-layer instrument finds that visible structures are more established than operational and resourced transfer functions; sustainability is weakest, with gaps in protected budgets, staffing, IP instruments and outcome tracking. This is direct evidence about European university knowledge-transfer capacity (Route 3)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Assessing Technology Transfer Readiness in Western Balkans Universities: A Survey-Based Gap Analysis of Tech2Link Partner Institutions",
+          "authors": "Nuhi Besimi; Lejla Abazi Bexheti; Albana Ndreu Halili; Dael Dervishi; Katarzyna Frączak-Banach; Zana Limani Fazliu; Flamur Abazaj",
+          "source": "SEEU Review",
+          "type": "Peer-reviewed empirical article"
+        },
+        "unset": [],
+        "reason": "The publisher PDF confirms the exact title, authors, journal issue and DOI; the supplied DOI is resolved through the publisher’s own document route."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Technology-transfer readiness in Western Balkans universities",
+      "reader_what": "The article applies a four-layer Technology Transfer Hub readiness instrument—space, governance, programmes and sustainability—to Tech2Link partner institutions in North Macedonia, Kosovo and Albania, using an EU partner as a reference.",
+      "reader_why": "The study finds that declarative and visible elements of transfer functions are more established than their operational and resourced components. Sustainability is the weakest layer; the article identifies gaps in protected budgets, liaison/IP staffing, commercialisation instruments and KPI tracking.",
+      "reader_more": "This is direct evidence about university-industry knowledge transfer and institutional R&I capacity in the European neighbourhood. The authors propose a baseline and prioritised actions, not a proven intervention.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical study",
+        "research_question": "How ready are Tech2Link partner universities to operate technology-transfer functions across space, governance, programmes and sustainability?",
+        "main_finding": "The survey identifies a structured but uneven readiness profile: sustainability is weakest, and institutions lack protected budgets, adequate staffing, standard IP/commercialisation tools and consistent outcome tracking.",
+        "method_or_basis": "Survey-based readiness instrument mapped to a four-layer Technology Transfer Hub framework; results, action table and conclusion inspected in the publisher PDF.",
+        "qualification": "The sample is small and partly self-reported; the authors caution against population-level inference and present the work as a baseline for later measurement.",
+        "radar_relevance": "A direct Route 3 study of university technology transfer and European R&I-system capacity in Western Balkan institutions.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.knowledge_transfer",
+          "actor": {
+            "name": "Tech2Link partner universities",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-05",
+          "scope": {
+            "level": "associated_country",
+            "countries": [
+              "North Macedonia",
+              "Albania",
+              "Kosovo"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The survey is a small baseline across partner institutions, not a representative estimate for the whole region.",
+          "text": "The Tech2Link readiness survey found that technology-transfer sustainability was the weakest institutional layer, with gaps in protected budgets, staffing, IP instruments and outcome tracking.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1515/ijdlg-2026-0015",
+      "source_hash": "78fe5d6b",
+      "identity_hash": "9cc92603ad53571d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolved to the publisher’s De Gruyter Brill article page; the article metadata, abstract and substantive sections were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher page confirms the exact title, authors Jiayuan Li and Jian Li, journal, 2026 publication date and DOI."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.degruyterbrill.com/document/doi/10.1515/ijdlg-2026-0015/html",
+            "title": "A Bibliometric Analysis of AI Governance Research: Trends, Themes, and Emerging Frontiers",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher page identifies the article and exposes its substantive bibliometric analysis. The study covers 473 AI-governance papers and describes global publication, collaboration and thematic patterns; EU is one topic in the corpus."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_SUBSTANTIVE_EU_RI_EVIDENCE",
+        "reason": "Route 1 was checked: the paper does not analyse Europe’s strategic R&I environment or a geopolitical technology position. Route 2 was checked: it does not trace European R&I state trajectories. Route 3 was checked: its subject is the global scholarly literature on AI governance, not the European R&I system; “European Union” appears as one keyword burst among topics in a 473-article corpus. The paper does not introduce a transferable futures/foresight method (B) or report a new C action."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "A Bibliometric Analysis of AI Governance Research: Trends, Themes, and Emerging Frontiers",
+          "authors": "Jiayuan Li; Jian Li",
+          "source": "International Journal of Digital Law and Governance",
+          "type": "Peer-reviewed bibliometric article"
+        },
+        "unset": [],
+        "reason": "The publisher page confirms bibliographic identity and provides the article text; the EU appears only as one theme in a global AI-governance corpus."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "A bibliometric analysis of AI governance research",
+      "reader_what": "The paper uses CiteSpace to map 473 AI-governance articles published from 2018 to June 2026, examining publication trends, collaboration networks, keyword clusters and thematic evolution.",
+      "reader_why": "It reports growth in AI-governance scholarship, fragmented author collaboration, and themes including participation, risk mitigation, ethics, regulation and algorithmic fairness. “European Union” and “algorithmic bias” remain active keyword bursts.",
+      "reader_more": "The study’s geographic scope is the selected global Web of Science corpus; it does not examine European research-system mechanisms or EU R&I capacity.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed bibliometric study",
+        "research_question": "What themes and collaboration patterns appear in a query-defined corpus of AI-governance research?",
+        "main_finding": "The paper maps 473 articles and identifies eight themes; the United States has the highest country output and centrality, while EU regulation is one of several thematic signals.",
+        "method_or_basis": "CiteSpace analysis of publication output, collaboration networks, keyword co-occurrence, clusters, timelines and bursts; publisher text inspected.",
+        "qualification": "The dataset is limited to Web of Science search criteria and an incomplete 2026 publication year.",
+        "radar_relevance": "Routes 1–3 fail because Europe is a topic within a global governance-literature map, not the object of substantive European R&I-system analysis; not a B foresight method.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-3-civil-security-society_en",
+      "source_hash": "4c0366e7",
+      "identity_hash": "1dc469f5a393751b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied European Research Executive Agency page opened; its Cluster 3 description, funding topics, links and application guidance were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official REA page confirms the title and issuing agency; it is a continuing Horizon Europe programme page rather than a dated research report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_programme_page",
+            "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-3-civil-security-society_en",
+            "title": "Horizon Europe — Cluster 3: Civil Security for Society",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official REA page describes programme objectives and links to application guidance and calls. It does not present original findings or a new funding decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_PROGRAMME_LISTING_ONLY",
+        "reason": "Route 3 was checked: the official page explains Horizon Europe Cluster 3 objectives, application guidance and funding topics, but it is a static programme/landing page rather than a substantive evidence study of the European R&I system. It does not report a new programme decision or funding award (C), and it is not a transferable foresight method (B). Programme listing alone is excluded."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Horizon Europe — Cluster 3: Civil Security for Society",
+          "source": "European Research Executive Agency",
+          "type": "Horizon Europe programme landing page"
+        },
+        "unset": [],
+        "reason": "The official page is a programme description and application-information page, not a standalone evidence work."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Horizon Europe Cluster 3: Civil Security for Society — programme page",
+      "reader_what": "The page describes Horizon Europe funding for research and innovation in crisis management, crime and terrorism, border security, cybersecurity, privacy and trust.",
+      "reader_why": "It provides programme information, application guidance and links to related items; it is not an analytical work or a newly announced funding decision.",
+      "reader_more": "The source is a continuing programme page. No award, policy change or evidence product is announced by this page.",
+      "deep_analysis": {
+        "work_kind": "Official programme landing page",
+        "research_question": "",
+        "main_finding": "The page sets out Cluster 3 objectives and application information, but contains no standalone research findings or new programme decision.",
+        "method_or_basis": "Official European Research Executive Agency programme page inspected.",
+        "qualification": "Programme information and links are not substituted for separate calls or funded projects.",
+        "radar_relevance": "Fails A Route 3 because a static programme listing is not substantive evidence; no new C action and no B method.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.2478/seeur-2026-0048",
+      "source_hash": "41d87cef",
+      "identity_hash": "5d420f9e48a4bfa6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI reader route yielded the publisher-hosted PDF at reference-global.com; the cover, title, authors, journal/issue, DOI, survey description, results and limitations were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF confirms SEEU Review, volume 21, number 2, the exact title, authors and DOI 10.2478/seeur-2026-0048; the publisher-owned document route matches the supplied DOI."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://reference-global.com/download/article/10.2478/seeur-2026-0048.pdf",
+            "title": "How Academic Experiences Shape Research Productivity and Career Outcomes of PhD Graduates",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher-hosted PDF matches the supplied title and DOI. It reports an online survey of 47 South East European University doctoral students (7–14 November 2025), PLS-SEM analysis and explicit single-institution limitations."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This empirical study examines doctoral academic experience, research productivity, networking and employment outcomes at South East European University in North Macedonia. It uses an online survey of 47 doctoral students and PLS-SEM. The study is institution-specific and small, but it directly addresses doctoral researcher development and research careers in a European higher-education context (Route 3)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "How Academic Experiences Shape Research Productivity and Career Outcomes of PhD Graduates",
+          "authors": "Bright Asare; Sadri Alija; Hisham Noori Hussain Al-Hashimy; Alaa Khalaf Hamoud",
+          "source": "SEEU Review",
+          "type": "Peer-reviewed empirical article"
+        },
+        "unset": [],
+        "reason": "The publisher PDF confirms the article title, authors, journal issue and DOI; the article itself identifies the survey population and methodological limitations."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Academic experiences, research productivity and PhD career outcomes at SEEU",
+      "reader_what": "The article analyses how doctoral students’ academic experiences and satisfaction relate to research productivity, networking and employment outcomes, using a survey of 47 doctoral students at South East European University in North Macedonia.",
+      "reader_why": "The study reports positive associations between academic experience and productivity, networking and career readiness. Networking support improves employment outcomes but may slightly reduce focus on research activity.",
+      "reader_more": "This is evidence about doctoral education and researcher careers in one North Macedonian institution. The authors state that the single-institution and national context limits generalisability; the study is not a Europe-wide estimate.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical study",
+        "research_question": "How do doctoral academic experiences relate to research productivity, networking and employment outcomes at South East European University?",
+        "main_finding": "Positive academic experiences are associated with stronger research productivity, networking and career readiness; networking support improves employment outcomes but may compete with research focus.",
+        "method_or_basis": "Online survey of 47 doctoral students collected 7–14 November 2025; Partial Least Squares Structural Equation Modelling (PLS-SEM).",
+        "qualification": "The study is based on one institution and one national context, so it should not be generalised to the wider European doctoral system.",
+        "radar_relevance": "A Route 3 study of doctoral researcher development and research careers within a European higher-education institution.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.workforce_quality",
+          "actor": {
+            "name": "South East European University doctoral programme",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "associated_country",
+            "countries": [
+              "North Macedonia"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The sample comprises 47 doctoral students at one institution; the study itself cautions that findings are context-specific.",
+          "text": "A survey of 47 doctoral students at South East European University found positive associations between academic experience, research productivity, networking and career readiness.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://cinea.ec.europa.eu/advancing-ocean-research-knowledge-skills-and-innovation_en",
+      "source_hash": "64600935",
+      "identity_hash": "2653d62e54a22cdf",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied CINEA page opened; its Ocean Pact research priority, EMODnet description, project examples, funding programme and EU contribution figures were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official CINEA page confirms the exact title and issuing agency; the page is a thematic project portfolio rather than a dated report."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The European Commission/CINEA page identifies the European Ocean Pact context and the specific EMODnet, DIASPARA and DTO-BioFlow project examples."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_eu_agency_project_portfolio",
+            "url": "https://cinea.ec.europa.eu/advancing-ocean-research-knowledge-skills-and-innovation_en",
+            "title": "Advancing ocean research, knowledge, skills and innovation — CINEA",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official CINEA page provides substantive descriptions of EMODnet and funded ocean-research projects, including DTO-BioFlow’s Horizon Europe funding and role in the EU Digital Twin of the Ocean."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The official CINEA thematic page documents EU ocean-research infrastructure and funded projects, including EMODnet as a data backbone for the European Digital Twin of the Ocean and DTO-BioFlow, a Horizon Europe project with a €9.4 million EU contribution developing data flows, models and algorithms for the biological digital twin. This is substantive evidence about European research infrastructure and knowledge systems (Route 3), not a new C action."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Advancing ocean research, knowledge, skills and innovation",
+          "source": "European Climate, Infrastructure and Environment Executive Agency (CINEA)",
+          "type": "Official EU thematic project portfolio page"
+        },
+        "unset": [
+          "date"
+        ],
+        "reason": "The page itself has no clear publication date; the scanner date is not retained as a publication date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "EU ocean research infrastructure: EMODnet and the Digital Twin of the Ocean",
+      "reader_what": "The page describes how EU-funded ocean data services and research projects support marine knowledge, observation and the European Digital Twin of the Ocean.",
+      "reader_why": "Examples include EMODnet, which centralises marine data and provides the data backbone for the EU Digital Twin, and DTO-BioFlow, a Horizon Europe project with a €9.4 million EU contribution developing data flows, models and algorithms for the biological digital twin.",
+      "reader_more": "This is an official thematic portfolio page documenting existing EU research infrastructure and funded projects. It is not a new funding award or a comprehensive evaluation of the Ocean Pact.",
+      "deep_analysis": {
+        "work_kind": "Official EU research-infrastructure portfolio page",
+        "research_question": "How are EU-funded ocean data and research projects supporting shared ocean knowledge and the European Digital Twin of the Ocean?",
+        "main_finding": "The page identifies EMODnet as a shared marine data backbone and DTO-BioFlow as a Horizon Europe project developing biological digital-twin data flows, models and algorithms.",
+        "method_or_basis": "Official CINEA thematic page with named projects, funding programme, EU contribution and descriptions of project functions.",
+        "qualification": "The page is a portfolio overview, not an evaluation; individual project outcomes should not be inferred beyond the descriptions provided.",
+        "radar_relevance": "Route 3 evidence about European research infrastructure, ocean data access and funded R&I projects.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "actor": {
+            "name": "European Commission / CINEA",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The page is a thematic portfolio description; the €9.4 million figure is the EU contribution to DTO-BioFlow, not a new award announced by this page.",
+          "text": "CINEA documents EMODnet as the data backbone for the EU Digital Twin of the Ocean and DTO-BioFlow as a Horizon Europe project developing biological digital-twin data flows, models and algorithms.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://eua.eu/images/publications/Publication_PDFs/Supporting_Europes_knowledge_base_in_the_Cloud_and_AI_Development_Act_policy_input.pdf",
+      "source_hash": "27f29ac1",
+      "identity_hash": "c404f24d0cbbced4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains the first pages of the EUA-hosted December 2026 policy-input PDF; the title, date, discussion of AI in research and university role were examined."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact title appears in the European University Association’s official positions index dated 8 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EUA positions index identifies the policy input; the supplied EUA PDF provides the substantive policy argument and recommendations."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_association_policy_input_pdf",
+            "url": "https://eua.eu/images/publications/Publication_PDFs/Supporting_Europes_knowledge_base_in_the_Cloud_and_AI_Development_Act_policy_input.pdf",
+            "title": "Supporting Europe’s knowledge base in the Cloud and AI Development Act",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_publisher_index",
+            "url": "https://www.eua.eu/publications/positions.html",
+            "title": "EUA positions index — 8 December 2026 listing",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The EUA-hosted PDF identifies itself as a December 2026 policy input. The first pages discuss AI use in research, universities’ role, skills and the need for European infrastructure; the official positions index confirms title and date."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The European University Association policy input argues that the Cloud and AI Development Act must address universities’ contribution to research, skills and Europe’s knowledge base. It links AI adoption in research to the need for European cloud/AI infrastructure and warns that without this infrastructure Europe may become dependent on non-European technology. This is substantive Route 3 evidence about European research infrastructure and governance, framed as stakeholder advocacy rather than adopted policy."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Supporting Europe’s knowledge base in the Cloud and AI Development Act",
+          "authors": "European University Association",
+          "date": "2026-12",
+          "source": "European University Association",
+          "type": "Policy input"
+        },
+        "unset": [],
+        "reason": "The official EUA positions index confirms the title and 8 December listing; the supplied PDF provides the substantive policy argument."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Universities and Europe’s knowledge base in the Cloud and AI Development Act",
+      "reader_what": "The European University Association argues that EU cloud and AI legislation should explicitly account for universities’ research, skills and infrastructure needs.",
+      "reader_why": "The input states that AI is already widely used in research and that dependence on non-European infrastructure could undermine Europe’s knowledge base. It calls for universities to be included in the design and implementation of the proposed Cloud and AI Development Act.",
+      "reader_more": "This is a stakeholder policy input, not an adopted EU position or a statement of enacted law. The claims and recommendations represent the EUA’s advocacy.",
+      "deep_analysis": {
+        "work_kind": "Stakeholder policy input on European research infrastructure",
+        "research_question": "How should the proposed Cloud and AI Development Act account for universities’ role in research and Europe’s knowledge base?",
+        "main_finding": "The EUA argues that the Act should address AI use in research, university skills development and the infrastructure required to prevent dependence on non-European technology.",
+        "method_or_basis": "EUA policy input, December 2026; first pages and official positions index inspected.",
+        "qualification": "The document is advocacy by a university association, not adopted EU policy; figures cited in it are the association’s supporting evidence.",
+        "radar_relevance": "Route 3 evidence about European university research infrastructure, AI research use and R&I governance.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "ai.research_use",
+          "actor": {
+            "name": "European University Association",
+            "class": "university_group"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is a stakeholder recommendation concerning the proposed Act, not an adopted legislative provision.",
+          "text": "The European University Association argues that the Cloud and AI Development Act should address universities’ AI-in-research needs, skills role and access to European cloud/AI infrastructure.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/sites/default/files/2026-11/WP%2032%202026_0.pdf",
+      "source_hash": "97ee142a",
+      "identity_hash": "46d627be06312586",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Bruegel PDF URL was attempted; the web reader returned an access/internal error, so no paper body was inspected."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The record does not provide a DOI; the RePEc working-paper handle and publisher PDF URL were used for identity checking."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the RePEc record for Bruegel Working Paper 32/2026, matching the title and authors Debora Revoltella, Andrea Brasili and Enrique Feás."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The RePEc record confirms the working-paper series, title, authors and 2026 date; it is not a substitute for the paper’s substantive text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "blocked",
+            "note": "The publisher’s Bruegel PDF URL and RePEc download pointer were checked, but the PDF could not be opened or read through the available source route."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches located secondary summaries of the paper but no accessible matching full text beyond the bibliographic record and abstract; these summaries were not used as primary evidence."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "bibliographic_registry_listing",
+            "url": "https://ideas.repec.org/p/bre/wpaper/node_12733.html",
+            "title": "Bruegel Working Paper 32/2026 — RePEc bibliographic record",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity is corroborated, but the primary work body was not accessible. The accessible metadata and snippets were used only to confirm identity, not to infer findings or admission."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The work identity is supported by publisher/registry metadata, but the substantive primary text could not be inspected after the recovery routes recorded below. It remains provisional; no admission judgement is made from the abstract or headline."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://hcss.nl/wp-content/uploads/2026/12/CUI-Guest-Paper-Charting-an-India-Netherlands-Partnership-for-Subsea-Cable-Protection-HCSS-2026.pdf",
+      "source_hash": "a1b2860f",
+      "identity_hash": "f19a9ba71984046f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied HCSS PDF was recovered and inspected across its cover, introduction, EU/Netherlands policy sections and recommendations; the official HCSS report page was also opened."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The HCSS page confirms the exact title, authors Tuneer Mukherjee and Abhishek Sharma, and publication date 7 December 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_thinktank_report_pdf",
+            "url": "https://hcss.nl/wp-content/uploads/2026/12/CUI-Guest-Paper-Charting-an-India-Netherlands-Partnership-for-Subsea-Cable-Protection-HCSS-2026.pdf",
+            "title": "Charting an India-Netherlands Partnership for Subsea Cable Protection",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_report_page",
+            "url": "https://hcss.nl/report/guest-paper-charting-an-india-netherlands-partnership-for-subsea-cable-protection/",
+            "title": "HCSS guest-paper page, 7 December 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The PDF cover and official HCSS page match the title, authors and date. The inspected text discusses Dutch/EU undersea infrastructure mechanisms and proposed cooperation on cable monitoring and repair."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This HCSS guest paper analyses threats to subsea communication cables and maps Netherlands/EU mechanisms for undersea-domain awareness, public-private cooperation and cable resilience. It proposes India-Netherlands cooperation on knowledge-sharing, exercises, regional cable hubs, repair capacity and co-development of subsea monitoring technologies. Its explicit Dutch/EU strategic-infrastructure and technology-cooperation connection qualifies as Route 1 evidence about Europe’s strategic technology environment."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Charting an India-Netherlands Partnership for Subsea Cable Protection",
+          "authors": "Tuneer Mukherjee; Abhishek Sharma",
+          "date": "2026-12-07",
+          "source": "The Hague Centre for Strategic Studies",
+          "type": "Guest paper / strategic-policy report"
+        },
+        "unset": [],
+        "reason": "The HCSS page and PDF confirm title, authors and date; the full text explicitly discusses Dutch and EU mechanisms."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Protecting subsea cables: Netherlands-EU mechanisms and India partnership options",
+      "reader_what": "The paper maps geopolitical and operational threats to subsea communication cables and examines how the Netherlands and India could cooperate to improve cable protection and repair.",
+      "reader_why": "It describes Dutch and EU mechanisms for undersea-domain awareness and public-private coordination, then recommends knowledge-sharing, joint exercises, regional cable hubs, modular repair capacity and co-development of monitoring technologies.",
+      "reader_more": "This is a strategic-policy analysis with proposals, not evidence that the recommended bilateral measures have been adopted or implemented. The European connection is specifically through Netherlands/EU mechanisms and infrastructure.",
+      "deep_analysis": {
+        "work_kind": "Strategic-policy guest paper",
+        "research_question": "How can the Netherlands and India cooperate to improve the resilience of subsea communication cables, drawing on Dutch and EU mechanisms?",
+        "main_finding": "The paper identifies European undersea-domain awareness, public-private coordination and cable-repair mechanisms as possible models, and proposes technology cooperation and regional repair capacity.",
+        "method_or_basis": "HCSS guest paper; full PDF sections on threat assessment, Netherlands/EU policy mechanisms and recommendations inspected.",
+        "qualification": "The recommendations are proposals; the paper does not establish that new cable hubs or co-developed systems have already been implemented.",
+        "radar_relevance": "Route 1 strategic-environment evidence on European critical digital infrastructure and subsea monitoring capability.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "critical_infrastructure.resilience",
+          "actor": {
+            "name": "HCSS authors",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Netherlands"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The paper proposes bilateral and EU-level cooperation; these are recommendations, not adopted commitments.",
+          "text": "The HCSS paper recommends using Dutch and EU undersea-domain awareness and cable-resilience mechanisms as a basis for India-Netherlands cooperation, including joint exercises and co-development of monitoring technologies.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/sites/default/files/2026-12/WP%2034%202026_0.pdf",
+      "source_hash": "8be579c6",
+      "identity_hash": "e2e1dfb0c6f7eeed",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Bruegel PDF URL was attempted; the web reader returned an access/internal error, so no substantive paper body was inspected."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI metadata 10.64153/ZPMI4540 was located in bibliographic indexing and matches the Bruegel working-paper title; the DOI itself did not yield readable full text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the RePEc record for Bruegel Working Paper 34/2026, matching the title and authors Maria Catarina Louro and Fiona M. Scott Morton."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The RePEc record and DOI-index metadata corroborate the title, authors and 2026 working-paper identity; the abstract is not treated as sufficient evidence for admission."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "blocked",
+            "note": "The publisher’s Bruegel PDF URL and RePEc download pointer were checked; the PDF could not be opened or read through the available source route."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches found the RePEc/Scilit bibliographic entries and short abstracts, but no accessible matching full-text copy beyond the publisher PDF pointer."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "bibliographic_registry_listing",
+            "url": "https://ideas.repec.org/p/bre/wpaper/node_12771.html",
+            "title": "Bruegel Working Paper 34/2026 — RePEc bibliographic record",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity is corroborated, but the primary work body was not accessible. The accessible metadata and snippets were used only to confirm identity, not to infer findings or admission."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The work identity is supported by publisher/registry metadata, but the substantive primary text could not be inspected after the recovery routes recorded below. It remains provisional; no admission judgement is made from the abstract or headline."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://ecipe.org/publications/paperwork-versus-productivity/#_ftnref4",
+      "source_hash": "48aa409d",
+      "identity_hash": "e7df564f3bfe9ba4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied ECIPE page opened and the publisher’s summary, authorship, research-area classification and substantive policy-brief text were inspected; the package also contains the brief’s PDF text and annex."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The ECIPE page confirms the exact title, four authors and December 2026 publication month."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official ECIPE publication page identifies the policy brief and provides the source document; the annex contains data sources, calculation details and caveats."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://ecipe.org/publications/paperwork-versus-productivity/",
+            "title": "Paperwork versus Productivity: Boosting Europe’s Single Market by Reducing the Burden of Regulation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official ECIPE page and supplied brief text identify the authors and publication. The inspected brief and annex provide the estimates, underlying Eurostat/OECD sources and explicit non-causal caveats."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This ECIPE policy brief analyses regulatory-compliance burdens in the EU Single Market and their relationship to productivity and resources available for R&D. It estimates an illustrative 7.9 million employment-equivalent compliance task burden and calculates that a modest reduction could release €8 billion, enough to finance around 229,000 additional R&D full-time equivalents. This is substantive evidence about a European R&I-system mechanism (Route 3), while the paper cautions that its estimates and correlations are descriptive, not causal."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Paperwork versus Productivity: Boosting Europe’s Single Market by Reducing the Burden of Regulation",
+          "authors": "Fredrik Erixon; Oscar Guinea; Vanika Sharma; Laura Fransen",
+          "date": "2026-12",
+          "source": "European Centre for International Political Economy (ECIPE)",
+          "type": "Policy brief"
+        },
+        "unset": [],
+        "reason": "The ECIPE page confirms title, authors and publication month; the full brief and annex supply the R&D estimates and their caveats."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate matches this work; the source/work is distinct."
+      },
+      "reader_title": "Regulatory burden and resources for European R&D",
+      "reader_what": "The policy brief examines how compliance tasks affect productivity and the allocation of labour and resources in the EU Single Market, including the potential opportunity cost for R&D.",
+      "reader_why": "It estimates an illustrative compliance-task employment equivalent of 7.9 million. A modest reduction in compliance work is modelled to release €8 billion, enough to finance about 229,000 additional R&D full-time equivalents.",
+      "reader_more": "The employment figures are illustrative equivalents, not a count of people exclusively performing compliance work. The observed relationship between compliance-task growth and productivity growth is descriptive and does not establish causation.",
+      "deep_analysis": {
+        "work_kind": "Policy research brief",
+        "research_question": "How does the regulatory-compliance burden in the EU Single Market relate to productivity and the resources available for R&D?",
+        "main_finding": "The brief estimates a large compliance-task employment equivalent and models how a modest reduction could release resources equivalent to about 229,000 additional R&D FTEs.",
+        "method_or_basis": "ECIPE policy brief using OECD regulatory indices, Eurostat employment and labour-cost data, and descriptive comparisons; annex and caveats inspected.",
+        "qualification": "The estimates are illustrative; sectoral proxies and a small time series limit precision, and the reported relationship is not causal.",
+        "radar_relevance": "Route 3 evidence about EU regulatory burden, productivity and R&D resource allocation.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.system_efficiency",
+          "actor": {
+            "name": "ECIPE authors",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The €8 billion and 229,000 R&D FTE figures are illustrative modelled equivalents, not observed funding or jobs.",
+          "text": "ECIPE estimates that reducing regulatory-compliance tasks could release resources equivalent to about 229,000 additional R&D full-time equivalents in the EU.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.jik.2026.101220",
+      "source_hash": "6a3a68d5",
+      "identity_hash": "1e41c33227063a8e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied source material contains the OpenAlex repository PDF; the cover, abstract, case-study method, findings and conclusion were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF confirms the exact title, five authors, Journal of Innovation & Knowledge, 2026 publication context and European five-ecosystem sample."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7247690152.pdf",
+            "title": "Innovation ecosystems in times of crisis: a dynamic capabilities approach",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The retrieved PDF identifies the article and journal and contains the abstract, methods, five-case analysis and findings. The study is a qualitative multiple-case analysis of five European innovation ecosystems."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This peer-reviewed multiple-case study examines five European innovation ecosystems through a dynamic-capabilities framework. It analyses how ecosystem actors sense, seize and reconfigure resources during crisis stages and finds that ecosystem maturity, institutionalisation and actor coordination shape resilience. Technology and skills development, innovation intermediaries and university-industry collaboration are identified as important mechanisms. This is direct Route 3 evidence about European innovation-system resilience."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Innovation ecosystems in times of crisis: a dynamic capabilities approach",
+          "authors": "Dominique Lepore; Lorenzo Compagnucci; Francesca Spigarelli; Alessandra Micozzi; Efstratios Stylianidis",
+          "date": "2026-12-01",
+          "source": "Journal of Innovation & Knowledge",
+          "type": "Peer-reviewed empirical article"
+        },
+        "unset": [],
+        "reason": "The OpenAlex PDF’s first page identifies the article, authors, journal and European sample; the body provides methods, findings and limitations."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "How European innovation ecosystems build resilience during crises",
+      "reader_what": "The study applies a dynamic-capabilities framework to five European innovation ecosystems, examining how firms, universities, governments and intermediary organisations respond during initiation, unfolding and emergence stages of crises.",
+      "reader_why": "It finds that ecosystem maturity—temporal depth, institutionalisation and actor coordination—shapes dynamic capabilities. Adaptability and vulnerability have strong effects on resilience; innovation intermediaries help identify and manage risk, while technology and skills development reshape value propositions.",
+      "reader_more": "The findings are qualitative and context-dependent; the authors do not claim a universal causal model. They recommend tailoring policy support to ecosystem maturity and strengthening university-industry collaboration and cross-sector learning.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed qualitative multiple-case study",
+        "research_question": "How do actors in European innovation ecosystems sense, seize and reconfigure capabilities during crises?",
+        "main_finding": "Ecosystem maturity and actor coordination shape resilience; adaptability, technology/skills development and innovation intermediaries support risk management and value co-creation.",
+        "method_or_basis": "Dynamic-capabilities framework applied to primary and secondary data from five European innovation ecosystems; full repository PDF inspected.",
+        "qualification": "Qualitative findings vary by ecosystem context and are not a population-wide causal estimate.",
+        "radar_relevance": "Route 3 evidence about European innovation-system resilience, university-industry collaboration and the role of intermediaries.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.regional_capacity",
+          "actor": {
+            "name": "Lepore, Compagnucci, Spigarelli, Micozzi and Stylianidis",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper is a qualitative analysis of five exemplary European ecosystems; findings are context-dependent.",
+          "text": "A five-case study of European innovation ecosystems finds that ecosystem maturity, actor coordination, adaptability and innovation intermediaries shape resilience during crises.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1057/s41599-026-09942-7",
+      "source_hash": "c93cc481",
+      "identity_hash": "f8e078a5ed297969",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves to the final Springer Nature article. The package PDF is an earlier Research Square preprint with a different working title; the final publisher version was checked and used as authoritative."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The publisher page confirms DOI 10.1057/s41599-026-09942-7 and the final article title."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official page confirms seven final authors, Humanities and Social Sciences Communications, and publication on 8 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The full publisher article page provides the abstract, study design, affiliations, date and limitations; the earlier preprint title/topic was matched to the final paper."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.nature.com/articles/s41599-026-09942-7",
+            "title": "Erasmus+ participation and higher education reform in Serbia: associations with knowledge economy development",
+            "evidence_used": true
+          },
+          {
+            "kind": "preprint_version",
+            "url": "https://content.openalex.org/works/W7247761253.pdf",
+            "title": "Earlier Research Square preprint excerpt — title differs from final published version",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The final Nature page confirms the published title, DOI, seven authors, date and abstract. The package’s preprint is a prior version with a different title; the research topic and study design match the final publisher record."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The final Springer Nature article examines Erasmus+ participation and higher-education reform in Serbia, an EU candidate country. It analyses institutional participation and associations with curriculum, research capacity, international cooperation and graduate outcomes. The findings link programme participation with academic mobility, international collaboration and gradual adoption of new teaching and research practices. This is direct Route 3 evidence about how an EU programme interacts with a European candidate-country research and higher-education system."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Erasmus+ participation and higher education reform in Serbia: associations with knowledge economy development",
+          "authors": "Goran Lazić; Sonja D. Radenković; Ivana Domazet; Hasan Hanić; Ivan Milenković; Dragana Radosavljević; Igor Ilić",
+          "date": "2026-12-08",
+          "source": "Humanities and Social Sciences Communications / Springer Nature",
+          "type": "Peer-reviewed open-access article"
+        },
+        "unset": [],
+        "reason": "The final publisher DOI page is authoritative. It resolves the preprint-title discrepancy and confirms the published title, final author list and date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "Erasmus+ and higher-education reform in Serbia",
+      "reader_what": "The article examines how institutional participation in Erasmus+ is associated with curriculum development, research capacity, international cooperation and graduate outcomes in Serbia, an EU candidate country.",
+      "reader_why": "Using secondary quantitative data from Erasmus+ sources, institutional reports and European policy datasets, supplemented by qualitative contextual evidence, the authors report associations with greater academic mobility, international collaboration and gradual adoption of new teaching and research practices.",
+      "reader_more": "The authors caution that the analysis relies on secondary aggregated data and variable institutional reporting; the reported associations do not establish that Erasmus+ caused the observed changes.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical study",
+        "research_question": "How is institutional participation in Erasmus+ associated with higher-education reform and knowledge-economy development in Serbia?",
+        "main_finding": "Participation is associated with increased academic mobility, international collaboration and adoption of new teaching and research practices, with caveats around secondary data and institutional reporting.",
+        "method_or_basis": "Secondary quantitative Erasmus+ and institutional data plus European policy datasets, complemented by qualitative contextual evidence; final publisher abstract and article page inspected.",
+        "qualification": "The study reports associations, not causal effects; indicators are aggregated and reporting varies across institutions.",
+        "radar_relevance": "Route 3 evidence on the interaction between EU research/education programmes and higher-education capacity in an EU candidate country.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "actor": {
+            "name": "Erasmus+ programme in Serbian higher education",
+            "class": "eu_body"
+          },
+          "mechanism": "supports",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "associated_country",
+            "countries": [
+              "Serbia"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper reports associations using secondary and aggregated data; it does not establish causal programme effects.",
+          "text": "The study finds that Erasmus+ participation in Serbia is associated with greater academic mobility, international collaboration and gradual adoption of new teaching and research practices.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/26889277.2026.2760109",
+      "source_hash": "bdb28a3a",
+      "identity_hash": "cefc1deb5799e2fe",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied source material contains the OpenAlex-cached accepted author version; the journal/title/DOI page, abstract, module architecture, input data, calculations and discussion were inspected."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The PDF cover confirms DOI 10.1080/26889277.2026.2760109 and European Journal of Materials."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF confirms the exact title, nine authors and online publication date of 7 December 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7247602360.pdf",
+            "title": "A Digital Platform for Circular Management of Critical Raw Material: Emission Estimation Module",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The accepted author version identifies the journal, exact title, authors and DOI. It describes the ROTATE platform’s six modules and provides the emission module’s inputs, calculations and use cases."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This peer-reviewed European Journal of Materials article documents a digital platform developed in the EU-funded ROTATE project for circular and sustainable critical-raw-material management. It focuses on an emission-estimation module that combines quarry operational data with site-specific and near-real-time meteorological information to estimate dust, CO₂ and NOx emissions. This is a concrete European R&I output supporting environmental assessment and circularity in a strategic raw-material sector (Route 3)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "A Digital Platform for Circular Management of Critical Raw Material: Emission Estimation Module",
+          "authors": "Sophie Turlur-Chabanon; Natalia Sirina-Leboine; Boris Billy; Rania Kamar; Julien Vincent; Noemi Ariza-Rodríguez; Jens Bruno; Djibrilla Amadou Kountche; Benoit Baurens",
+          "date": "2026-12-07",
+          "source": "European Journal of Materials",
+          "type": "Peer-reviewed technical R&I article"
+        },
+        "unset": [],
+        "reason": "The accepted author version confirms the title, journal, DOI, authors and module details; the source is the final accepted version posted online 7 December 2026."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "Digital emissions estimation for circular critical-raw-material management",
+      "reader_what": "The article describes a modular digital platform developed within the EU-funded ROTATE project to support circular and sustainable management of critical raw materials across mining, recycling and substitution.",
+      "reader_why": "The paper focuses on the emission-estimation module, which combines operational data with site-specific information and near-real-time WEkEO meteorological data to estimate quarry dust, CO₂ and NOx emissions and identify emission hotspots.",
+      "reader_more": "The article describes a developed module and its architecture; it does not demonstrate EU-wide deployment or prove measured emissions reductions across the mining sector.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed technical R&I article",
+        "research_question": "How can digital tools support environmental assessment in circular critical-raw-material management?",
+        "main_finding": "The ROTATE platform’s emission module estimates dust, CO₂ and NOx from quarry operations by combining operational and site-specific data with near-real-time meteorological inputs.",
+        "method_or_basis": "Accepted author version; module architecture, data inputs, emissions calculations, six-module platform and discussion inspected.",
+        "qualification": "The article describes the module and platform; it does not establish broad deployment or measured sector-wide emissions reductions.",
+        "radar_relevance": "Route 3 evidence of an EU-funded digital R&I output in critical raw materials, mining sustainability and environmental assessment.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "actor": {
+            "name": "ROTATE project consortium",
+            "class": "other"
+          },
+          "mechanism": "builds",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The paper documents a developed module; it does not establish widespread commercial deployment or quantified sector-wide reductions.",
+          "text": "The EU-funded ROTATE project developed a modular platform whose emission-estimation module combines quarry operating data and near-real-time meteorological inputs to estimate dust, CO₂ and NOx.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/working-paper/competitiveness-and-opportunities-european-clean-tech",
+      "source_hash": "3be40341",
+      "identity_hash": "8886f2f048d64ad5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Bruegel landing page did not open in the web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the Harvard Growth Lab co-author page for the same paper, identifying it as Bruegel Working Paper 28/2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Growth Lab page and full PDF confirm the exact title, five authors and October 2026 publication."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Harvard Kennedy School Growth Lab, a co-author institution, provides the full 17-page working paper; the PDF also identifies its Bruegel Working Paper 28/2026 publication."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "coauthor_institution_full_paper",
+            "url": "https://growthlab.hks.harvard.edu/wp-content/uploads/2026/10/2026-10-glwp-275-european-clean-tech.pdf",
+            "title": "Competitiveness and Opportunities for European Clean Tech — Growth Lab Working Paper 275 / Bruegel WP 28/2026",
+            "evidence_used": true
+          },
+          {
+            "kind": "coauthor_institution_record",
+            "url": "https://growthlab.hks.harvard.edu/publication/competitiveness-and-opportunities-for-european-clean-tech/",
+            "title": "Harvard Kennedy School Growth Lab publication record",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full PDF hosted by Harvard Kennedy School Growth Lab confirms the title, authors, October 2026 date and Bruegel working-paper reference. It contains methods, national/regional findings and investment recommendations."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This Bruegel/Growth Lab working paper assesses Europe’s positioning across ten green-technology value chains using the Greenplexity dataset and Bruegel’s European Clean Tech Tracker. It finds that the EU’s relative position in green value chains has modestly deteriorated since 2018, with national and regional variation; Europe has strengths in EV assembly but faces weaknesses in upstream inputs and complex production. It recommends targeting investment support at regions with feasible industrial-cluster capabilities. This is substantive Route 2 evidence on European industrial and technology trajectories."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Competitiveness and Opportunities for European Clean Tech",
+          "authors": "Ketan Ahuja; Karan Daryanani; Marie Jugé; Ben McWilliams; Simone Tagliapietra",
+          "date": "2026-10",
+          "source": "Harvard Kennedy School Growth Lab / Bruegel",
+          "type": "Working paper"
+        },
+        "unset": [],
+        "reason": "The Bruegel landing page was inaccessible, but the full paper from the co-author institution confirms the Bruegel WP 28/2026 identity and substantive findings."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "European clean-tech competitiveness and regional industrial specialisation",
+      "reader_what": "The paper assesses Europe’s position across ten green value chains, combining trade competitiveness, economic complexity and manufacturing investment data at national and regional levels.",
+      "reader_why": "It finds that the EU has a strong advanced-manufacturing base but has modestly lost relative position in green-technology exports and complexity since 2018. National and regional trajectories vary; the authors recommend directing investment support towards industrial clusters with feasible capabilities and attractive market prospects.",
+      "reader_more": "The paper uses trade data and investment-tracker measures as proxies for competitiveness and potential; the EU series uses EU28 (including the UK) in some comparisons, and regional results are heterogeneous.",
+      "deep_analysis": {
+        "work_kind": "Working paper / quantitative industrial-positioning analysis",
+        "research_question": "Where can Europe strengthen its position in green-technology value chains, and how should clean-tech investment support be targeted regionally?",
+        "main_finding": "The EU’s Greenplexity position has modestly deteriorated since 2018; investment and industrial capabilities vary strongly by country and region, supporting cluster-specific investment priorities.",
+        "method_or_basis": "Greenplexity and Bruegel European Clean Tech Tracker datasets; revealed comparative advantage, economic complexity and manufacturing investment measures; full PDF inspected.",
+        "qualification": "The indicators are proxies for competitiveness and future production potential; the paper notes regional variation and uses EU28 for some historical comparisons.",
+        "radar_relevance": "Route 2 evidence on European clean-tech industrial trajectories, strategic technology positioning and regional capability-based investment policy.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "actor": {
+            "name": "Ketan Ahuja, Karan Daryanani, Marie Jugé, Ben McWilliams and Simone Tagliapietra",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "contracts",
+          "status": "delivered",
+          "status_date": "2026-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The analysis identifies modest aggregate deterioration and substantial national/regional variation; it does not imply uniform decline across Europe.",
+          "text": "Using Greenplexity and the Bruegel European Clean Tech Tracker, the paper finds that the EU has modestly lost relative competitiveness in green-technology value chains since 2018, with investment priorities differing by industrial cluster.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788124/EPRS_BRI(2026)788124_EN.pdf",
+      "source_hash": "dfc6db70",
+      "identity_hash": "44db98b5dd4ffba3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied PDF URL did not provide readable content directly."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the official European Parliament Research page for EPRS_BRI(2026)788124."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The official page confirms Isabelle Ioannides, Policy Evaluation Unit, and last update 8 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EPRS page provides the full briefing sections, key findings and the R&D-contract discussion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_parliament_briefing",
+            "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)788124",
+            "title": "Simplifying defence and sensitive security procurement: Implementation overview — EPRS",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official EPRS page provides the 31-minute implementation appraisal, author, update date and substantive findings, including the treatment of R&D contracts."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The European Parliament Research Service implementation appraisal examines the Defence Procurement Directive and its effects on the EU defence and security equipment market. It finds uneven and partial implementation, low SME contract shares, collaborative procurement below the 35% benchmark, and substantial purchasing outside the Directive. It also examines R&D-contract rules that balance innovation with later production-market openness. This is substantive Route 3 evidence about EU procurement governance and the defence innovation ecosystem."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Simplifying defence and sensitive security procurement: Implementation overview",
+          "authors": "Isabelle Ioannides",
+          "date": "2026-12-08",
+          "source": "European Parliamentary Research Service",
+          "type": "Implementation appraisal / policy briefing"
+        },
+        "unset": [],
+        "reason": "The official EPRS page confirms the author, date, findings and R&D-contract section; it is a substantive implementation appraisal."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "Defence procurement rules and innovation in the EU internal market",
+      "reader_what": "The briefing evaluates how the Defence Procurement Directive has been implemented across EU Member States and how procurement rules affect the defence and security equipment market.",
+      "reader_why": "It finds uneven implementation, a large share of procurement outside the Directive, low SME participation and collaborative procurement below the 35% benchmark. It also explains that specific R&D-contract rules can promote innovation while preserving openness in later production markets.",
+      "reader_more": "The briefing reports the status of implementation and current policy debate; the expected February 2027 full Directive revision is a forecast, not an adopted change.",
+      "deep_analysis": {
+        "work_kind": "European Parliament implementation appraisal",
+        "research_question": "How effectively has the Defence Procurement Directive created a transparent EU internal market while supporting SMEs and defence innovation?",
+        "main_finding": "Implementation remains uneven; collaborative procurement is below the 35% benchmark, significant spending remains outside the Directive, and R&D-contract provisions are a distinct mechanism balancing innovation and production-market openness.",
+        "method_or_basis": "EPRS policy-evaluation briefing with references to Commission evaluations, EDA data, Council/Parliament positions and stakeholder evidence; full official page inspected.",
+        "qualification": "Some underlying data are incomplete; the forthcoming full revision date is expected, not certain.",
+        "radar_relevance": "Route 3 evidence about EU defence procurement governance, innovation incentives and the market structure for defence R&D.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "actor": {
+            "name": "European Parliament Research Service",
+            "class": "eu_body"
+          },
+          "mechanism": "evaluates",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is an implementation appraisal, not an adopted procurement reform.",
+          "text": "The EPRS briefing finds that the Defence Procurement Directive remains unevenly implemented and examines how R&D-contract rules balance innovation incentives with openness in production markets.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=367eefb5-e9a5-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "094625bf",
+      "identity_hash": "2fbb612e5cf8b907",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied Publications Office download was represented in the package as a four-page Council PDF; all pages, document number, policy debate framing and final discussion question were inspected."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF confirms Council document 16058/26, General Secretariat of the Council, Brussels 26 November 2026 and the 3 December policy debate."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_council_background_note",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=367eefb5-e9a5-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Preparation of the Competitiveness Council on 3 December 2026: Industrial Accelerator Act — Policy debate",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official Council PDF identifies the note as a Presidency background paper for a policy debate and describes negotiation progress and questions for ministers."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_CURRENT_DEVELOPMENT",
+        "reason": "The Council Presidency background note for the 3 December 2026 Competitiveness Council records significant progress in negotiations on the Industrial Accelerator Act and asks ministers to provide final political guidance on unresolved issues. It frames a common EU approach to strategic-sector supply-chain resilience, reducing third-country dependencies, decarbonisation and increasing innovation capacity. This is an active legislative-policy development, but not an adopted Council position or final regulation."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Preparation of the Competitiveness Council on 3 December 2026: Industrial Accelerator Act — Policy debate",
+          "authors": "General Secretariat of the Council",
+          "date": "2026-11-26",
+          "source": "Council of the European Union / Publications Office of the EU",
+          "type": "Presidency background note for policy debate"
+        },
+        "unset": [],
+        "reason": "The official Council PDF confirms the document number, date, policy-debate status and negotiation progress."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "Council debate on the Industrial Accelerator Act",
+      "reader_what": "The Council Presidency prepared a background note for ministers on the proposed Regulation on accelerating industrial capacity and decarbonisation (Industrial Accelerator Act).",
+      "reader_why": "The note describes the case for a common framework to protect strategic supply chains, reduce unsustainable third-country dependencies, strengthen the industrial base and increase innovation capacity. It records progress in working-party/Coreper negotiations and asks ministers to guide the Council position.",
+      "reader_more": "This is a preparatory policy-debate note, not a final Council position or adopted regulation. The policy direction and negotiation status should not be represented as law in force.",
+      "deep_analysis": {
+        "work_kind": "Council Presidency policy-debate note",
+        "research_question": "What issues remain for ministers to resolve in shaping the Council position on the Industrial Accelerator Act?",
+        "main_finding": "The Presidency reports negotiation progress and seeks final political guidance on a common framework for industrial resilience, strategic supply chains, decarbonisation and innovation capacity.",
+        "method_or_basis": "Council document 16058/26, 26 November 2026; four-page Presidency background note and discussion question inspected.",
+        "qualification": "The document is a policy-debate note; it does not record adoption of the Act or a final Council position.",
+        "radar_relevance": "A new C signal in EU industrial-policy negotiations with direct implications for strategic technology supply chains and innovation capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "actor": {
+            "name": "Council Presidency / Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "in_negotiation",
+          "status_date": "2026-11-26",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The source is a Presidency background note for policy debate; the Industrial Accelerator Act was not adopted in this document.",
+          "text": "The Council Presidency asked ministers to guide the Council position on the Industrial Accelerator Act, which is intended to strengthen strategic supply-chain resilience, reduce third-country dependencies and increase EU innovation capacity.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEE3T3lYcFJ3V0lGcm1tSFplWnV6Ylo1Q3pGeW5FbUF0YnZjS2dMSF9sYlZ0R0E1T2F0NmdkSDg2LVBOM0FCNWoyZTdJU0ZpQTZvM3IySURnN190dl9CUENiVUdjSDJyOUtPXzNMek9UTlROTml6bnA1VGZzVWEwMDF0ZHhOUWtHTUl4cW9ZRWtUc1I4azdMRng2bG1PaC0ydGtBT1k3Y2g?oc=5",
+      "source_hash": "10348289",
+      "identity_hash": "debd2064b9f4fc74",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the matching Science|Business article by Iris Duțescu, dated 7 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Science|Business page confirms the title, author, date and €51 million call details."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The European Commission’s official 3 December press release confirms the €51 million MSCA Choose Europe 2027 component and the wider Choose Europe funding context."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_news_report",
+            "url": "https://sciencebusiness.net/news/r-d-funding/funding-radar-horizon-europe-opens-eur51m-choose-europe-call",
+            "title": "Funding Radar: Horizon Europe opens €51M Choose Europe call — Science|Business",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_commission_confirmation",
+            "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2675/IP_26_2675_EN.pdf",
+            "title": "Choose Europe for Science funding rises to €1.85 billion as global demand for Europe grows — European Commission",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Science|Business confirms the call opening and intended postdoctoral-contract design; the Commission press release independently confirms the €51 million MSCA Choose Europe 2027 allocation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_CURRENT_DEVELOPMENT",
+        "reason": "Science|Business reports that Horizon Europe opened a €51 million second-round Choose Europe call under the Marie Skłodowska-Curie Actions to support international projects that attract and retain research talent in Europe through longer, more secure postdoctoral contracts. The European Commission’s 3 December announcement separately confirms the €51 million MSCA Choose Europe 2027 component within a wider €1.85 billion Choose Europe package. This is a concrete, open EU research-career funding call."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Funding Radar: Horizon Europe opens €51M Choose Europe call",
+          "authors": "Iris Duțescu",
+          "date": "2026-12-07",
+          "source": "Science|Business",
+          "type": "News report / EU research-career funding call"
+        },
+        "unset": [],
+        "reason": "The Science|Business report confirms the call design and opening; the Commission’s official press release confirms the €51 million allocation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "€51 million Choose Europe call for sustainable postdoctoral careers",
+      "reader_what": "The second-round Horizon Europe Choose Europe call supports international projects that attract and retain research talent in Europe through postdoctoral programmes offering longer and more secure contracts.",
+      "reader_why": "The call is funded through the Marie Skłodowska-Curie Actions and has a €51 million budget. The Commission’s wider Choose Europe package totals €1.85 billion after the additional €700 million ERC allocation announced on 3 December.",
+      "reader_more": "The €51 million is the budget for the MSCA Choose Europe 2027 call, not the whole Choose Europe package. The call supports programmes; individual grants are not yet awarded by the announcement.",
+      "deep_analysis": {
+        "work_kind": "EU research-career funding call",
+        "research_question": "What new funding is available to attract and retain international research talent in Europe?",
+        "main_finding": "A €51 million MSCA Choose Europe 2027 call opened to support postdoctoral programmes offering longer and more secure contracts.",
+        "method_or_basis": "Science|Business call report and European Commission press release confirming the allocation and wider funding package.",
+        "qualification": "The call is open; successful projects and researchers have not yet been selected.",
+        "radar_relevance": "A concrete C development in EU research workforce policy and funding, with direct implications for talent attraction and retention.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.workforce_quality",
+          "actor": {
+            "name": "European Commission / Marie Skłodowska-Curie Actions",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "call_open",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The €51 million is the call budget; individual projects and postdoctoral researchers have not yet been selected.",
+          "text": "Horizon Europe opened a €51 million MSCA Choose Europe 2027 call to support international postdoctoral programmes offering longer and more secure research contracts in Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMif0FVX3lxTFBXWUYtY1pjanZ6ak4taHFzWkJGVHBfcXpjbHJKMEE5ZHY5SGM4SHJ5S1A3c1R1WHFqNmg5WGhrZ204alFLSUNqMTBnaVpNaHpPTFFMX0xOV0R0VFlLeU4tRzFVcWtlM0ZTYmxtVDFKMjM0ekZpdG5ZSmprVHlKWXM?oc=5",
+      "source_hash": "9e3176fa",
+      "identity_hash": "43e1ae83161ba1c2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL did not resolve to readable article content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the matching Politico Europe article listing under Pieter Haeck, dated 7 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Muck Rack author profile confirms the title, author, publisher and date; the profile summary states the EU launch and user-control claims."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Meta’s official launch announcement confirms the product rollout; Reuters independently reports the same 7 December event."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_listing",
+            "url": "https://muckrack.com/pieter-haeck/articles",
+            "title": "Pieter Haeck — POLITICO Europe article listing",
+            "evidence_used": true
+          },
+          {
+            "kind": "company_primary_announcement",
+            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+            "title": "Meet Muse: Your Personal AI Agent, Now in the EU — Meta",
+            "evidence_used": true
+          },
+          {
+            "kind": "independent_wire_coverage",
+            "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+            "title": "Meta launches Muse AI agent in EU — Reuters",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The Politico author listing confirms article identity; Meta’s official release and Reuters confirm the EU product rollout. No distinct R&I policy or European capability change is established."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_DISTINCT_RI_DEVELOPMENT",
+        "reason": "The article reports Meta’s 7 December rollout of the Muse personal AI agent in the EU, with a brief note that the Commission had been informed in advance. The same product rollout is covered in the adjacent Reuters record A28 and in Meta’s own announcement. This Politico item adds no distinct EU R&I policy action, research release or European capability development; it is market-availability news about a US commercial product. The EU market launch alone is not sufficient for C admission."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Meta launches AI assistant Muse in EU",
+          "authors": "Pieter Haeck",
+          "date": "2026-12-07",
+          "source": "POLITICO Europe",
+          "type": "News report / commercial AI product rollout"
+        },
+        "unset": [],
+        "reason": "The Politico item is a separate article about the same launch captured in A28; it adds no distinct R&I signal."
+      },
+      "duplicate": {
+        "status": "review",
+        "duplicate_of": "",
+        "reason": "Potential duplicate-event coverage: the same 7 December Meta Muse EU rollout is separately covered by the Reuters record A28; no exact-work duplicate candidate was supplied."
+      },
+      "reader_title": "Meta Muse EU launch — Politico coverage",
+      "reader_what": "Politico reported that Meta’s personal AI assistant Muse became available in the EU and that the European Commission had been informed in advance.",
+      "reader_why": "Meta’s official announcement confirms availability to adults in the EU on iOS, Android and the web, with connected-app actions requiring user approval.",
+      "reader_more": "This is commercial product availability by a US company. It does not report European R&D, an EU-funded research activity, a regulatory decision or a new European strategic capability; the same launch is covered by the Reuters record in this package.",
+      "deep_analysis": {
+        "work_kind": "News report about commercial AI product availability",
+        "research_question": "",
+        "main_finding": "The item reports the same Meta Muse EU launch covered by the adjacent Reuters record; it adds no distinct R&I-relevant development.",
+        "method_or_basis": "Politico author listing, Meta primary announcement and Reuters wire coverage.",
+        "qualification": "No EU policy action or European research capability change is reported.",
+        "radar_relevance": "Fails C because market availability alone is not an evidenced EU R&I or strategic-technology development; duplicate-event coverage adds no distinct signal.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXZtaFhYNWd6TEwwdlNFNmpEbGZIZkhrWTZEeHpET0cxWTE1VEtHbndXQUhpUElnYmhMeGhGWUQzY2FjRllic1lyZXdhOHE3a281TUgyXy10WFR3V3dqXzNQc1p6MlhTb2xuQTh0aUhtLWFTM01ZSHk5d0dsT3IwY0VSRFZnblZPRk8zTjZhT1dKdDNYWFdDMzZ2cWxWMkUxUnM1NVRhbThaVDE4aUczSVlYRmN2SldiRkszWGRqcXhGVGM?oc=5",
+      "source_hash": "1b76799d",
+      "identity_hash": "3477fd4943164a2e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the Euronews article dated 7 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The same Euronews article title and URL are already present in Worker B job 5; the source article and its EIB survey reference were inspected there."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The underlying EIB Group Investment Survey 2026 European Union overview confirms the survey’s publication on 9 November 2026 and provides the source data referenced by the news article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_news_summary",
+            "url": "https://www.euronews.com/2026/12/07/ai-benefits-for-businesses-where-in-europe-are-they-most-visible-so-far-and-what-are-they",
+            "title": "AI benefits for businesses: Where in Europe are they most visible so far, and what are they? — Euronews",
+            "evidence_used": true
+          },
+          {
+            "kind": "underlying_survey",
+            "url": "https://www.eib.org/en/publications/20260192-econ-eibis-2026-eu",
+            "title": "EIB Group Investment Survey 2026 — European Union overview",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Euronews article is the same source item assessed in Worker B job 5. The EIB primary survey confirms that the article summarises previously published survey results rather than a new policy or R&I action."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_NEW_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "This Euronews article summarises the EIB Group Investment Survey 2026 findings on AI adoption and reported business benefits across Europe. The underlying survey was published on 9 November 2026, and the Euronews article is a secondary news summary rather than a new R&I policy, investment or technology deployment. It also duplicates the same Euronews article already assessed in Worker B job 5. The underlying EIB survey is relevant background but is not substituted for this news record."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "AI benefits for businesses: Where in Europe are they most visible so far, and what are they?",
+          "authors": "Euronews staff",
+          "date": "2026-12-07",
+          "source": "Euronews",
+          "type": "News summary of EIB Group Investment Survey 2026"
+        },
+        "unset": [],
+        "reason": "The source article is duplicated in Worker B job 5; the EIB survey is background evidence, not a replacement for the news record."
+      },
+      "duplicate": {
+        "status": "review",
+        "duplicate_of": "",
+        "reason": "Same Euronews article and URL was already assessed as Worker B job 5; no exact-work duplicate candidate was supplied in this lane."
+      },
+      "reader_title": "Euronews summary of the EIB 2026 AI-adoption survey",
+      "reader_what": "The article reports where European businesses are seeing benefits from AI adoption, drawing on the EIB Group Investment Survey 2026.",
+      "reader_why": "It is a secondary summary of business survey results about AI use and perceived benefits, not a newly announced investment, policy change or research release.",
+      "reader_more": "The underlying EIB survey predates the news article and is the appropriate primary evidence source. The Euronews item itself is duplicated in Worker B job 5.",
+      "deep_analysis": {
+        "work_kind": "Secondary news summary of an existing survey",
+        "research_question": "",
+        "main_finding": "The article repackages EIB Group Investment Survey 2026 findings; it does not report a new R&I action or a new survey release.",
+        "method_or_basis": "Euronews article and underlying EIB Group Investment Survey 2026 EU overview.",
+        "qualification": "The underlying survey was published 9 November 2026; the Euronews article is a secondary summary.",
+        "radar_relevance": "Fails C’s new-development gate and is not a standalone A research work; the same Euronews article was already assessed in Worker B job 5.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+      "source_hash": "660d8d2f",
+      "identity_hash": "da2eaddc32b93b96",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL did not resolve to readable article content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the Reuters article dated 7 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Reuters confirms the headline, Anzar Mehraj byline and date; the Reuters/Euronext syndication copy provides launch details."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Meta’s official newsroom announcement confirms the product is available in the EU and describes its features; it does not announce EU research or a regulatory decision."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_wire_report",
+            "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+            "title": "Meta launches Muse AI agent in EU — Reuters",
+            "evidence_used": true
+          },
+          {
+            "kind": "company_primary_announcement",
+            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+            "title": "Meet Muse: Your Personal AI Agent, Now in the EU — Meta",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Reuters and Meta confirm the EU market rollout and product capabilities. Neither source identifies an EU R&I action or a new European strategic-technology capability."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_EU_RI_CONNECTION",
+        "reason": "Reuters confirms that Meta launched its Muse personal AI agent in the EU on 7 December 2026. The product is a commercial rollout of a US-developed AI service; the article does not report European research, EU-funded development, new European AI capability, a regulatory decision or a change to the EU R&I system. EU availability and general market competition alone do not satisfy C’s material EU R&I connection gate."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Meta launches Muse AI agent in EU",
+          "authors": "Anzar Mehraj",
+          "date": "2026-12-07",
+          "source": "Reuters",
+          "type": "News report / commercial AI product rollout"
+        },
+        "unset": [],
+        "reason": "Reuters and Meta confirm the EU product launch; no EU R&I or strategic-capability link is established."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied exact-work duplicate candidate was provided for this record."
+      },
+      "reader_title": "Meta launches Muse personal AI agent in the EU",
+      "reader_what": "Meta made its Muse personal AI agent available to adults in the EU on iOS, Android and the web on 7 December 2026.",
+      "reader_why": "The service can plan and carry out tasks across connected apps and websites, with user approval for important actions. Meta says it is powered by Muse Spark and is part of its broader personal-AI strategy.",
+      "reader_more": "The rollout is a US company’s commercial product availability. The source does not establish a European research release, EU-funded innovation, new EU policy or a change to Europe’s own AI capability.",
+      "deep_analysis": {
+        "work_kind": "Commercial AI product-launch report",
+        "research_question": "",
+        "main_finding": "Meta expanded the availability of its personal AI agent into the EU; no European R&I development or new EU regulatory action is reported.",
+        "method_or_basis": "Reuters wire report and Meta primary product announcement.",
+        "qualification": "The product was developed by Meta; EU market availability is not evidence of European research capacity.",
+        "radar_relevance": "Fails C because the record is a generic foreign product rollout with no evidenced EU R&I-system or strategic-capability effect.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": []
+    }
+  ]
+}
