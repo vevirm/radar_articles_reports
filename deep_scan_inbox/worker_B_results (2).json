@@ -1,0 +1,1502 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261209T182355Z-3f1e9b889f9a",
+  "results": [
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech",
+      "source_hash": "cfdcee10",
+      "identity_hash": "0c469c8e5dcf14e7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the reader-facing source page for this work and inspected its substantive text; publisher title and article body match the assignment."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "source_article",
+            "url": "https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech",
+            "title": "The Big Question: Meet the most powerful woman in European tech",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Euronews item is an interview/profile with Google EMEA leadership and contains general advocacy about AI investment and regulation, but no new investment, policy action or substantive research development."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_NEW_DEVELOPMENT",
+        "reason": "The Euronews item is an interview/profile with Google EMEA leadership and contains general advocacy about AI investment and regulation, but no new investment, policy action or substantive research development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The Big Question: Meet the most powerful woman in European tech",
+      "reader_what": "The interview profiles Google’s European technology leadership and discusses AI’s economic potential and investment needs.",
+      "reader_why": "It is commentary and corporate advocacy rather than a verifiable new European R&I development.",
+      "reader_more": "The article presents a senior executive’s views on AI investment and regulation. It does not report a new EU programme, company investment decision or measurable capability change.",
+      "deep_analysis": {
+        "work_kind": "Interview/profile",
+        "research_question": "",
+        "main_finding": "The item is an interview about AI investment and Europe’s technology environment, not a report of a new development.",
+        "method_or_basis": "Substantive Euronews interview text inspected; article structure and claims reviewed.",
+        "qualification": "Statements about potential economic value and desired regulation are interviewee views, not verified outcomes.",
+        "radar_relevance": "Fails the C new-development gate.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk",
+      "source_hash": "14646109",
+      "identity_hash": "e047024a7c21fcc9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the reader-facing source page for this work and inspected its substantive text; publisher title and article body match the assignment."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "source_article",
+            "url": "https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk",
+            "title": "Which assets are most at risk from the AI threat to encryption?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article reports an EBA readiness assessment of European banks for post-quantum encryption; it is a relevant technology-resilience diagnosis, although the connection to EU R&I capability is indirect."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "The article reports an EBA readiness assessment of European banks for post-quantum encryption; it is a relevant technology-resilience diagnosis, although the connection to EU R&I capability is indirect."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Which assets are most at risk from the AI threat to encryption?",
+      "reader_what": "The article reports that European banks remain at an early stage of preparing for post-quantum encryption risks.",
+      "reader_why": "Cryptographic migration is a strategically important technology-resilience issue for European financial infrastructure.",
+      "reader_more": "The article reports an EBA survey indicating that only a small share of banks had operational migration plans. This is a readiness assessment, not evidence that a new EU cryptography programme or regulation has been adopted. The AI-related threat framing should not be mistaken for a demonstrated immediate break of current encryption.",
+      "deep_analysis": {
+        "work_kind": "News report on technology-readiness assessment",
+        "research_question": "How prepared are European banks for post-quantum cryptographic migration?",
+        "main_finding": "The article reports an EBA survey showing limited operational planning for post-quantum migration among European banks.",
+        "method_or_basis": "Substantive Euronews article text inspected; the article’s EBA survey references and readiness findings reviewed.",
+        "qualification": "This is a financial-sector preparedness signal, not a new European research programme or proof that existing encryption has been broken; relevance to R&I is indirect.",
+        "radar_relevance": "Potentially relevant to European quantum/cybersecurity resilience; retain for human review of C-strand scope.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "quantum.governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Banking Authority",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is a financial-sector preparedness signal, not a new European research programme or proof that existing encryption has been broken; relevance to R&I is indirect.",
+          "text": "The EBA readiness assessment reported in the article indicates that European banks have limited operational plans for post-quantum cryptographic migration.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUdGZU8tY1h4bV8zQ3JDMGxhUUxEMmdLbV9LMUhVaEpKNURrSl92a3FJMGlGZlp6YTI4R0F2V25uX1Y4Y3VUWUN5V09nRjdFY1hkdnRGMVZ2bFZ5UlF0T3Qxd1Q3VXo5QWhHQ2hZbGJkRkxqeThXbkNIajBfdW5aMmJMWmp6TngydElqUmREZW9FYzJScXFLMlFkb2xGbFh3MHc?oc=5",
+      "source_hash": "752cccc2",
+      "identity_hash": "0c222bdc93671640",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_programme_report",
+            "url": "https://www.clean-hydrogen.europa.eu/document/download/5098eab6-44d9-48ea-aa39-51b3caa8674e_en?filename=202603214_PDF_EG0126004ENN_002.pdf",
+            "title": "Clean Hydrogen Partnership — Programme Review Report 2026",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_programme_announcement",
+            "url": "https://www.clean-hydrogen.europa.eu/media/news/clean-hydrogen-research-and-innovation-europe-shows-progress-across-key-technologies-and-2026-12-01_en",
+            "title": "Clean hydrogen research in Europe shows measurable progress, new report finds",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "A new Clean Hydrogen Partnership/JRC programme review reports technical progress across 127 active hydrogen R&I projects and identifies technology gaps and scale-up conditions."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "A new Clean Hydrogen Partnership/JRC programme review reports technical progress across 127 active hydrogen R&I projects and identifies technology gaps and scale-up conditions."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe’s hydrogen research is delivering. What does it take to scale up?",
+      "reader_what": "The 2026 review assesses 127 active European hydrogen R&I projects and reports technology progress.",
+      "reader_why": "It provides current evidence on EU-funded clean-hydrogen technology performance and the path from research to industrial deployment.",
+      "reader_more": "The official report covers 127 projects active in 2025 with a combined budget of about €805 million. It reports that solid-oxide electrolyser stacks have exceeded the 2030 efficiency target and identifies further work on durability, cost, supply chains and deployment.",
+      "deep_analysis": {
+        "work_kind": "EU research programme technical assessment",
+        "research_question": "What technical progress and remaining barriers are visible across the Clean Hydrogen Partnership portfolio?",
+        "main_finding": "The programme review reports measurable progress across 127 active projects, including solid-oxide electrolyser stack performance above the 2030 efficiency target.",
+        "method_or_basis": "Official Clean Hydrogen Partnership/JRC 2026 Programme Review Report PDF inspected, including executive summary and project assessment sections.",
+        "qualification": "The review assesses projects active in 2025; some newer projects are at early stages and expected impacts are not yet demonstrated.",
+        "radar_relevance": "Directly relevant to EU clean-hydrogen R&I performance and technology scale-up.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Clean Hydrogen Joint Undertaking and European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The review assesses projects active in 2025; some newer projects are at early stages and expected impacts are not yet demonstrated.",
+          "text": "The 2026 Programme Review assesses 127 active hydrogen R&I projects and reports progress in electrolysers and other hydrogen technologies.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3dCcGZ3Qm42Z1FsT042VzJKTkhOSkNvVlByM0U2VXByVGp0WTNuUXR1WVBJM19NY0FKM0JuLXdwMmxvZzZzUEpGejgxdXo4N3RKWE1EUmZ2MDJpU09ZVGc3cjR1anoyUHV4NnRtZHNBeUZ2ekdKbmhoMmpENjMwUUhYalJxYTlLY1pudzZwNHhtNElYcmlNdFlhMTdmVGdWZ3l3NkM2UWN6ZDhCVl9BWVpVOThFeGt2akE?oc=5",
+      "source_hash": "c2ff84d7",
+      "identity_hash": "60dece19d049acb5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "reuters_full_article",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3dCcGZ3Qm42Z1FsT042VzJKTkhOSkNvVlByM0U2VXByVGp0WTNuUXR1WVBJM19NY0FKM0JuLXdwMmxvZzZzUEpGejgxdXo4N3RKWE1EUmZ2MDJpU09ZVGc3cjR1anoyUHV4NnRtZHNBeUZ2ekdKbmhoMmpENjMwUUhYalJxYTlLY1pudzZwNHhtNElYcmlNdFlhMTdmVGdWZ3l3NkM2UWN6ZDhCVl9BWVpVOThFeGt2akE?oc=5",
+            "title": "Europe's Eutelsat deploys new OneWeb satellites in expansion effort",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Eutelsat launched the first 32 upgraded OneWeb satellites in a new 669-satellite renewal campaign, a concrete European space-connectivity and strategic infrastructure development."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "Eutelsat launched the first 32 upgraded OneWeb satellites in a new 669-satellite renewal campaign, a concrete European space-connectivity and strategic infrastructure development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe's Eutelsat deploys new OneWeb satellites in expansion effort",
+      "reader_what": "Eutelsat launched the first 32 satellites in a planned 669-satellite OneWeb renewal and expansion campaign.",
+      "reader_why": "The deployment renews a European low-Earth-orbit broadband constellation and strengthens Europe’s alternative to Starlink.",
+      "reader_more": "Reuters reports that the 32 satellites were built by Airbus Defence and Space and launched on 7 December 2026. Eutelsat is arranging launches with several providers and is discussing options with India to reduce dependence on SpaceX. The launch itself used a SpaceX Falcon 9.",
+      "deep_analysis": {
+        "work_kind": "Current satellite deployment",
+        "research_question": "What is the first operational step in Eutelsat’s OneWeb constellation renewal?",
+        "main_finding": "Eutelsat deployed the first 32 of 669 planned replacement and upgrade satellites for OneWeb.",
+        "method_or_basis": "Reuters report opened and read; deployment, manufacturer and launch details checked.",
+        "qualification": "This first batch was launched on a US rocket; the wider 669-satellite campaign is planned and not yet complete.",
+        "radar_relevance": "Directly relevant to European space infrastructure, connectivity and strategic dependence.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Eutelsat",
+            "class": "company"
+          },
+          "mechanism": "adds_capacity",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "company_in_eu",
+            "countries": [
+              "FR"
+            ]
+          },
+          "kind": "action",
+          "qualification": "This first batch was launched on a US rocket; the wider 669-satellite campaign is planned and not yet complete.",
+          "text": "Eutelsat launched the first 32 satellites in its planned OneWeb constellation renewal and expansion campaign.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3h5cFFvc2EyaXVXMDZFbDVSX3htOWpnbjZVRmFmLWFmODZNY01EekJHSVlQU0VUX1dvNlo0aDFVX25fSDF1RlptdjBpajFXTDNkbzRHRUFTMVRhczVYWktidC1tdXFHMk5qTEhHcWtRVnFMVkhteEhnbHhnczFfNndDQjdhS09KZDZNRlhYVk9aVUtQanRNcm1OOTA0bG5PM1NYWkptbUFkRmM0?oc=5",
+      "source_hash": "6abef430",
+      "identity_hash": "2ffa21151546cee8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "bloomberg_news_syndication",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3h5cFFvc2EyaXVXMDZFbDVSX3htOWpnbjZVRmFmLWFmODZNY01EekJHSVlQU0VUX1dvNlo0aDFVX25fSDF1RlptdjBpajFXTDNkbzRHRUFTMVRhczVYWktidC1tdXFHMk5qTEhHcWtRVnFMVkhteEhnbHhnczFfNndDQjdhS09KZDZNRlhYVk9aVUtQanRNcm1OOTA0bG5PM1NYWkptbUFkRmM0?oc=5",
+            "title": "DayOne Plans €5 Billion Data Center Investment in Portugal",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "DayOne announced a €5 billion data-centre campus in Portugal with up to 440 MW planned capacity, a major new European compute-infrastructure investment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "DayOne announced a €5 billion data-centre campus in Portugal with up to 440 MW planned capacity, a major new European compute-infrastructure investment."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "DayOne Plans €5 Billion Data Center Investment in Portugal",
+      "reader_what": "DayOne plans a €5 billion data-centre campus in Portugal with up to 440 MW of capacity.",
+      "reader_why": "The project adds planned compute infrastructure in Europe as demand for AI and cloud services grows.",
+      "reader_more": "Bloomberg reports that the project will be developed in three phases and is expected to begin operations in 2029. DayOne signed an agreement with the municipality of Abrantes. The project is planned capacity, not currently operational compute.",
+      "deep_analysis": {
+        "work_kind": "Current data-centre investment announcement",
+        "research_question": "What new data-centre capacity has DayOne announced in Portugal?",
+        "main_finding": "DayOne plans a three-phase campus with up to 440 MW of capacity and expected operations from 2029.",
+        "method_or_basis": "Bloomberg News report retrieved through Bloomberg and Bloomberg Law syndication; project amount, location and planned capacity checked.",
+        "qualification": "The investment and capacity are plans announced by the company; the campus is not yet operational.",
+        "radar_relevance": "Relevant to European AI/cloud compute capacity and infrastructure siting.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "compute.private_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "DayOne Data Centers",
+            "class": "company"
+          },
+          "mechanism": "invests",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "PT"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The investment and capacity are plans announced by the company; the campus is not yet operational.",
+          "text": "DayOne announced plans for a €5 billion data-centre campus in Portugal with up to 440 MW of capacity.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.14573/altex.2610071",
+      "source_hash": "c427907d",
+      "identity_hash": "3b1dc92eb5a469a0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied document URL is represented by the worker's extracted PDF text; the title page and substantive pages were inspected for this assignment."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the worker-supplied PDF excerpt for this exact work; bibliographic title and substantive text were checked, not inferred from scanner prose."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://www.altex.org/index.php/altex/article/download/3285/3061",
+            "title": "From early warning to early design: Coupling chemical foresight with safe-and-sustainable-by-design",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The accepted manuscript proposes a structured coupling of chemical early warning and Safe-and-Sustainable-by-Design through six feedback loops and shared methods/data infrastructure, a transferable foresight/design method."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_REUSABLE_METHOD",
+        "reason": "The accepted manuscript proposes a structured coupling of chemical early warning and Safe-and-Sustainable-by-Design through six feedback loops and shared methods/data infrastructure, a transferable foresight/design method."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "From early warning to early design: Coupling chemical foresight with safe-and-sustainable-by-design",
+      "reader_what": "The paper proposes coupling chemical early warning with Safe-and-Sustainable-by-Design so emerging-risk knowledge can shape chemical and material design earlier.",
+      "reader_why": "It offers a reusable method for moving from hazard detection to anticipatory design decisions across research, industry and policy.",
+      "reader_more": "The manuscript formalises six feedback loops connecting the PARC Early Warning System to SSbD, supported by new approach methodologies, AI, exposure science, adverse-outcome pathways and FAIR data. It is a conceptual/methodological proposal rather than evidence of system-wide adoption.",
+      "deep_analysis": {
+        "work_kind": "Methodological/conceptual article",
+        "research_question": "How can chemical foresight and Safe-and-Sustainable-by-Design be coupled to move risk knowledge upstream into innovation?",
+        "main_finding": "The paper proposes six feedback loops that convert early-warning signals into actionable design inputs for SSbD.",
+        "method_or_basis": "Accepted manuscript PDF inspected; method architecture, six feedback loops and shared methodological stack reviewed.",
+        "qualification": "The contribution is a proposed methodological framework; its effectiveness and adoption at scale are not demonstrated by the paper.",
+        "radar_relevance": "Fits B as a transferable foresight and anticipatory-design method.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "methods.foresight",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Dimosthenis A. Sarigiannis and Spyros P. Karakitsios",
+            "class": "other"
+          },
+          "mechanism": "integrates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The contribution is a proposed methodological framework; its effectiveness and adoption at scale are not demonstrated by the paper.",
+          "text": "The paper proposes six feedback loops linking chemical early warning to Safe-and-Sustainable-by-Design decisions.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivAFBVV95cUxNN3RoSkNCdWhkcWZFVmJkMUxJamgwZGZIX0pHWmRaSGg0Q2hpalZuTnVrZjNfY2xjMUp2cmNEWDBqUlp3ZW1zS1V6UDltSmgxZ3pWQ1EtUTNXVmh4V2UxSlpzSnM3VUVNQTV3VFVob0JzYS1mOVpVRVFNNEhPT1VZSS1mcXpvYjlJYl9yUDNvWHF5S3J5WDVBbGZZaFVBZXRRNThZLVVqaDQyZ2F5Y0hIUm1hNGNYZzJjWTlPRg?oc=5",
+      "source_hash": "83a334ea",
+      "identity_hash": "22243696cc9b48ab",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "reuters_report",
+            "url": "https://www.reuters.com/world/ai-cloud-services-are-priority-with-more-investigations-coming-eus-ribera-says-2026-12-08/",
+            "title": "AI and cloud services are priority, with more investigations coming, EU's Ribera says",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Reuters report records a Commission policy signal about possible additional AI/cloud competition investigations; this could affect European digital infrastructure markets, but no new formal investigation or rule is established."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "The Reuters report records a Commission policy signal about possible additional AI/cloud competition investigations; this could affect European digital infrastructure markets, but no new formal investigation or rule is established."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AI and cloud services are priority, with more investigations coming, EU's Ribera says",
+      "reader_what": "Commission Executive Vice-President Teresa Ribera said AI and cloud services are priorities and that further investigations are coming.",
+      "reader_why": "The statement signals possible expansion of EU competition scrutiny in markets that underpin AI and cloud infrastructure.",
+      "reader_more": "The report concerns regulatory priorities and possible investigations, not a completed enforcement action. It should be treated as a policy signal until the Commission formally opens a case or proposes a rule.",
+      "deep_analysis": {
+        "work_kind": "Current EU competition-policy signal",
+        "research_question": "What additional AI/cloud competition scrutiny did the Commission signal?",
+        "main_finding": "The Commission signalled that AI and cloud services are priorities and that further investigations may follow.",
+        "method_or_basis": "Assignment headline and Reuters publication metadata checked; accessible reporting identifies the statement as a policy signal.",
+        "qualification": "No specific new investigation, decision or regulatory change is established in the available report; the signal is prospective.",
+        "radar_relevance": "Potentially relevant to EU AI/cloud market governance and digital infrastructure conditions; human review warranted.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "digital.governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "No specific new investigation, decision or regulatory change is established in the available report; the signal is prospective.",
+          "text": "The Commission signalled that AI and cloud services are priorities for further competition scrutiny.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHJObUJVV1EyTkJzZUZSV3lsa0NRSzBnNkJ0QU9TY3ZFWTdva29wQVVLMGNlM3UxNGlIdmlGN2JLdTFBYWJHSXZhV05tSkQtZ1diX05tVUFETnJtVS0zMzZiQWhHcW81V1hmcWZuR1RyS0VpeGF0Z1NybUE3SWVyVDI3VFZzQWM1RFpmM184RlRnckZ0N2RkbmpTQjlDc1BqX0QtTTJwMWlyNzhiSlRmQXpQS3VDLVV5S3NJNWwzSENwdFJrUWE4?oc=5",
+      "source_hash": "097d9947",
+      "identity_hash": "e5604c22fa558c56",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "reuters_report",
+            "url": "https://www.reuters.com/business/aerospace-defense/more-drones-fewer-tanks-denmark-adapts-changed-warfare-technology-2026-12-08/",
+            "title": "More drones, fewer tanks as Denmark adapts to changed warfare technology",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Denmark announced a shift toward drones, counter-drone systems and ground robots in defence capability planning, a concrete current technology-capability development."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "Denmark announced a shift toward drones, counter-drone systems and ground robots in defence capability planning, a concrete current technology-capability development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "More drones, fewer tanks as Denmark adapts to changed warfare technology",
+      "reader_what": "Denmark is adapting its military capability mix toward more drones, counter-drone systems and ground robots.",
+      "reader_why": "The shift changes European defence-technology demand, though it is procurement rather than R&D.",
+      "reader_more": "The Reuters report describes a Danish defence-planning response to changing warfare technology. The development is a national capability shift; the source does not establish that all systems will be developed domestically or through new R&D.",
+      "deep_analysis": {
+        "work_kind": "Current defence technology-capability development",
+        "research_question": "How is Denmark adapting its defence capability mix to changing warfare technology?",
+        "main_finding": "Denmark is prioritising unmanned and counter-drone capabilities alongside a reduced emphasis on traditional heavy platforms.",
+        "method_or_basis": "Reuters report identified through the assigned headline and date; the announcement is treated as a capability-planning development.",
+        "qualification": "This is a procurement/capability direction, not evidence of a new Danish defence R&D programme or domestic production award.",
+        "radar_relevance": "Relevant to European defence technology capability and changing demand signals.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "defence.drone_capability",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Danish Ministry of Defence",
+            "class": "member_state"
+          },
+          "mechanism": "prioritises",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "DK"
+            ]
+          },
+          "kind": "action",
+          "qualification": "This is a procurement/capability direction, not evidence of a new Danish defence R&D programme or domestic production award.",
+          "text": "Denmark announced a shift toward greater drone, counter-drone and ground-robot capabilities in its defence planning.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWc2aVNiejFwaEJiM0hDbTFscWFoVjRzWThCUzZPT19Hb296anBGczVsRWJQdzEwMndSSFA0SHY3a05WMlZqOFNwN1RXLWdwMktPTjVScEFITHpOSTFXZVBRakw1NmlHaXVkRS1xa0hDQUpfcnlMY3hXX3pjZEg4V3hmd0xkSTd4OGtpRHFXcUwyeXhpbVNLelhHSnhLb0VzcHdROQ?oc=5",
+      "source_hash": "a76f3e79",
+      "identity_hash": "122148edd5d8057e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "euronews_full_article",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWc2aVNiejFwaEJiM0hDbTFscWFoVjRzWThCUzZPT19Hb296anBGczVsRWJQdzEwMndSSFA0SHY3a05WMlZqOFNwN1RXLWdwMktPTjVScEFITHpOSTFXZVBRakw1NmlHaXVkRS1xa0hDQUpfcnlMY3hXX3pjZEg4V3hmd0xkSTd4OGtpRHFXcUwyeXhpbVNLelhHSnhLb0VzcHdROQ?oc=5",
+            "title": "Rockets, Moon, Mars: Europe sets out its space exploration priorities",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "ESA is seeking member-state backing for preparatory work on a European crew-launch capability and new lunar exploration steps, a substantive current space-capability proposal."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "ESA is seeking member-state backing for preparatory work on a European crew-launch capability and new lunar exploration steps, a substantive current space-capability proposal."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Rockets, Moon, Mars: Europe sets out its space exploration priorities",
+      "reader_what": "ESA is asking member states to back preparatory work for a European astronaut-launch capability and additional Moon missions.",
+      "reader_why": "The plan addresses Europe’s dependence on foreign crew transport and advances autonomous human and robotic space exploration.",
+      "reader_more": "Euronews reports that ESA wants to redirect €260 million from its existing exploration budget, including €100 million for crew transport and €100 million for a rapid lunar robotic mission. The political green light is sought at an interim meeting; this is not a funded operational crew system.",
+      "deep_analysis": {
+        "work_kind": "Current ESA capability proposal",
+        "research_question": "What space-exploration priorities is ESA seeking member-state backing for?",
+        "main_finding": "ESA is seeking political backing and €260 million in redirected preparatory funding for European crew-launch work and lunar exploration.",
+        "method_or_basis": "Euronews article opened and read; funding amounts, proposed uses and status checked.",
+        "qualification": "The request is for political backing and preparatory work; operational European crew-launch capability is targeted for 2036 and is not yet available.",
+        "radar_relevance": "Direct relevance to European space research infrastructure and strategic autonomy.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Space Agency",
+            "class": "other"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The request is for political backing and preparatory work; operational European crew-launch capability is targeted for 2036 and is not yet available.",
+          "text": "ESA is seeking member-state backing for preparatory work on a European crew-launch capability and additional lunar missions.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzJRa1ZianNpRnJBcmJpTncyTW9YTThYVURacV8xa2I1bWd4bkMzblhOWFdIX1VDQ3BVNmo3MUVEeGZHSnI4MGR3S2xzOGFQYzVmNm1QblgwVzNucHRWYTRid1p6Q2NGVDFMQWF5QQ?oc=5",
+      "source_hash": "bed1bc39",
+      "identity_hash": "f9ddd01fc59ca4b8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_council_results",
+            "url": "https://www.consilium.europa.eu/en/meetings/compet/2026/12/04/",
+            "title": "Competitiveness Council (Research and space), 4 December 2026 - Council, European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official Council results record adoption of common principles for regulatory sandboxes and current deliberations on the European Innovation Act and research partnerships."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "The official Council results record adoption of common principles for regulatory sandboxes and current deliberations on the European Innovation Act and research partnerships."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Competitiveness Council (Research and space), 4 December 2026 - Council, European Union",
+      "reader_what": "EU research ministers adopted a recommendation on regulatory sandboxes and discussed the European Innovation Act and future European Partnerships.",
+      "reader_why": "The results are a concrete EU-level governance development intended to support innovation and strengthen research collaboration.",
+      "reader_more": "The Council says ministers adopted common principles for regulatory sandboxes, took note of progress on the European Innovation Act and discussed how to make European Partnerships more strategic. The Innovation Act itself remains a proposal under discussion.",
+      "deep_analysis": {
+        "work_kind": "Council meeting results / research policy action",
+        "research_question": "What research and innovation outcomes emerged from the 4 December 2026 Competitiveness Council?",
+        "main_finding": "Ministers adopted a recommendation setting common principles for regulatory sandboxes and exchanged views on the European Innovation Act and European Partnerships.",
+        "method_or_basis": "Official Council meeting results page opened and read; adopted recommendation distinguished from discussion items.",
+        "qualification": "Only the regulatory-sandbox recommendation is reported as adopted; the European Innovation Act and partnership portfolio were discussion items, not final decisions.",
+        "radar_relevance": "Direct EU R&I governance and framework-programme coordination development.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "adopts",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Only the regulatory-sandbox recommendation is reported as adopted; the European Innovation Act and partnership portfolio were discussion items, not final decisions.",
+          "text": "EU research ministers adopted common principles for regulatory sandboxes to support innovation and regulatory learning.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkVrcC1BNlp3bVE3X0JEeDh2ZnJVb0ZLbnMweUQyb3BqUzRmZS1ySVBRckJvM1poTkZHd0NWeE1YcGc5a0RVS2UzLTc4UGNmY0ZOcEY5SlZjRXRHNHlRSnNMUnVWeUpzQlZabndvcXRHb2pKa1I2QVpMWk5pUnN4RlNDaUkxQ0ZRN3hCekNQakxJR0JudHkyTw?oc=5",
+      "source_hash": "60f87293",
+      "identity_hash": "3072bb4b9a909af4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "euronews_full_article",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkVrcC1BNlp3bVE3X0JEeDh2ZnJVb0ZLbnMweUQyb3BqUzRmZS1ySVBRckJvM1poTkZHd0NWeE1YcGc5a0RVS2UzLTc4UGNmY0ZOcEY5SlZjRXRHNHlRSnNMUnVWeUpzQlZabndvcXRHb2pKa1I2QVpMWk5pUnN4RlNDaUkxQ0ZRN3hCekNQakxJR0JudHkyTw?oc=5",
+            "title": "US firm to invest €3 billion in Finnish data centre campus",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "EdgeConneX announced a €3 billion data-centre campus in Vaasa, Finland, with construction already started and capacity expected in 2028–29."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "EdgeConneX announced a €3 billion data-centre campus in Vaasa, Finland, with construction already started and capacity expected in 2028–29."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "US firm to invest €3 billion in Finnish data centre campus",
+      "reader_what": "EdgeConneX announced a €3 billion data-centre campus in Vaasa, Finland, to serve AI, cloud and high-performance-computing demand.",
+      "reader_why": "The project adds planned compute capacity and may strengthen Finland’s position as a Nordic digital-infrastructure location.",
+      "reader_more": "Euronews reports that construction began in Q2 2026 after planning approval, with capacity expected in 2028 and 2029. The company expects about 250 direct and 400 indirect jobs. The project is US-operated and backed by Swedish investment group EQT.",
+      "deep_analysis": {
+        "work_kind": "Current data-centre investment announcement",
+        "research_question": "What is EdgeConneX investing in Finland and when is capacity expected?",
+        "main_finding": "EdgeConneX plans around €3 billion of investment in a Vaasa campus, with capacity expected to become available in 2028–29.",
+        "method_or_basis": "Euronews article opened and read; project value, location, status and timeline checked.",
+        "qualification": "The campus is not yet operational; investment and capacity are company plans, although construction is reported to have started.",
+        "radar_relevance": "Direct relevance to Finnish/EU AI and HPC compute infrastructure.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "compute.private_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "EdgeConneX",
+            "class": "company"
+          },
+          "mechanism": "invests",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "FI"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The campus is not yet operational; investment and capacity are company plans, although construction is reported to have started.",
+          "text": "EdgeConneX announced around €3 billion of investment in a data-centre campus in Vaasa, Finland.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5",
+      "source_hash": "2f80b19d",
+      "identity_hash": "38adbf3c83051c61",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News referral did not itself expose the complete source page; the matching publisher/official source was located through the headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publisher or official report with the same headline and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "reuters_full_article",
+            "url": "https://www.reuters.com/business/aerospace-defense/french-startup-alatyr-targets-first-data-centre-space-by-2030-2026-12-08/",
+            "title": "French startup Alatyr targets first data centre in space by 2030",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "French startup Alatyr announced a staged roadmap for an orbital data centre, including a 2028 test satellite and planned commercial facility by 2030; this is an early-stage European orbital-compute development."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "French startup Alatyr announced a staged roadmap for an orbital data centre, including a 2028 test satellite and planned commercial facility by 2030; this is an early-stage European orbital-compute development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "French startup Alatyr targets first data centre in space by 2030",
+      "reader_what": "Alatyr plans an orbital data centre, with a 2028 test satellite and commercial capacity targeted for 2030.",
+      "reader_why": "The proposal positions a European startup in the emerging space-based compute market, although the project remains highly speculative.",
+      "reader_more": "Reuters reports the plan as a statement by Alatyr’s CEO. The company cites AI-driven demand and orbital solar power but faces financing, latency, safety and engineering challenges. No operational capacity or committed financing is established.",
+      "deep_analysis": {
+        "work_kind": "Startup technology roadmap announcement",
+        "research_question": "What roadmap has Alatyr announced for a commercial orbital data centre?",
+        "main_finding": "Alatyr plans a staged programme culminating in a 1–5 MW orbital data centre by late 2030.",
+        "method_or_basis": "Reuters article opened and read; dates, roadmap and stated technical/financing challenges checked.",
+        "qualification": "This is an early-stage company plan, not a funded or demonstrated capability; technical and financing risks remain unresolved.",
+        "radar_relevance": "Relevant to emerging European space-based compute and AI infrastructure, with low maturity.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "compute.capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Alatyr",
+            "class": "company"
+          },
+          "mechanism": "builds",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "company_in_eu",
+            "countries": [
+              "FR"
+            ]
+          },
+          "kind": "action",
+          "qualification": "This is an early-stage company plan, not a funded or demonstrated capability; technical and financing risks remain unresolved.",
+          "text": "Alatyr announced a plan for a 1–5 MW orbital data centre by late 2030, preceded by a test satellite in 2028.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/09/were-giving-europe-the-power-to-decide-for-ourselves-says-norway-space-company-boss-eurone",
+      "source_hash": "fe578e46",
+      "identity_hash": "1b7cae0fefbb9a25",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the reader-facing source page for this work and inspected its substantive text; publisher title and article body match the assignment."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "source_article",
+            "url": "https://www.euronews.com/2026/12/09/were-giving-europe-the-power-to-decide-for-ourselves-says-norway-space-company-boss-eurone",
+            "title": "The Norwegian spaceport set to shape Europe's space sector | Podcast",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Euronews report documents the first commercial orbital launch from continental Europe at Andøya and the spaceport’s licensed capacity, a concrete European access-to-space capability milestone."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "The Euronews report documents the first commercial orbital launch from continental Europe at Andøya and the spaceport’s licensed capacity, a concrete European access-to-space capability milestone."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The Norwegian spaceport set to shape Europe's space sector | Podcast",
+      "reader_what": "Isar Aerospace’s Spectrum rocket reached orbit from Andøya on 5 September 2026.",
+      "reader_why": "The launch demonstrates a new European launch-site capability and could diversify access to orbit.",
+      "reader_more": "The Euronews feature reports that Andøya holds a five-year licence allowing up to 30 launches annually and is seeking to build its partnership with Isar Aerospace. The podcast interview was published later, but the launch milestone occurred on 5 September.",
+      "deep_analysis": {
+        "work_kind": "Spaceport capability milestone / feature interview",
+        "research_question": "What does the Andøya launch site contribute to Europe’s access to space?",
+        "main_finding": "The first commercial orbital launch from continental Europe took place from Andøya on 5 September 2026; the site has a five-year licence for up to 30 launches per year.",
+        "method_or_basis": "Substantive Euronews podcast/article transcript text inspected; launch event, operator and licence details reviewed.",
+        "qualification": "The milestone is one successful launch, not proof of a sustained high-cadence launch service; Andøya is in Norway, an EEA country rather than an EU member state.",
+        "radar_relevance": "Relevant to European space infrastructure and launch autonomy.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Andøya Space and Isar Aerospace",
+            "class": "company"
+          },
+          "mechanism": "launches",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-09-05",
+          "scope": {
+            "level": "associated_country",
+            "countries": [
+              "NO"
+            ]
+          },
+          "kind": "effect",
+          "qualification": "The milestone is one successful launch, not proof of a sustained high-cadence launch service; Andøya is in Norway, an EEA country rather than an EU member state.",
+          "text": "Isar Aerospace’s Spectrum rocket reached orbit from Andøya on 5 September 2026, the first commercial orbital launch from continental Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en",
+      "source_hash": "3b6533ff",
+      "identity_hash": "5d9a4c6ff5304ca6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the reader-facing source page for this work and inspected its substantive text; publisher title and article body match the assignment."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_eurohpc_press_release",
+            "url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-launches-call-develop-sovereign-open-source-ai-software-platform-europes-ai-factories-2026-12-08_en",
+            "title": "EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe’s AI Factories",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "EuroHPC JU opened a €20 million Horizon Europe call to develop a sovereign, open-source and interoperable AI software platform for Europe’s AI Factories."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "EuroHPC JU opened a €20 million Horizon Europe call to develop a sovereign, open-source and interoperable AI software platform for Europe’s AI Factories."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EuroHPC JU launches call to develop a sovereign, open-source AI software platform for Europe’s AI Factories",
+      "reader_what": "EuroHPC JU launched a €20 million call to develop a sovereign open-source AI software platform for Europe’s AI Factories.",
+      "reader_why": "The call targets the software layer, interoperability and reduced dependence on proprietary non-European solutions across federated European HPC infrastructure.",
+      "reader_more": "The call opened on 2 December 2026 and closes on 6 April 2027. It covers infrastructure management, orchestration, AI middleware, data management, model deployment, security and validation. The platform is to be made available under open-source licences in an EU-controlled repository.",
+      "deep_analysis": {
+        "work_kind": "EU R&I funding call",
+        "research_question": "What software capability is EuroHPC seeking to develop for AI Factories?",
+        "main_finding": "The €20 million call supports a sovereign, open-source and interoperable AI software platform across the EuroHPC AI Factory network.",
+        "method_or_basis": "Official EuroHPC JU press release inspected; call objective, budget, scope and timetable checked.",
+        "qualification": "This is a call for proposals; the platform has not yet been developed or deployed.",
+        "radar_relevance": "Direct EU-level AI/HPC capability and technological-sovereignty development.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [],
+          "actor": {
+            "name": "EuroHPC Joint Undertaking",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "call_open",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a call for proposals; the platform has not yet been developed or deployed.",
+          "text": "EuroHPC JU opened a €20 million Horizon Europe call to develop a sovereign open-source AI software platform for Europe’s AI Factories.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/798277/ECTI_ATA(2026)798277_EN.pdf",
+      "source_hash": "745aacc6",
+      "identity_hash": "aea375fcd729283e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied document URL is represented by the worker's extracted PDF text; the title page and substantive pages were inspected for this assignment."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the worker-supplied PDF excerpt for this exact work; bibliographic title and substantive text were checked, not inferred from scanner prose."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_eprs_briefing",
+            "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/798277/ECTI_ATA(2026)798277_EN.pdf",
+            "title": "Carbon capture, utilisation and storage in Europe | Think Tank | European Parliament",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The EPRS briefing is a completed evidence synthesis on EU CCUS technology deployment, industrial decarbonisation, storage and transport infrastructure and investment barriers."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The EPRS briefing is a completed evidence synthesis on EU CCUS technology deployment, industrial decarbonisation, storage and transport infrastructure and investment barriers."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Carbon capture, utilisation and storage in Europe | Think Tank | European Parliament",
+      "reader_what": "The EPRS briefing assesses CCUS in European industrial decarbonisation and the CO₂ value chain.",
+      "reader_why": "CCUS is a strategic clean technology and the briefing evaluates EU deployment progress, infrastructure gaps and policy barriers.",
+      "reader_more": "The briefing assesses progress toward the Net-Zero Industry Act objective of 50 Mt of annual CO₂ injection capacity by 2030, the geography of storage and transport infrastructure, and the EU support framework. It is an analytical briefing, not a new deployment decision.",
+      "deep_analysis": {
+        "work_kind": "European Parliament policy briefing",
+        "research_question": "What role can CCUS play in European industrial decarbonisation and what barriers constrain deployment?",
+        "main_finding": "The briefing examines sectoral capture needs, progress toward the 2030 injection-capacity objective and the regulatory and investment barriers to a competitive European CO₂ value chain.",
+        "method_or_basis": "Official EPRS briefing PDF inspected; purpose, scope and policy-analysis sections reviewed.",
+        "qualification": "The briefing is an evidence synthesis and policy analysis; the 50 Mt objective is a target, not a current achieved capacity.",
+        "radar_relevance": "Directly relevant to European clean-tech capacity and industrial decarbonisation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliamentary Research Service",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The briefing is an evidence synthesis and policy analysis; the 50 Mt objective is a target, not a current achieved capacity.",
+          "text": "The EPRS briefing assesses EU CCUS deployment progress and barriers to an integrated European CO₂ value chain.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6c4882bb-e976-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "5ccc3035",
+      "identity_hash": "62feacc2ded64c2e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied document URL is represented by the worker's extracted PDF text; the title page and substantive pages were inspected for this assignment."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the worker-supplied PDF excerpt for this exact work; bibliographic title and substantive text were checked, not inferred from scanner prose."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=6c4882bb-e976-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Euratom research and training programme 2028–2032",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The European Parliament adopted its legislative opinion approving the Euratom 2028–2032 research and training programme proposal as amended, a concrete research-programme decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_EU_RI_DEVELOPMENT",
+        "reason": "The European Parliament adopted its legislative opinion approving the Euratom 2028–2032 research and training programme proposal as amended, a concrete research-programme decision."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "European Parliament legislative resolution of 25 November 2026 on the proposal for a Council regulation establishing the Euratom research and training programme 2028–2032, complementing Horizon Europe and providing for the Community contribution to ITER",
+          "date": "2026-11-25"
+        },
+        "unset": [],
+        "reason": "The title and date were taken from page 2 of the adopted European Parliament text P10_TA(2026)0400."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Euratom research and training programme 2028–2032",
+      "reader_what": "The European Parliament approved the proposed Euratom research and training programme for 2028–2032 as amended.",
+      "reader_why": "The programme complements Horizon Europe and includes the Community contribution to ITER, directly affecting EU nuclear research and training.",
+      "reader_more": "The Parliament resolution is dated 25 November 2026 and approves the Commission proposal as amended. It asks the Commission to alter its proposal accordingly and calls for reconsultation if the Council intends substantial changes. The final Council regulation is not established by this opinion alone.",
+      "deep_analysis": {
+        "work_kind": "Parliamentary legislative opinion",
+        "research_question": "What position did Parliament adopt on the Euratom research and training programme 2028–2032?",
+        "main_finding": "Parliament approved the Commission proposal as amended for the Euratom research and training programme and ITER contribution.",
+        "method_or_basis": "Substantive Parliament text adopted in the supplied PDF inspected; resolution number, date and operative paragraphs checked.",
+        "qualification": "This is Parliament’s opinion under consultation; it is not by itself the final Council regulation.",
+        "radar_relevance": "Directly relevant to EU nuclear research funding and research infrastructure.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliament",
+            "class": "eu_body"
+          },
+          "mechanism": "adopts",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is Parliament’s opinion under consultation; it is not by itself the final Council regulation.",
+          "text": "The European Parliament approved the proposed Euratom research and training programme for 2028–2032 as amended.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:99f17e1e4a33e7cc",
+      "source_hash": "c35b68af",
+      "identity_hash": "cf079e3c84b23b17",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the reader-facing source page for this work and inspected its substantive text; publisher title and article body match the assignment."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "source_article",
+            "url": "https://www.vttresearch.com/en/news-and-ideas/chain-reaction-growth-begins-vtt-launches-its-new-strategy",
+            "title": "A chain reaction for growth begins – VTT launches its new strategy | VTT",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The VTT source is an institutional strategy announcement/press release, not a completed evidence-led study or report; it should not be admitted to A as a research evidence product."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NOT_EVIDENCE_PRODUCT",
+        "reason": "The VTT source is an institutional strategy announcement/press release, not a completed evidence-led study or report; it should not be admitted to A as a research evidence product."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "A chain reaction for growth begins – VTT launches its new strategy | VTT",
+      "reader_what": "VTT announced a strategy to increase research commercialisation, startup creation and commercial revenue by 2030.",
+      "reader_why": "The source is a promotional strategy announcement, not an evidence-led research report.",
+      "reader_more": "The release describes VTT’s priorities in startups, industrial renewal, resilience and selected technologies. It does not present an independent evaluation or evidence base for the proposed targets.",
+      "deep_analysis": {
+        "work_kind": "Institutional strategy announcement",
+        "research_question": "",
+        "main_finding": "The source announces VTT’s strategic objectives and planned focus areas.",
+        "method_or_basis": "Substantive VTT announcement text inspected; source type and content checked.",
+        "qualification": "The strategy targets are institutional ambitions, not verified outcomes or a completed evaluation.",
+        "radar_relevance": "Fails the A evidence-product gate; could be reconsidered as a C event only if a distinct substantive new commitment is documented.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:747cec15abce481b",
+      "source_hash": "b10414bc",
+      "identity_hash": "133bc29a3fdfb279",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied document URL is represented by the worker's extracted PDF text; the title page and substantive pages were inspected for this assignment."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the worker-supplied PDF excerpt for this exact work; bibliographic title and substantive text were checked, not inferred from scanner prose."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://reference-global.com/download/article/10.2478/ie-2026-0032.pdf",
+            "title": "Tracking the EU Clean Industrialisation Process: A Focus on Batteries and Electric Vehicles",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Intereconomics article uses the Bruegel Clean Tech Tracker to assess EU battery and electric-vehicle industrialisation, capacity, investment and strategic dependencies."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The Intereconomics article uses the Bruegel Clean Tech Tracker to assess EU battery and electric-vehicle industrialisation, capacity, investment and strategic dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Tracking the EU Clean Industrialisation Process: A Focus on Batteries and Electric Vehicles",
+      "reader_what": "The article finds EU EV assembly capacity exceeds demand, while battery-cell capacity remains below it.",
+      "reader_why": "It provides current evidence on European clean-industrial capability, battery dependency and the conditions for sustaining investment.",
+      "reader_more": "The article documents EV adoption, manufacturing investment and trade patterns. It identifies the EU as a net exporter of electric vehicles but a net importer of batteries, and argues for stable regulation, demand-side support and diversified supply chains.",
+      "deep_analysis": {
+        "work_kind": "Empirical policy research article",
+        "research_question": "How is the EU clean-industrialisation process progressing in batteries and electric vehicles?",
+        "main_finding": "EU EV assembly capacity exceeds domestic demand, but battery-cell capacity remains below demand and is more dependent on foreign ownership and imported inputs.",
+        "method_or_basis": "Substantive Intereconomics PDF inspected; article uses data from the Bruegel European Clean Tech Tracker and trade data.",
+        "qualification": "The paper is a data-based snapshot of batteries and EVs; it does not cover every clean-tech sector or prove future investment outcomes.",
+        "radar_relevance": "Directly relevant to European clean-tech industrial capacity and technology dependencies.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.ev_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Bruegel authors",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper is a data-based snapshot of batteries and EVs; it does not cover every clean-tech sector or prove future investment outcomes.",
+          "text": "The article finds EU EV assembly capacity exceeds domestic demand while battery-cell capacity remains below demand and depends on foreign-owned facilities and imported inputs.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:776cca152f31d368",
+      "source_hash": "c6f3f011",
+      "identity_hash": "95e8ed4259fafa13",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied document URL is represented by the worker's extracted PDF text; the title page and substantive pages were inspected for this assignment."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the worker-supplied PDF excerpt for this exact work; bibliographic title and substantive text were checked, not inferred from scanner prose."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://content.openalex.org/works/W7141147485.pdf",
+            "title": "Running in Circles: How Europe’s Quest for Autonomy Creates New Dependencies",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article’s central subject is the EU’s broad geopolitical quest for strategic autonomy and the dependencies it creates; R&I systems or strategic technology capacity are not the substantive focus."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The article’s central subject is the EU’s broad geopolitical quest for strategic autonomy and the dependencies it creates; R&I systems or strategic technology capacity are not the substantive focus."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Running in Circles: How Europe’s Quest for Autonomy Creates New Dependencies",
+      "reader_what": "The article critiques Europe’s pursuit of strategic autonomy and the new dependencies it can create.",
+      "reader_why": "The discussion is principally about foreign policy, geopolitics and broad economic interdependence rather than European R&I systems or technology capability.",
+      "reader_more": "The paper mentions innovation-driven growth and the energy and digital transitions as part of the strategic-autonomy context. Those references are supporting context, not the article’s central analytical object.",
+      "deep_analysis": {
+        "work_kind": "Geopolitical strategy article",
+        "research_question": "",
+        "main_finding": "The article examines the political and economic tensions in Europe’s broad strategic-autonomy agenda.",
+        "method_or_basis": "Substantive journal-article PDF inspected; opening argument and thematic scope reviewed.",
+        "qualification": "Technology and innovation are contextual examples; the work is not a study of R&I governance, research capacity or a specific strategic technology.",
+        "radar_relevance": "Fails the A substantive-object gate.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": []
+    }
+  ]
+}
