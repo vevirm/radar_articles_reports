@@ -6,40 +6,26 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4485** (Main **2476** + Historical **2009**)
-- Automatic queue still needing V2 verification: **89** (Main **44** + Historical **45**)
-- Currently assigned to workers: **89** (Main **44** + Historical **45**)
+- Authoritative V2 verified: **4533** (Main **2516** + Historical **2017**)
+- Automatic queue still needing V2 verification: **39** (Main **2** + Historical **37**)
+- Currently assigned to workers: **39** (Main **2** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **56**
+- Hands-on verification needed: **58**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261209T182341Z-9ccb3374d85e`
-- Assigned unresolved records: **35**
-  1. `link:https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf` — Changes in comparison to the Commission proposal, document ST 10094/26 + ADD1, are marked in bold for additions and in strikethrough for deletions.
-  2. `link:https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
-  3. `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says — recovery attempt 3/3
-  4. `link:https://doi.org/10.1016/j.tifs.2026.106290` — HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS — recovery attempt 3/3
-  5. `link:https://doi.org/10.1016/j.hlpt.2026.101374` — Institutional regulatory operationalisation of the converging EU digital rulebook for AI-in-health research
-  6. `link:https://doi.org/10.1016/j.clsr.2026.106445` — From federated analytics to federated learning in health AI: regulatory continuity without unity
-  7. `link:https://www.iss.europa.eu/sites/default/files/2026-12/Brief_2026-17_Defence-financing.pdf` — From spending to strength: How EU defence-industrial policy can be more effective
-  8. `link:https://danmarksinnovationsfond.dk/en/articles/innovation-fund-denmark-invests-dkk-524-million-in-defence-and-security-technologies/` — Innovation Fund Denmark invests DKK 524 million in defence and security technologies
-  - … plus 27 more in the package manifest
+- Current package: `worker-a-20261209T204837Z-413cc6386825`
+- Assigned unresolved records: **4**
+  1. `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5` — Tax incentives for SMEs to promote innovation and R&D in the EU — recovery attempt 3/3
+  2. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEFGT0JZNXd0YVY2d0lBQWVZbmJJdURtRFQ4ZmxwLWpyWXhXV3RNSUk5MGdobDdEbVJucUlzYnktMGxnZ0ZGT0dYNzdoenRoOWZyeVEzbUtSd1JtTm9IT3lId1FQLS1sTTJhaU54cWVsN3V4Q1k1SFVLblhBWG9na19kRkg?oc=5` — Europe’s space odyssey to escape Musk’s orbit — recovery attempt 3/3
+  3. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment — recovery attempt 2/3
+  4. `historical:id:4f3e7a0b16309af7` — Security meets science governance — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261209T182355Z-3f1e9b889f9a`
-- Assigned unresolved records: **19**
-  1. `link:https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech` — The Big Question: Meet the most powerful woman in European tech
-  2. `link:https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk` — Which assets are most at risk from the AI threat to encryption?
-  3. `link:https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUdGZU8tY1h4bV8zQ3JDMGxhUUxEMmdLbV9LMUhVaEpKNURrSl92a3FJMGlGZlp6YTI4R0F2V25uX1Y4Y3VUWUN5V09nRjdFY1hkdnRGMVZ2bFZ5UlF0T3Qxd1Q3VXo5QWhHQ2hZbGJkRkxqeThXbkNIajBfdW5aMmJMWmp6TngydElqUmREZW9FYzJScXFLMlFkb2xGbFh3MHc?oc=5` — Europe’s hydrogen research is delivering. What does it take to scale up?
-  4. `link:https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3dCcGZ3Qm42Z1FsT042VzJKTkhOSkNvVlByM0U2VXByVGp0WTNuUXR1WVBJM19NY0FKM0JuLXdwMmxvZzZzUEpGejgxdXo4N3RKWE1EUmZ2MDJpU09ZVGc3cjR1anoyUHV4NnRtZHNBeUZ2ekdKbmhoMmpENjMwUUhYalJxYTlLY1pudzZwNHhtNElYcmlNdFlhMTdmVGdWZ3l3NkM2UWN6ZDhCVl9BWVpVOThFeGt2akE?oc=5` — Europe's Eutelsat deploys new OneWeb satellites in expansion effort
-  5. `link:https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3h5cFFvc2EyaXVXMDZFbDVSX3htOWpnbjZVRmFmLWFmODZNY01EekJHSVlQU0VUX1dvNlo0aDFVX25fSDF1RlptdjBpajFXTDNkbzRHRUFTMVRhczVYWktidC1tdXFHMk5qTEhHcWtRVnFMVkhteEhnbHhnczFfNndDQjdhS09KZDZNRlhYVk9aVUtQanRNcm1OOTA0bG5PM1NYWkptbUFkRmM0?oc=5` — DayOne Plans €5 Billion Data Center Investment in Portugal
-  6. `link:https://doi.org/10.14573/altex.2610071` — From early warning to early design: Coupling chemical foresight with safe-and-sustainable-by-design
-  7. `link:https://news.google.com/rss/articles/CBMivAFBVV95cUxNN3RoSkNCdWhkcWZFVmJkMUxJamgwZGZIX0pHWmRaSGg0Q2hpalZuTnVrZjNfY2xjMUp2cmNEWDBqUlp3ZW1zS1V6UDltSmgxZ3pWQ1EtUTNXVmh4V2UxSlpzSnM3VUVNQTV3VFVob0JzYS1mOVpVRVFNNEhPT1VZSS1mcXpvYjlJYl9yUDNvWHF5S3J5WDVBbGZZaFVBZXRRNThZLVVqaDQyZ2F5Y0hIUm1hNGNYZzJjWTlPRg?oc=5` — AI and cloud services are priority, with more investigations coming, EU's Ribera says
-  8. `link:https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHJObUJVV1EyTkJzZUZSV3lsa0NRSzBnNkJ0QU9TY3ZFWTdva29wQVVLMGNlM3UxNGlIdmlGN2JLdTFBYWJHSXZhV05tSkQtZ1diX05tVUFETnJtVS0zMzZiQWhHcW81V1hmcWZuR1RyS0VpeGF0Z1NybUE3SWVyVDI3VFZzQWM1RFpmM184RlRnckZ0N2RkbmpTQjlDc1BqX0QtTTJwMWlyNzhiSlRmQXpQS3VDLVV5S3NJNWwzSENwdFJrUWE4?oc=5` — More drones, fewer tanks as Denmark adapts to changed warfare technology
-  - … plus 11 more in the package manifest
+- Assigned unresolved records: **0**
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
@@ -114,3 +100,5 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM25KV1NqN21uc0l2d0NTalRuLTYwWWdpM3Vxbk53MVVXaFI5LXUyNjZlc2Y1RGJOazhfUWdGaWp4WG9CenJKWmR3dW1mRHVqMVFjX25NU1l5MjVkSHROdkZQQk02QnlRUGR2cWZ6U2xBTE5PUmJyV3VIQS11MnB4VE1xOWdCS1BaWTVxQjZWVmVKS0Z2dGU4eFVJZ09Sd3dKSXJsR3VhQnQ0LUk0RlNRc0pnVWFtSGdlamtTd2ZQdE9mVF9mNTFTOFZwdHZnTnVYNUE5c2NkOW0?oc=5` — **EU advised to consider prioritising investment in dual-use tech** — attempts: 3/3 — Research Professional News — 2026-12-03T07:22Z — The Research Professional News headline and publisher link are confirmed, but the article body remains inaccessible. Broader searches surfaced adjacent dual-use material rather than the claimed 3 December 2026 article; defer without substituting those sources. — https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM25KV1NqN21uc0l2d0NTalRuLTYwWWdpM3Vxbk53MVVXaFI5LXUyNjZlc2Y1RGJOazhfUWdGaWp4WG9CenJKWmR3dW1mRHVqMVFjX25NU1l5MjVkSHROdkZQQk02QnlRUGR2cWZ6U2xBTE5PUmJyV3VIQS11MnB4VE1xOWdCS1BaWTVxQjZWVmVKS0Z2dGU4eFVJZ09Sd3dKSXJsR3VhQnQ0LUk0RlNRc0pnVWFtSGdlamtTd2ZQdE9mVF9mNTFTOFZwdHZnTnVYNUE5c2NkOW0?oc=5
 - `link:https://doi.org/10.1080/23745118.2026.2762325` — **Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials** — attempts: 3/3 — European Politics and Society — 2026-12-01 — The article identity is confirmed by the Taylor & Francis listing and DOI-matched metadata, but the publisher page and repositories did not provide an abstract or full text. The title alone cannot establish whether the work substantively addresses European R&I; defer. — https://doi.org/10.1080/23745118.2026.2762325
 - `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5` — **European Research Area Act ‘must do more’** — attempts: 3/3 — Research Professional News — 2026-12-04T14:00Z — The Research Professional News headline and reported subheading are identifiable, but the article body could not be recovered. The Commission’s ERA Act proposal is a separate official source and cannot substitute for the article’s reported stakeholder reactions; defer. — https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5
+- `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — **Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says** — attempts: 3/3 — Bloomberg — 2026-12-02T12:32Z — Identity is corroborated by Bloomberg’s own Money listing, but the assigned article body could not be recovered; title-level information is insufficient to judge Radar relevance. — https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5
+- `link:https://doi.org/10.1016/j.tifs.2026.106290` — **HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS** — attempts: 3/3 — Trends in Food Science & Technology — 2026-12-01 — The DOI and bibliographic identity are corroborated, but no abstract or article text is available from the publisher or trusted repositories; relevance cannot be assessed from title alone. — https://doi.org/10.1016/j.tifs.2026.106290
