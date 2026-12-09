@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "radar-admission-v1",
-  "updated_at": "2026-12-07T10:50:59Z",
+  "updated_at": "2026-12-09T17:35:27Z",
   "records": {
     "link:https://doi.org/10.55186/25876740_2026_69_3_373": {
       "decision": "drop",
@@ -53864,6 +53864,138 @@
       "deep_scan_package_id": "worker-a-20261207T102307Z-c81673f503f2",
       "verification_note": "The article headline and subheading are confirmed in indexed news metadata. The official Commission proposal confirms the separate policy context, but the RPN article’s stakeholder claims remain unverified because its body is inaccessible.",
       "recovery_attempts": 3
+    },
+    "link:https://doi.org/10.1177/30497531261508109": {
+      "decision": "drop_unverifiable",
+      "target_strand": "A",
+      "reason_code": "SOURCE_IDENTITY_UNVERIFIABLE",
+      "reason": "The claimed peer-reviewed article cannot be substantiated after the complete retrieval ladder. No matching DOI record, publisher page, author/institution page or repository copy was found; therefore its title, authorship, journal identity and substantive claims remain unverified.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:24Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "The full six-step recovery ladder was completed. The claimed article could not be independently substantiated: the DOI and publisher routes yielded no record, exact title and title/author/year searches found no match, and broader searches returned only unrelated SME material. The scanner summary is not treated as source evidence.",
+      "duplicate_of": ""
+    },
+    "link:https://www.delorscentre.eu/en/policy-areas/security-foreign-policy-and-geo-economics": {
+      "decision": "drop",
+      "target_strand": "A",
+      "reason_code": "A_NON_WORK_OR_LANDING_PAGE",
+      "reason": "Routes 1 and 2 were checked: the page gives broad context on EU geopolitical and geo-economic policy and lists several linked policy positions and reports. Route 3 was also checked: it contains no substantive analysis of the European R&I system, research funding, careers, infrastructure or innovation mechanisms as a standalone work. It is a policy-area landing page, not the claimed research or policy product; no linked report is substituted for it. It is not a new C development or a transferable B method.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "The page describes a policy area and lists separate reports and policy positions. Its overview is not itself a substantive R&I analysis; the linked works are distinct records and were not substituted.",
+      "duplicate_of": ""
+    },
+    "link:https://doi.org/10.1515/ijdlg-2026-0015": {
+      "decision": "drop",
+      "target_strand": "A",
+      "reason_code": "A_NO_SUBSTANTIVE_EU_RI_EVIDENCE",
+      "reason": "Route 1 was checked: the paper does not analyse Europe’s strategic R&I environment or a geopolitical technology position. Route 2 was checked: it does not trace European R&I state trajectories. Route 3 was checked: its subject is the global scholarly literature on AI governance, not the European R&I system; “European Union” appears as one keyword burst among topics in a 473-article corpus. The paper does not introduce a transferable futures/foresight method (B) or report a new C action.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "The publisher page identifies the article and exposes its substantive bibliometric analysis. The study covers 473 AI-governance papers and describes global publication, collaboration and thematic patterns; EU is one topic in the corpus.",
+      "duplicate_of": ""
+    },
+    "link:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-3-civil-security-society_en": {
+      "decision": "drop",
+      "target_strand": "A",
+      "reason_code": "A_PROGRAMME_LISTING_ONLY",
+      "reason": "Route 3 was checked: the official page explains Horizon Europe Cluster 3 objectives, application guidance and funding topics, but it is a static programme/landing page rather than a substantive evidence study of the European R&I system. It does not report a new programme decision or funding award (C), and it is not a transferable foresight method (B). Programme listing alone is excluded.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "The official REA page describes programme objectives and links to application guidance and calls. It does not present original findings or a new funding decision.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMif0FVX3lxTFBXWUYtY1pjanZ6ak4taHFzWkJGVHBfcXpjbHJKMEE5ZHY5SGM4SHJ5S1A3c1R1WHFqNmg5WGhrZ204alFLSUNqMTBnaVpNaHpPTFFMX0xOV0R0VFlLeU4tRzFVcWtlM0ZTYmxtVDFKMjM0ekZpdG5ZSmprVHlKWXM?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_NO_DISTINCT_RI_DEVELOPMENT",
+      "reason": "The article reports Meta’s 7 December rollout of the Muse personal AI agent in the EU, with a brief note that the Commission had been informed in advance. The same product rollout is covered in the adjacent Reuters record A28 and in Meta’s own announcement. This Politico item adds no distinct EU R&I policy action, research release or European capability development; it is market-availability news about a US commercial product. The EU market launch alone is not sufficient for C admission.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "The Politico author listing confirms article identity; Meta’s official release and Reuters confirm the EU product rollout. No distinct R&I policy or European capability change is established.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaXZtaFhYNWd6TEwwdlNFNmpEbGZIZkhrWTZEeHpET0cxWTE1VEtHbndXQUhpUElnYmhMeGhGWUQzY2FjRllic1lyZXdhOHE3a281TUgyXy10WFR3V3dqXzNQc1p6MlhTb2xuQTh0aUhtLWFTM01ZSHk5d0dsT3IwY0VSRFZnblZPRk8zTjZhT1dKdDNYWFdDMzZ2cWxWMkUxUnM1NVRhbThaVDE4aUczSVlYRmN2SldiRkszWGRqcXhGVGM?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_NO_NEW_SUBSTANTIVE_DEVELOPMENT",
+      "reason": "This Euronews article summarises the EIB Group Investment Survey 2026 findings on AI adoption and reported business benefits across Europe. The underlying survey was published on 9 November 2026, and the Euronews article is a secondary news summary rather than a new R&I policy, investment or technology deployment. It also duplicates the same Euronews article already assessed in Worker B job 5. The underlying EIB survey is relevant background but is not substituted for this news record.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "The Euronews article is the same source item assessed in Worker B job 5. The EIB primary survey confirms that the article summarises previously published survey results rather than a new policy or R&I action.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_NO_EU_RI_CONNECTION",
+      "reason": "Reuters confirms that Meta launched its Muse personal AI agent in the EU on 7 December 2026. The product is a commercial rollout of a US-developed AI service; the article does not report European research, EU-funded development, new European AI capability, a regulatory decision or a change to the EU R&I system. EU availability and general market competition alone do not satisfy C’s material EU R&I connection gate.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-a-20261209T143814Z-1eb3b83fc9a1",
+      "verification_note": "Reuters and Meta confirm the EU market rollout and product capabilities. Neither source identifies an EU R&I action or a new European strategic-technology capability.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEJYZ0w2M2wzYlMtWVhwVUh5WWxmZ1lpb19rYk41YThnbGZySXRQVzB2UTVWVFZXTzZ1M3NwVWIzblpQczJnWmlXVG04VkhoYmFlU2swZkNKa3kyWnlHMnMzVGMyYTlNeTlqNk5mdm9aUUE2Mm5iN1pPYklrMmx6Q054WGJsaWZYcXFacTM5Nm51cWhyQkpkLTRGbVJVS2diMm9oQ2YxeDNlemVNLWRrcXBB?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_PROMOTIONAL_EVENT_ONLY",
+      "reason": "The official page is an event preview for UnitedXR Europe 2026. It reports a planned keynote, programme highlights and existing partnership funding, but no new R&I-relevant decision, funding instrument, programme change, legislative development or research-evidence release. It therefore fails Strand C’s substantive-development gate; it is neither an A evidence study nor a B reusable method.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:25Z",
+      "deep_scan_package_id": "worker-b-20261209T143822Z-8be644297d9b",
+      "verification_note": "The official European Commission page matches the record title and date. It is explicitly labelled a Digibyte and previews a keynote at an event; the €200 million EU and at least €200 million private backing are described as existing support for the European Partnership for Virtual Worlds, not a new award announced by this page.",
+      "duplicate_of": ""
+    },
+    "link:https://www.euronews.com/2026/12/07/ai-benefits-for-businesses-where-in-europe-are-they-most-visible-so-far-and-what-are-they": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_NO_NEW_SUBSTANTIVE_DEVELOPMENT",
+      "reason": "The article reports no new policy, funding or technology decision on 7 December; it summarises the EIB Group Investment Survey 2026, whose EU overview was already published on 9 November. Strand A Route 2 was considered, but this record is a secondary news summary rather than the substantive EIB evidence product itself; Route 3 does not apply, and it introduces no reusable method for B. The EIB report must be assessed as its own work if separately present.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:26Z",
+      "deep_scan_package_id": "worker-b-20261209T143822Z-8be644297d9b",
+      "verification_note": "The Euronews article is a full-text secondary news summary of the EIB Group Investment Survey 2026. The official EIB page dates the underlying survey report to 9 November 2026, so the 7 December news article is not itself a new research-evidence release. The EIB report is noted for provenance/date checking but is not substituted for the claimed Euronews work.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0tuNWM0bms4WXM1SExUTGFQeEhUSzhoZllJVWdzSWpmNElXaFJRMHI1ck9TY3hNZWxGdTlsSGdPRk5qUjFBSGdHdDZ5SnNCcjd2MzZDVVFPNXBaREN4dV9RNV9fUzdPeFBibUxEZmpNd2ZYYmF0Y29OSThHU0hwNlpKY1RTYWMyUmViM0tGY05KdjVlejdweEo0Xy1hWThoekpBMmFjcG0?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_NO_NEW_SUBSTANTIVE_DEVELOPMENT",
+      "reason": "The Euronews article reports an infrastructure-investment gap and existing/planned water and data-centre measures; it does not announce a new R&I-relevant decision, funding instrument, programme change or technology deployment. The EU R&I/AI infrastructure connection was checked, but the piece is news analysis of a resource constraint, not a new substantive development. It is not a completed analytical R&I evidence work for A or a transferable foresight method for B.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:27Z",
+      "deep_scan_package_id": "worker-b-20261209T143822Z-8be644297d9b",
+      "verification_note": "The original Euronews article matches the title, author and date. It reports an existing water-infrastructure funding gap, data-centre water demand, current EU funding and existing policy steps; it does not announce a new R&I action.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTlOVUVYOVB0S05VLU13MVdmZGdaU2FYd2Q5REg0YXkwaUg0bXlxaHhRVjQ0SUVIZE5tNEpQcUUtdnNRV1hFWnNxM19oa3R5M0o1NmhsVHpoOGJ1SXFUaC04VHpaenpvLVhxU2NtVjhBUFVZUld4UTN4YjdkRWN0YXdkc3U2RzBqS0J6TjNxa2tzVmtpQkVnYnJwcXdubWg2MG11NV9Zc1FMb25jLUxn?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_NO_EU_RI_CONNECTION",
+      "reason": "The Bloomberg interview reports an EU official’s call for a broader political discussion about how AI may affect welfare financing, taxation and employment. It mentions a forthcoming Quality Jobs Act and a planned monitoring system, but reports no specific research or innovation policy, adopted regulation, funding decision or technology-capability development. The subject is social protection and labour-market policy rather than the European R&I system; it does not meet C’s scope gate.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-09T17:35:27Z",
+      "deep_scan_package_id": "worker-b-20261209T143822Z-8be644297d9b",
+      "verification_note": "The syndicated Bloomberg article provides the full interview summary and confirms the official’s remarks, but no concrete R&I policy or technology-capability action.",
+      "duplicate_of": ""
     }
   }
 }
