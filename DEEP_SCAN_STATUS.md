@@ -7,24 +7,39 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4474** (Main **2465** + Historical **2009**)
-- Automatic queue still needing V2 verification: **38** (Main **2** + Historical **36**)
-- Currently assigned to workers: **38** (Main **2** + Historical **36**)
+- Automatic queue still needing V2 verification: **100** (Main **55** + Historical **45**)
+- Currently assigned to workers: **91** (Main **53** + Historical **38**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **56**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **9**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261207T105911Z-cc7653e93f21`
-- Assigned unresolved records: **3**
-  1. `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says — recovery attempt 3/3
-  2. `link:https://doi.org/10.1016/j.tifs.2026.106290` — HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS — recovery attempt 3/3
-  3. `historical:id:009f2fadc1423dd5` — New Report | Catching Up: Europe’s Path to Strategic Autonomy in the Defence Industry - HCSS
+- Current package: `worker-a-20261209T143814Z-1eb3b83fc9a1`
+- Assigned unresolved records: **28**
+  1. `link:https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf` — Changes in comparison to the Commission proposal, document ST 10094/26 + ADD1, are marked in bold for additions and in strikethrough for deletions.
+  2. `link:https://data.consilium.europa.eu/doc/document/WK-16215-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
+  3. `link:https://doi.org/10.1016/j.hlpt.2026.101374` — Institutional regulatory operationalisation of the converging EU digital rulebook for AI-in-health research
+  4. `link:https://doi.org/10.1016/j.clsr.2026.106445` — From federated analytics to federated learning in health AI: regulatory continuity without unity
+  5. `link:https://doi.org/10.1177/30497531261508109` — SME competitiveness in Europe: What can be done?
+  6. `link:https://www.iss.europa.eu/sites/default/files/2026-12/Brief_2026-17_Defence-financing.pdf` — From spending to strength: How EU defence-industrial policy can be more effective
+  7. `link:https://danmarksinnovationsfond.dk/en/articles/innovation-fund-denmark-invests-dkk-524-million-in-defence-and-security-technologies/` — Innovation Fund Denmark invests DKK 524 million in defence and security technologies
+  8. `link:https://www.delorscentre.eu/en/policy-areas/security-foreign-policy-and-geo-economics` — Security, foreign policy, and geo-economics | Jacques Delors Centre
+  - … plus 20 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261206T095320Z-934570999fe1`
-- Assigned unresolved records: **0**
+- Current package: `worker-b-20261209T143822Z-8be644297d9b`
+- Assigned unresolved records: **28**
+  1. `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5` — Tax incentives for SMEs to promote innovation and R&D in the EU
+  2. `link:https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEJYZ0w2M2wzYlMtWVhwVUh5WWxmZ1lpb19rYk41YThnbGZySXRQVzB2UTVWVFZXTzZ1M3NwVWIzblpQczJnWmlXVG04VkhoYmFlU2swZkNKa3kyWnlHMnMzVGMyYTlNeTlqNk5mdm9aUUE2Mm5iN1pPYklrMmx6Q054WGJsaWZYcXFacTM5Nm51cWhyQkpkLTRGbVJVS2diMm9oQ2YxeDNlemVNLWRrcXBB?oc=5` — Europe's technological sovereignty highlighted at UnitedXR Europe 2026 - Shaping Europe’s digital future
+  3. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNME1xdk1KRkMwR3UxMFFTcjU3bXZBUWozS09aMFk3a2Z2S055U2JsWG1Wb3N2bUpwT0V1QTJTS3ZkaUNDTkp2ZXp4THdRcDZRQTlJdlp2U3dwTE50V3dXb05sUEt4T3RzYlFLRTY5MTRDR05aVFNLb2phckFlUUdDN0Q1RlE?oc=5` — Europe’s carmakers in AI face off with Chinese
+  4. `link:https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech` — The Big Question: Meet the most powerful woman in European tech
+  5. `link:https://www.euronews.com/2026/12/07/ai-benefits-for-businesses-where-in-europe-are-they-most-visible-so-far-and-what-are-they` — AI benefits for businesses: Where in Europe are they most visible?
+  6. `link:https://www.euronews.com/2026/12/07/bitcoin-and-banks-face-ai-encryption-threat-which-assets-are-most-at-risk` — Which assets are most at risk from the AI threat to encryption?
+  7. `link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0tuNWM0bms4WXM1SExUTGFQeEhUSzhoZllJVWdzSWpmNElXaFJRMHI1ck9TY3hNZWxGdTlsSGdPRk5qUjFBSGdHdDZ5SnNCcjd2MzZDVVFPNXBaREN4dV9RNV9fUzdPeFBibUxEZmpNd2ZYYmF0Y29OSThHU0hwNlpKY1RTYWMyUmViM0tGY05KdjVlejdweEo0Xy1hWThoekpBMmFjcG0?oc=5` — Europe's AI buildout faces growing water infrastructure investment gap
+  8. `link:https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUdGZU8tY1h4bV8zQ3JDMGxhUUxEMmdLbV9LMUhVaEpKNURrSl92a3FJMGlGZlp6YTI4R0F2V25uX1Y4Y3VUWUN5V09nRjdFY1hkdnRGMVZ2bFZ5UlF0T3Qxd1Q3VXo5QWhHQ2hZbGJkRkxqeThXbkNIajBfdW5aMmJMWmp6TngydElqUmREZW9FYzJScXFLMlFkb2xGbFh3MHc?oc=5` — Europe’s hydrogen research is delivering. What does it take to scale up?
+  - … plus 20 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
