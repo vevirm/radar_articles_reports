@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4533** (Main **2516** + Historical **2017**)
-- Automatic queue still needing V2 verification: **39** (Main **2** + Historical **37**)
-- Currently assigned to workers: **39** (Main **2** + Historical **37**)
+- Automatic queue still needing V2 verification: **48** (Main **11** + Historical **37**)
+- Currently assigned to workers: **48** (Main **11** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **58**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,12 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261209T204837Z-413cc6386825`
-- Assigned unresolved records: **4**
-  1. `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5` — Tax incentives for SMEs to promote innovation and R&D in the EU — recovery attempt 3/3
-  2. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEFGT0JZNXd0YVY2d0lBQWVZbmJJdURtRFQ4ZmxwLWpyWXhXV3RNSUk5MGdobDdEbVJucUlzYnktMGxnZ0ZGT0dYNzdoenRoOWZyeVEzbUtSd1JtTm9IT3lId1FQLS1sTTJhaU54cWVsN3V4Q1k1SFVLblhBWG9na19kRkg?oc=5` — Europe’s space odyssey to escape Musk’s orbit — recovery attempt 3/3
-  3. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment — recovery attempt 2/3
-  4. `historical:id:4f3e7a0b16309af7` — Security meets science governance — recovery attempt 2/3
+- Current package: `worker-a-20261210T101059Z-847bfc1fabce`
+- Assigned unresolved records: **13**
+  1. `link:https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/` — The jungle playbook: How the EU can adapt to survive – European Council on Foreign Relations
+  2. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
+  3. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
+  4. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS
+  5. `link:https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw?oc=5` — Belgium blocks second Google data centre in under two weeks
+  6. `link:https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders` — Hungary uses AI to flag corruption risks in EU-funded tenders
+  7. `link:https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en` — AZEA presents its Work Plan 2027-2028 on the occasion of the 8th General Assembly held at EUROCONTROL
+  8. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5` — Chinese smugglers reroute AI chips through Europe
+  - … plus 5 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261209T182355Z-3f1e9b889f9a`
