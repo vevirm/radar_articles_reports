@@ -1,0 +1,1058 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+  "results": [
+    {
+      "record_key": "link:https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+      "source_hash": "0482783d",
+      "identity_hash": "590b7f754c1d8f2f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/ — publisher page and full policy-brief text inspected; title, authors and 8 Dec 2026 date match."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+            "title": "The jungle playbook: How the EU can adapt to survive",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Identity cross-checked against ECFR publisher page; full text read. The paper proposes four institutional reform scenarios but does not study R&I system mechanisms as its central subject."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_RI_GATE_FAILED",
+        "reason": "The full ECFR policy brief is a proposal for EU institutional and treaty reform across capacity to act, security/defence, enlargement and values. Route 1 (strategic environment) was checked, but its references to AI, energy and industrial capacity are contextual examples rather than substantive R&I analysis; Route 2 (European R&I trajectories) and Route 3 (research-system research) are not met. The work is relevant EU governance analysis, but not a substantive European R&I evidence product."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": null,
+      "claims": []
+    },
+    {
+      "record_key": "link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/",
+      "source_hash": "467f3817",
+      "identity_hash": "5f21fb04c67c68da",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "ERA portal record opened; it identifies a joint ERC–Science Europe report and links to the publisher source."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact report title located on Science Europe publisher page dated 9 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Publisher page confirms author Bettina Trueb and 2026 publication; report is based on the 17–18 September 2026 Brussels workshop."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://scienceeurope.org/our-resources/research-evaluation-in-the-era-of-ai-workshop-summary-report/",
+            "title": "Research Evaluation in the Era of AI: Workshop Summary Report",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher page, date and author verified; the report summary provides substantive findings but is not evidence that proposed safeguards have been implemented."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The publisher-authenticated report addresses research evaluation and funding organisations, including practices already being used or explored by 20 organisations and shared governance safeguards. It qualifies under Strand A Route 3 as substantive European R&I-system evidence."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AI and research evaluation: funders respond to changing application practices",
+      "reader_what": "The ERC–Science Europe report documents how AI is reshaping research applications and proposal evaluation.",
+      "reader_why": "It provides evidence about research-assessment governance and funding-system sustainability.",
+      "reader_more": "The report draws on a September 2026 workshop with more than 40 organisations. It records that 20 organisations were using or exploring measures to manage application demand, including resubmission limits and early screening. It also identifies distributed peer review, lotteries and AI-assisted screening as experimental approaches. It calls for shared standards and safeguards around trust, confidentiality and transparency.",
+      "deep_analysis": {
+        "work_kind": "institutional workshop summary report",
+        "research_question": "How is AI changing research funding applications and research proposal evaluation, and how can funders respond?",
+        "main_finding": "Research organisations report rising application volumes and are exploring application limits, early screening, distributed peer review, lotteries and AI-assisted screening; the report calls for common standards and safeguards.",
+        "method_or_basis": "Workshop discussions involving senior representatives of more than 40 research funding and performing organisations across Europe and other regions; the report summarises practices and cooperation priorities.",
+        "qualification": "The report summarises workshop discussion and reported organisational practices; it does not evaluate the effectiveness or outcomes of the measures described.",
+        "radar_relevance": "Direct evidence on European research assessment and funding-system governance in response to AI.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.assessment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Research Council and Science Europe",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The report summarises workshop discussion and reported organisational practices; it does not evaluate the effectiveness or outcomes of the measures described.",
+          "text": "The ERC and Science Europe published a workshop report on AI-related changes and safeguards in research evaluation.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1007/s11192-026-05928-z",
+      "source_hash": "6671adfb",
+      "identity_hash": "1d7bebdf605bf4d6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "DOI resolver/source route leads to the matching Research Square full-text PDF; title, authors and preprint DOI match."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Research Square PDF confirms DOI 10.21203/rs.3.rs-9166858/v1 and posted date 31 March 2026."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title appears on the full-text PDF cover and abstract."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Full text lists Serhat Burmaoglu, Ozcan Saritas and Karahan Kara; posted 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Research Square repository provides the full preprint and CC BY 4.0 licence."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://assets-eu.researchsquare.com/files/rs-9166858/v1_covered_8e145e06-885a-4dad-8f1c-5a8ed404407f.pdf",
+            "title": "LLM-Augmented Innovation Regime Classification: A Hybrid Framework for Patentometric Foresight",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Full Research Square preprint inspected; identity confirmed by DOI, title and author list."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_TRANSFERABLE_METHOD",
+        "reason": "The full preprint describes and evaluates a reusable method for patentometric foresight: quantitative indicators, a defined regime ontology, constrained LLM semantic calibration and Markov transition analysis. It is a method contribution beyond a domain-specific forecast."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "A hybrid LLM framework for patentometric foresight",
+      "reader_what": "The paper introduces a three-layer method for classifying innovation regimes from patent data.",
+      "reader_why": "It offers a replicable approach to technology foresight using patentometric indicators and constrained LLM calibration.",
+      "reader_more": "The framework is evaluated on 41,475 green-hydrogen patents from 2005–2024. The authors report that LLM calibration resolves 38.9% of observations left unclassified by the rule-based layer. They also apply Markov analysis to regime sequences. The authors identify the need for further validation beyond this corpus.",
+      "deep_analysis": {
+        "work_kind": "methods research preprint",
+        "research_question": "Can LLM semantic calibration improve the conversion of patentometric indicator profiles into interpretable innovation-regime categories for foresight?",
+        "main_finding": "A three-layer pipeline combines patentometric indicators, an eight-regime Minimal Foresight Ontology and constrained LLM calibration, then analyses regime transitions using Markov chains.",
+        "method_or_basis": "Evaluation on 41,475 green-hydrogen patents across three CPC subdomains and 54 rolling three-year windows; seven patentometric indicators, percentile-anchored ontology rules, Qwen2.5-3B-Instruct calibration and Markov/predictive-validity analyses.",
+        "qualification": "The work is a 2026 Research Square preprint; the reported evaluation is on green-hydrogen patent data and does not establish general performance across technologies.",
+        "radar_relevance": "A transferable patentometric foresight workflow with explicit ontology and calibration steps, not merely a generic LLM prediction algorithm.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "methods.foresight",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Burmaoglu, Saritas and Kara",
+            "class": "other"
+          },
+          "mechanism": "integrates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The work is a 2026 Research Square preprint; the reported evaluation is on green-hydrogen patent data and does not establish general performance across technologies.",
+          "text": "The authors propose and evaluate a hybrid patentometric foresight pipeline combining ontology-based regimes with constrained LLM semantic calibration.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5",
+      "source_hash": "ad258175",
+      "identity_hash": "f1c6a729f9e02fb7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Opened the supplied Google News RSS redirect; it resolves to a Science/AAAS article titled “New far-right state government could shake up German research”, by Gretchen Vogel, dated 9 Dec 2026, but the article body was not accessible."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is supplied for this Science news article."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "found",
+            "note": "Exact-title search returned Science RSS/feed listing and corroborating references to the same Science story; no full article text recovered."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "found",
+            "note": "Search for title + Gretchen Vogel + 2026 confirmed the Science byline/date in the feed listing; only a short synopsis was available."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "Science/AAAS feed listing confirms the article identity, but the linked article body and any official full copy were not accessible in this session."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "Broader searches for Saxony-Anhalt research-policy changes and the Science headline found related reporting and a secondary AI-generated video synopsis, not a legitimate copy of the claimed Science article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.science.org/",
+            "title": "Science/AAAS feed listing: New far-right state government could shake up German research",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Identity confirmed from Science feed listing; full-text recovery remains incomplete. No substantive reader interpretation or admission decision is made."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "C",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The Science article identity is confirmed, but the substantive article body could not be recovered; the available headline/feed synopsis is insufficient to decide whether the announced government programme constitutes a source-supported R&I development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw?oc=5",
+      "source_hash": "d5517b45",
+      "identity_hash": "2f1406a08ae3af16",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Euronews article opened; title, byline Simon Ormiston and 9 December 2026 date confirmed."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline located on Euronews article page."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Article page confirms author and publication date; it describes the Walloon permit decision and EU data-centre capacity target."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.euronews.com/2026/12/09/belgium-blocks-second-google-data-centre-in-under-two-weeks",
+            "title": "Belgium blocks second Google data centre in under two weeks",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Euronews article and statements attributed to Walloon authorities inspected; the claimed EU-wide capacity effects remain prospective."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The verified regional permit refusal is a substantive development in European data-centre siting and energy constraints. The article explicitly connects local permitting resistance to the EU’s stated goal of tripling data-centre capacity; the decision is local, not an EU-wide policy change."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Wallonia rejects Google data-centre permit",
+      "reader_what": "Walloon authorities rejected Google’s Ecaussinnes data-centre permit after the application was revised.",
+      "reader_why": "The decision illustrates the permitting and energy constraints facing Europe’s planned compute-capacity expansion.",
+      "reader_more": "The application’s stated energy requirement rose from 62 MW to 160 MW. Walloon authorities described the application as incomplete and fragmented. The article links the local decision to the EU ambition to triple data-centre capacity over seven years, while noting concerns about electricity, water and pollution.",
+      "deep_analysis": {
+        "work_kind": "current development / reported planning decision",
+        "research_question": "Whether a second Google data-centre project in Wallonia received permission.",
+        "main_finding": "Walloon authorities rejected Google’s Ecaussinnes data-centre permit after the application was substantially revised, including an increase in stated energy use from 62 MW to 160 MW.",
+        "method_or_basis": "Euronews reporting citing Walloon authorities and AFP; article places the decision in the context of the EU objective to triple data-centre capacity.",
+        "qualification": "The permit refusal is a national/regional planning decision; the article does not establish a change to EU-wide data-centre capacity or policy outcomes.",
+        "radar_relevance": "A concrete European permitting and energy-supply constraint affecting hyperscale compute infrastructure, with an explicit EU capacity-policy connection.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "datacentre.permitting",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Walloon regional authorities",
+            "class": "member_state"
+          },
+          "mechanism": "restricts",
+          "direction": "contracts",
+          "status": "adopted",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "BE"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The permit refusal is a national/regional planning decision; the article does not establish a change to EU-wide data-centre capacity or policy outcomes.",
+          "text": "Walloon authorities rejected Google’s permit application for a data centre in Ecaussinnes, Belgium.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders",
+      "source_hash": "a14c8042",
+      "identity_hash": "56dc4569443753a6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders — Euronews article inspected; figures and qualification verified."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders",
+            "title": "Hungary’s Integrity Authority uses AI to flag corruption risks in EU-funded tenders",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article supports the existence and limited function of the AI flagging system, but not an EU R&I-system connection sufficient for Strand C."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_EU_RI_CONNECTION_NOT_ESTABLISHED",
+        "reason": "The article verifies that Hungary’s Integrity Authority presented an AI-assisted risk-flagging tool for EU-funded procurement and that it flagged 85 of about 1,300 procedures for expert review. Route C was tested: this is a public-procurement integrity application, not a demonstrated change to EU R&I policy, research capability, technology supply, or research funding. The authority reported no overall count of alerts resulting in confirmed irregularities."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": null,
+      "claims": []
+    },
+    {
+      "record_key": "link:https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en",
+      "source_hash": "a5cc6871",
+      "identity_hash": "0d05b0366db8ac2f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "European Commission DG DEFIS announcement opened; title, publication date and link to work plan confirmed."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the Commission-hosted AZEA Work Plan 2027–2028 PDF supplied through the official page; full plan and adoption details read."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title confirmed on the Commission announcement and PDF cover."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Commission DG DEFIS issued the announcement on 8 Dec 2026; PDF dated December 2026 and adopted by AZEA Steering Committee on 4 Dec 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://defence-industry-space.ec.europa.eu/document/download/2d76493a-16c1-4ecc-9be4-573b164058ba_en?filename=Final+AZEA+Work+Plan+2027_2028.pdf",
+            "title": "Alliance for Zero-Emission Aviation: Work Plan 2027–2028",
+            "evidence_used": true
+          },
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en",
+            "title": "AZEA presents its Work Plan 2027–2028",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Commission announcement and full Commission-hosted plan inspected; adoption date and planned status distinguished from completed outcomes."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The Commission announcement and full work plan verify a newly adopted 2027–2028 implementation programme with specific analytical and coordination tasks for zero-emission aviation. The work plan connects directly to European aviation technology, energy infrastructure, finance and workforce capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AZEA adopts its 2027–2028 zero-emission aviation work plan",
+      "reader_what": "AZEA adopted a two-year plan to advance hybrid, electric and hydrogen aviation in Europe.",
+      "reader_why": "It coordinates technology, infrastructure, finance and workforce work across the European aviation ecosystem.",
+      "reader_more": "The plan retains six working groups aligned with the roadmap pillars and launches a task force on lighter-than-air technology. It sets tasks for aircraft industrialisation, energy hubs, hydrogen supply, airport readiness, finance and workforce needs. These are planned deliverables for 2027–2028, not evidence that the technologies are already deployed.",
+      "deep_analysis": {
+        "work_kind": "EU-supported aviation innovation alliance work plan",
+        "research_question": "What activities will AZEA undertake in 2027–2028 to implement its zero-emission aviation roadmap?",
+        "main_finding": "The adopted plan maintains six working groups, launches a task force on lighter-than-air technology and schedules analysis, collaboration and investment activities supporting hybrid, electric and hydrogen aviation.",
+        "method_or_basis": "Official Commission-hosted work plan listing working-group objectives, tasks, deliverables and timelines; the Steering Committee adopted it on 4 December 2026.",
+        "qualification": "The work plan is an adopted alliance programme for 2027–2028; its tasks and deliverables are planned activities, not completed results or guaranteed aircraft deployment.",
+        "radar_relevance": "A new EU-linked aviation innovation coordination and implementation plan addressing aircraft production, energy/hydrogen supply, infrastructure readiness, supply chains, finance and workforce.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Alliance for Zero-Emission Aviation (AZEA)",
+            "class": "other"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The work plan is an adopted alliance programme for 2027–2028; its tasks and deliverables are planned activities, not completed results or guaranteed aircraft deployment.",
+          "text": "AZEA adopted a 2027–2028 work plan to coordinate implementation activities for hybrid, electric and hydrogen aviation in Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5",
+      "source_hash": "0d462e80",
+      "identity_hash": "46ca9fd2a6b9004c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Google News supplied URL did not provide the article body; the Financial Times article was identified by its canonical URL and exact headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search found the Financial Times article and its canonical content URL."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "FT search result and FirstFT item confirm the 8 December 2026 story and its European transit-route subject."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "Opened the canonical FT article page; it is paywalled. The publisher’s FirstFT synopsis was inspected, but no confirmed EU enforcement action or legal finding was found."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+            "title": "Chinese smugglers reroute AI chips through Europe — Financial Times",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The FT source supports a reported transit route and possible legal exposure, not a verified EU R&I development or confirmed breach."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_EU_RI_CONNECTION_NOT_ESTABLISHED",
+        "reason": "The Financial Times article reports alleged smuggling routes for Nvidia chips through European countries after US enforcement disrupted routes elsewhere. The report notes that the trade violates US export controls and may breach European customs or dual-use rules, but it does not establish a specific EU regulatory action, confirmed EU-law breach, or direct change to European R&I capability. The geographic transit route alone is insufficient for Strand C."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": null,
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJzUWxTVXBLci1rZG5fODNEMmo5eDNTc1U2SS1YQkZQajJxWWd6WFdjc3pJYUNESm9sQWZXMnFyNDBpRmN4aTdZM0Fvek5ubFVNdDB3WmxrRGpWWDdPSy1LNHM5RmFrR1N1N1JkN1NablAxVy1NRU1FdkNiSktTQ3E4VjVoeDliY2VKU1loWHg0STdsVGtaYTZmcWpnOHJaY3ZHa2thNU9hdWxHWEV2WFpydWZjOXBfbVJGTlBfclBFY3Zsb3RxMkFUcGJEUQ?oc=5",
+      "source_hash": "92601653",
+      "identity_hash": "7af0623c0a4f83de",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Supplied Google News redirect was not the underlying source; European Parliament Research official budget page located by headline and source identity."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Official Parliament Research page confirms the 2027 EU budget and adoption date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Official page dated 26 November 2026 and describes Parliament/Council budget agreement and programme top-ups."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "European Parliament Research page and budgetary-affairs materials inspected; page identifies Horizon Europe increase."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://research.europarl.europa.eu/home/topics/budgetary-affairs/BUDGET/eu-budget-2027.html",
+            "title": "The European Union’s budget for 2027",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official European Parliament budget summary inspected; the amount and adopted status are directly stated."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The European Parliament’s official budget page confirms adoption of the 2027 budget and a €21.5 million top-up for Horizon Europe. This is a new formal funding allocation with a direct EU R&I connection."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "2027 EU budget adds funding to Horizon Europe",
+      "reader_what": "The adopted 2027 EU budget includes a €21.5 million increase for Horizon Europe.",
+      "reader_why": "It is a direct funding change for the EU research programme.",
+      "reader_more": "The overall budget provides €199.7 billion in commitments and €211.5 billion in payments. The Parliament page describes this as the final annual budget under the 2021–2027 multiannual financial framework. The Horizon Europe increase is one of the programme top-ups secured during budget negotiations.",
+      "deep_analysis": {
+        "work_kind": "adopted EU annual budget / institutional budgetary decision",
+        "research_question": "What changes were agreed in the 2027 EU annual budget?",
+        "main_finding": "The adopted 2027 budget sets commitments at €199.7bn and payments at €211.5bn and includes a €21.5m increase for Horizon Europe.",
+        "method_or_basis": "Official European Parliament Research summary of the adopted annual budget and the conciliation process with the Council.",
+        "qualification": "The 2027 budget is the final annual budget of the 2021–2027 MFF; the €21.5 million Horizon Europe top-up is a specific budget increase, not a change to the programme’s overall long-term design.",
+        "radar_relevance": "A formal EU funding allocation directly affecting the Horizon Europe research programme.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliament and Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "allocates",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The 2027 budget is the final annual budget of the 2021–2027 MFF; the €21.5 million Horizon Europe top-up is a specific budget increase, not a change to the programme’s overall long-term design.",
+          "text": "The adopted 2027 EU budget includes an additional €21.5 million for Horizon Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5",
+      "source_hash": "9b0a291d",
+      "identity_hash": "25e4e2891c658dc9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Supplied Google News redirect did not expose the briefing; official European Parliament Research search listing identified the exact title and PE 789.734, but the briefing content was not accessible."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is supplied; this is an EP committee briefing/document, not a DOI-identified journal work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "found",
+            "note": "Exact-title search returned the European Parliament Research listing and an IMCO committee feed entry for “Briefing – Tax incentives for SMEs to promote innovation and R&D in the EU – PE 789.734”."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "found",
+            "note": "Search for title + PE 789.734 + 7 December 2026 confirmed the document identity and date; substantive briefing text was not recovered."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "Checked the European Parliament Research site and IMCO committee RSS feed; listing exists, but no accessible matching briefing PDF/full text was retrieved. A separate 2025 EP study on tax incentives was found but is not the claimed 2026 briefing and was not substituted."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "Hard-final broader searches for PE 789.734, distinctive title fragments and European Parliament committee document records found only the listing/feed and an earlier 2025 study with a different title and identifier; no matching 2026 document body."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.europarl.europa.eu/rss/committee/imco/en.xml",
+            "title": "European Parliament IMCO committee feed listing PE 789.734",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Third-attempt hard-final pass completed: exact title/document number, official EP research listing and IMCO feed checked; broader searches and the older EP study were cross-checked. Matching substantive 2026 briefing remains inaccessible."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The 7 December 2026 European Parliament briefing is identifiable by title and document number PE 789.734, but the matching briefing text could not be recovered after the hard-final search. A distinct 2025 EP study was not substituted for it."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEFGT0JZNXd0YVY2d0lBQWVZbmJJdURtRFQ4ZmxwLWpyWXhXV3RNSUk5MGdobDdEbVJucUlzYnktMGxnZ0ZGT0dYNzdoenRoOWZyeVEzbUtSd1JtTm9IT3lId1FQLS1sTTJhaU54cWVsN3V4Q1k1SFVLblhBWG9na19kRkg?oc=5",
+      "source_hash": "24ff7980",
+      "identity_hash": "188321ba99c9a690",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Supplied Google News redirect was not the article body; canonical Financial Times article identified."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline search found the canonical FT article."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Search result and FT article confirm publication on 9 December 2026 and the article’s European space capability focus."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Financial Times publisher search result returned the substantive article text; canonical FT page opened and confirmed the same title, though the page itself is subscription-gated."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Hard-final broader searches using title fragments, FT correspondent Sylvia Pfeifer and distinctive project references corroborated the article and its underlying announced projects."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.ft.com/content/07184e6f-0709-4f6c-8615-d0d61c946e14",
+            "title": "Europe’s space odyssey to escape Musk’s orbit",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Third-attempt hard-final pass completed. FT full article text was available through publisher search output; canonical FT page confirmed identity but is paywalled. Cross-checks covered the headline, author and cited programme/project names."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The FT article substantiates a current European space-capability shift through ESA funding, national investment plans, satellite constellations, launch manufacturing and defence-space programmes. It also documents continuing reliance on US infrastructure and European fragmentation, preserving the distinction between plans and achieved capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe expands space infrastructure to reduce dependence",
+      "reader_what": "European institutions, governments and companies are investing in satellite, launch and defence-space capabilities.",
+      "reader_why": "The development directly concerns Europe’s strategic technology infrastructure and external dependencies.",
+      "reader_more": "The article reports a record €22.3 billion ESA commitment through 2028, the EU Iris² constellation, expansion of OneWeb and new European launch manufacturing. It also identifies gaps in satellite numbers, launch capacity and missile-warning systems, and warns that parallel national programmes may duplicate infrastructure. Dependence on US systems is expected to persist for years.",
+      "deep_analysis": {
+        "work_kind": "current strategic technology and industrial capability development",
+        "research_question": "How is Europe attempting to reduce dependence on US space infrastructure and launch services?",
+        "main_finding": "European actors are expanding satellite, launch, communications and defence-space capabilities through new investment and projects, while significant dependence on US infrastructure and fragmented national programmes persist.",
+        "method_or_basis": "Financial Times reporting based on announced ESA commitments, national programmes, company projects and interviews with industry executives and analysts.",
+        "qualification": "The article documents announced commitments, projects and investment plans; it also notes persistent capability gaps and fragmented national programmes. These do not amount to completed strategic autonomy.",
+        "radar_relevance": "Direct evidence of European space infrastructure, industrial capacity, investment and strategic dependencies.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Space Agency member states and European governments",
+            "class": "other"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The article documents announced commitments, projects and investment plans; it also notes persistent capability gaps and fragmented national programmes. These do not amount to completed strategic autonomy.",
+          "text": "ESA member states committed a record €22.3 billion through 2028, while European national and company projects are expanding space infrastructure and launch capabilities.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:cf1f875c1f7390dc",
+      "source_hash": "ee344f7a",
+      "identity_hash": "f2e6d00b89d756c7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "DOI resolves to the Emerald publisher record; title, author, journal, volume, pages and DOI match."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI 10.1108/FS-12-2023-0252 confirmed on publisher page."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title confirmed on Emerald publisher page."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Publisher page confirms Jan Kleňha, Foresight 27(5), pages 956–969, 2025; online publication history shown."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.emerald.com/fs/article-abstract/27/5/956/1249711/Participation-in-strategic-foresight-feasibility?redirectedFrom=fulltext",
+            "title": "Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher record and substantive abstract inspected; full article access was not available, and the conclusion is explicitly limited to the first ex post evaluation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_TRANSFERABLE_METHOD",
+        "reason": "The publisher abstract verifies a comparative ex post evaluation of nonexpert participation versus expert Delphi in a government foresight study. This is a transferable methodological finding about how participatory methods can complement expert-based foresight; it is historical method evidence, not a current EU development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Nonexpert participation in strategic foresight",
+      "reader_what": "A Czech government study found that aggregated nonexpert estimates slightly outperformed expert Delphi rankings in one evaluation.",
+      "reader_why": "It offers historical evidence about combining public participation and expert input in foresight.",
+      "reader_more": "The study compared hundreds of online questionnaire estimates with a multi-round Delphi panel of selected experts. A simple aggregate ranking of nonexperts performed slightly better in estimating future megatrend importance. The authors caution that further evaluations are needed to establish validity.",
+      "deep_analysis": {
+        "work_kind": "historical foresight-method evaluation study",
+        "research_question": "Can participatory nonexpert methods improve the quality of strategic foresight outcomes compared with expert-based methods?",
+        "main_finding": "In one Czech government foresight exercise, a simple aggregate ranking of hundreds of nonexpert estimates performed slightly better against evaluation data than a multi-round Delphi ranking by selected experts.",
+        "method_or_basis": "Comparative ex post evaluation of a 2021 government foresight exercise using an online nonexpert questionnaire and a multi-round expert Delphi study; comparison against subsequent evaluation data.",
+        "qualification": "The comparison is an initial ex post evaluation of one Czech government foresight exercise; the authors explicitly call for more evaluations before generalising.",
+        "radar_relevance": "A reusable historical finding about participatory input and expert/nonexpert combination in strategic foresight practice.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "methods.foresight",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Jan Kleňha",
+            "class": "other"
+          },
+          "mechanism": "evaluates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2025",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The comparison is an initial ex post evaluation of one Czech government foresight exercise; the authors explicitly call for more evaluations before generalising.",
+          "text": "Kleňha compared nonexpert participatory estimates with expert Delphi estimates in an ex post evaluation of a Czech government foresight exercise.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:4f3e7a0b16309af7",
+      "source_hash": "ff8be497",
+      "identity_hash": "6b6f3bd73ec58ac8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Taylor & Francis publisher chapter page identified via DOI; supplied DOI and chapter title match."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI 10.4324/9780429351846-11 matches the Routledge chapter record and ISBN 9780429351846."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title confirmed on the IHS institutional repository and publisher chapter record."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "IHS repository confirms Dagmar Rychnovská, 2020, in the Routledge edited volume Emerging Security Technologies and EU Governance."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "IHS Vienna institutional repository record and Routledge publisher identity/abstract inspected; repository confirms book contribution and official publisher link."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://irihs.ihs.ac.at/id/eprint/5375/",
+            "title": "IHS Vienna repository record: Security meets science governance",
+            "evidence_used": true
+          },
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9780429351846-11/security-meets-science-governance-dagmar-rychnovsk%C3%A1",
+            "title": "Routledge chapter: Security meets science governance",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity cross-checked through IHS institutional repository and Routledge DOI record; only publisher abstract-level substantive content was accessible."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The publisher abstract and institutional repository verify a scholarly chapter specifically about EU dual-use research governance. It qualifies as historical Strand A Route 3 evidence on research-system governance and security practices, without implying measured policy effects."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU governance of dual-use research",
+      "reader_what": "The chapter analyses how security concerns shape the governance of dual-use research in the EU.",
+      "reader_why": "It provides historical context on research-security governance and the politics of science expertise.",
+      "reader_more": "The author uses critical security studies to examine changing interpretations of dual-use research, including life-sciences risks and proliferation concerns. The chapter outlines the EU approach and novel security practices in European research projects. The accessible abstract does not establish the effects of those practices.",
+      "deep_analysis": {
+        "work_kind": "historical scholarly book chapter / conceptual analysis",
+        "research_question": "How is dual-use research problematised and governed within EU research and security policy?",
+        "main_finding": "The chapter analyses EU dual-use research governance at the intersection of changing international security interpretations, proliferation concerns and controversies over potentially dangerous life-sciences research.",
+        "method_or_basis": "Critical security studies perspective; conceptual analysis of shifting meanings and practices of dual-use governance, with an overview of EU approaches and novel security practices in European research projects.",
+        "qualification": "The chapter is a conceptual analysis of EU dual-use research governance; the accessible abstract does not establish measured policy effects or implementation outcomes.",
+        "radar_relevance": "Historical evidence on the evolution of EU research-security governance and the relationship between security expertise and research and innovation governance.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research_security.screening",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "governs",
+          "direction": "expands",
+          "status": "in_force",
+          "status_date": "2020",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The chapter is a conceptual analysis of EU dual-use research governance; the accessible abstract does not establish measured policy effects or implementation outcomes.",
+          "text": "Rychnovská analysed the EU’s approach to identifying and governing dual-use research and the security practices introduced in European research projects.",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}
