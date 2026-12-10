@@ -1,7 +1,7 @@
 {
   "version": 1,
   "profile": "radar-admission-v1",
-  "updated_at": "2026-12-09T20:40:12Z",
+  "updated_at": "2026-12-10T11:01:20Z",
   "records": {
     "link:https://doi.org/10.55186/25876740_2026_69_3_373": {
       "decision": "drop",
@@ -54595,6 +54595,102 @@
       "updated_at": "2026-12-09T20:40:12Z",
       "deep_scan_package_id": "worker-b-20261209T182355Z-3f1e9b889f9a",
       "verification_note": "The article’s central subject is the EU’s broad geopolitical quest for strategic autonomy and the dependencies it creates; R&I systems or strategic technology capacity are not the substantive focus.",
+      "duplicate_of": ""
+    },
+    "link:https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/": {
+      "decision": "drop",
+      "target_strand": "A",
+      "reason_code": "A_RI_GATE_FAILED",
+      "reason": "The full ECFR policy brief is a proposal for EU institutional and treaty reform across capacity to act, security/defence, enlargement and values. Route 1 (strategic environment) was checked, but its references to AI, energy and industrial capacity are contextual examples rather than substantive R&I analysis; Route 2 (European R&I trajectories) and Route 3 (research-system research) are not met. The work is relevant EU governance analysis, but not a substantive European R&I evidence product.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:14Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "Identity cross-checked against ECFR publisher page; full text read. The paper proposes four institutional reform scenarios but does not study R&I system mechanisms as its central subject.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw?oc=5": {
+      "decision": "keep",
+      "target_strand": "C",
+      "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+      "reason": "The verified regional permit refusal is a substantive development in European data-centre siting and energy constraints. The article explicitly connects local permitting resistance to the EU’s stated goal of tripling data-centre capacity; the decision is local, not an EU-wide policy change.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "Euronews article and statements attributed to Walloon authorities inspected; the claimed EU-wide capacity effects remain prospective.",
+      "duplicate_of": ""
+    },
+    "link:https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_EU_RI_CONNECTION_NOT_ESTABLISHED",
+      "reason": "The article verifies that Hungary’s Integrity Authority presented an AI-assisted risk-flagging tool for EU-funded procurement and that it flagged 85 of about 1,300 procedures for expert review. Route C was tested: this is a public-procurement integrity application, not a demonstrated change to EU R&I policy, research capability, technology supply, or research funding. The authority reported no overall count of alerts resulting in confirmed irregularities.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "The article supports the existence and limited function of the AI flagging system, but not an EU R&I-system connection sufficient for Strand C.",
+      "duplicate_of": ""
+    },
+    "link:https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en": {
+      "decision": "keep",
+      "target_strand": "C",
+      "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+      "reason": "The Commission announcement and full work plan verify a newly adopted 2027–2028 implementation programme with specific analytical and coordination tasks for zero-emission aviation. The work plan connects directly to European aviation technology, energy infrastructure, finance and workforce capability.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "Commission announcement and full Commission-hosted plan inspected; adoption date and planned status distinguished from completed outcomes.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5": {
+      "decision": "drop",
+      "target_strand": "C",
+      "reason_code": "C_EU_RI_CONNECTION_NOT_ESTABLISHED",
+      "reason": "The Financial Times article reports alleged smuggling routes for Nvidia chips through European countries after US enforcement disrupted routes elsewhere. The report notes that the trade violates US export controls and may breach European customs or dual-use rules, but it does not establish a specific EU regulatory action, confirmed EU-law breach, or direct change to European R&I capability. The geographic transit route alone is insufficient for Strand C.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "The FT source supports a reported transit route and possible legal exposure, not a verified EU R&I development or confirmed breach.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJzUWxTVXBLci1rZG5fODNEMmo5eDNTc1U2SS1YQkZQajJxWWd6WFdjc3pJYUNESm9sQWZXMnFyNDBpRmN4aTdZM0Fvek5ubFVNdDB3WmxrRGpWWDdPSy1LNHM5RmFrR1N1N1JkN1NablAxVy1NRU1FdkNiSktTQ3E4VjVoeDliY2VKU1loWHg0STdsVGtaYTZmcWpnOHJaY3ZHa2thNU9hdWxHWEV2WFpydWZjOXBfbVJGTlBfclBFY3Zsb3RxMkFUcGJEUQ?oc=5": {
+      "decision": "keep",
+      "target_strand": "C",
+      "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+      "reason": "The European Parliament’s official budget page confirms adoption of the 2027 budget and a €21.5 million top-up for Horizon Europe. This is a new formal funding allocation with a direct EU R&I connection.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:18Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "Official European Parliament budget summary inspected; the amount and adopted status are directly stated.",
+      "duplicate_of": ""
+    },
+    "link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5": {
+      "decision": "needs_manual_verification",
+      "target_strand": "",
+      "reason_code": "NEEDS_MANUAL_VERIFICATION",
+      "reason": "Identity is credible, but substantive evidence remained inaccessible after three validated Deep Scan recovery passes; excluded from active reasoning until hands-on verification supplies materially new access.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:18Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "Third-attempt hard-final pass completed: exact title/document number, official EP research listing and IMCO feed checked; broader searches and the older EP study were cross-checked. Matching substantive 2026 briefing remains inaccessible.",
+      "recovery_attempts": 3
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEFGT0JZNXd0YVY2d0lBQWVZbmJJdURtRFQ4ZmxwLWpyWXhXV3RNSUk5MGdobDdEbVJucUlzYnktMGxnZ0ZGT0dYNzdoenRoOWZyeVEzbUtSd1JtTm9IT3lId1FQLS1sTTJhaU54cWVsN3V4Q1k1SFVLblhBWG9na19kRkg?oc=5": {
+      "decision": "keep",
+      "target_strand": "C",
+      "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+      "reason": "The FT article substantiates a current European space-capability shift through ESA funding, national investment plans, satellite constellations, launch manufacturing and defence-space programmes. It also documents continuing reliance on US infrastructure and European fragmentation, preserving the distinction between plans and achieved capability.",
+      "source": "deep_scan_v2",
+      "corpus_scope": "main",
+      "updated_at": "2026-12-10T11:01:19Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "verification_note": "Third-attempt hard-final pass completed. FT full article text was available through publisher search output; canonical FT page confirmed identity but is paywalled. Cross-checks covered the headline, author and cited programme/project names.",
       "duplicate_of": ""
     }
   }

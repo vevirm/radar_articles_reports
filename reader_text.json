@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-12-09T20:40:12Z",
+  "generated_at": "2026-12-10T11:01:20Z",
   "records": {
     "link:https://doi.org/10.1057/s41599-026-08819-z": {
       "profile": "deep-reader-v2-authoritative",
@@ -377006,8 +377006,597 @@
       "deep_scan_package_id": "worker-b-20261209T182355Z-3f1e9b889f9a",
       "claims": [],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "0482783d",
+      "identity_hash": "590b7f754c1d8f2f",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "confidence": "low",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/ — publisher page and full policy-brief text inspected; title, authors and 8 Dec 2026 date match."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+            "title": "The jungle playbook: How the EU can adapt to survive",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Identity cross-checked against ECFR publisher page; full text read. The paper proposes four institutional reform scenarios but does not study R&I system mechanisms as its central subject."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_RI_GATE_FAILED",
+        "reason": "The full ECFR policy brief is a proposal for EU institutional and treaty reform across capacity to act, security/defence, enlargement and values. Route 1 (strategic environment) was checked, but its references to AI, energy and industrial capacity are contextual examples rather than substantive R&I analysis; Route 2 (European R&I trajectories) and Route 3 (research-system research) are not met. The work is relevant EU governance analysis, but not a substantive European R&I evidence product."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:14Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "d5517b45",
+      "identity_hash": "2f1406a08ae3af16",
+      "reader_title": "Wallonia rejects Google data-centre permit",
+      "reader_what": "Walloon authorities rejected Google’s Ecaussinnes data-centre permit after the application was revised.",
+      "reader_why": "The decision illustrates the permitting and energy constraints facing Europe’s planned compute-capacity expansion.",
+      "reader_more": "The application’s stated energy requirement rose from 62 MW to 160 MW. Walloon authorities described the application as incomplete and fragmented. The article links the local decision to the EU ambition to triple data-centre capacity over seven years, while noting concerns about electricity, water and pollution.",
+      "deep_analysis": {
+        "work_kind": "current development / reported planning decision",
+        "research_question": "Whether a second Google data-centre project in Wallonia received permission.",
+        "main_finding": "Walloon authorities rejected Google’s Ecaussinnes data-centre permit after the application was substantially revised, including an increase in stated energy use from 62 MW to 160 MW.",
+        "method_or_basis": "Euronews reporting citing Walloon authorities and AFP; article places the decision in the context of the EU objective to triple data-centre capacity.",
+        "qualification": "The permit refusal is a national/regional planning decision; the article does not establish a change to EU-wide data-centre capacity or policy outcomes.",
+        "radar_relevance": "A concrete European permitting and energy-supply constraint affecting hyperscale compute infrastructure, with an explicit EU capacity-policy connection.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Euronews article opened; title, byline Simon Ormiston and 9 December 2026 date confirmed."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline located on Euronews article page."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Article page confirms author and publication date; it describes the Walloon permit decision and EU data-centre capacity target."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.euronews.com/2026/12/09/belgium-blocks-second-google-data-centre-in-under-two-weeks",
+            "title": "Belgium blocks second Google data centre in under two weeks",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Euronews article and statements attributed to Walloon authorities inspected; the claimed EU-wide capacity effects remain prospective."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The verified regional permit refusal is a substantive development in European data-centre siting and energy constraints. The article explicitly connects local permitting resistance to the EU’s stated goal of tripling data-centre capacity; the decision is local, not an EU-wide policy change."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [
+        {
+          "object": "datacentre.permitting",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Walloon regional authorities",
+            "class": "member_state"
+          },
+          "mechanism": "restricts",
+          "direction": "contracts",
+          "status": "adopted",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "BE"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The permit refusal is a national/regional planning decision; the article does not establish a change to EU-wide data-centre capacity or policy outcomes.",
+          "text": "Walloon authorities rejected Google’s permit application for a data centre in Ecaussinnes, Belgium.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:2f1406a08ae3af16:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "a14c8042",
+      "identity_hash": "56dc4569443753a6",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "confidence": "low",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders — Euronews article inspected; figures and qualification verified."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders",
+            "title": "Hungary’s Integrity Authority uses AI to flag corruption risks in EU-funded tenders",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article supports the existence and limited function of the AI flagging system, but not an EU R&I-system connection sufficient for Strand C."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_EU_RI_CONNECTION_NOT_ESTABLISHED",
+        "reason": "The article verifies that Hungary’s Integrity Authority presented an AI-assisted risk-flagging tool for EU-funded procurement and that it flagged 85 of about 1,300 procedures for expert review. Route C was tested: this is a public-procurement integrity application, not a demonstrated change to EU R&I policy, research capability, technology supply, or research funding. The authority reported no overall count of alerts resulting in confirmed irregularities."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "a5cc6871",
+      "identity_hash": "0d05b0366db8ac2f",
+      "reader_title": "AZEA adopts its 2027–2028 zero-emission aviation work plan",
+      "reader_what": "AZEA adopted a two-year plan to advance hybrid, electric and hydrogen aviation in Europe.",
+      "reader_why": "It coordinates technology, infrastructure, finance and workforce work across the European aviation ecosystem.",
+      "reader_more": "The plan retains six working groups aligned with the roadmap pillars and launches a task force on lighter-than-air technology. It sets tasks for aircraft industrialisation, energy hubs, hydrogen supply, airport readiness, finance and workforce needs. These are planned deliverables for 2027–2028, not evidence that the technologies are already deployed.",
+      "deep_analysis": {
+        "work_kind": "EU-supported aviation innovation alliance work plan",
+        "research_question": "What activities will AZEA undertake in 2027–2028 to implement its zero-emission aviation roadmap?",
+        "main_finding": "The adopted plan maintains six working groups, launches a task force on lighter-than-air technology and schedules analysis, collaboration and investment activities supporting hybrid, electric and hydrogen aviation.",
+        "method_or_basis": "Official Commission-hosted work plan listing working-group objectives, tasks, deliverables and timelines; the Steering Committee adopted it on 4 December 2026.",
+        "qualification": "The work plan is an adopted alliance programme for 2027–2028; its tasks and deliverables are planned activities, not completed results or guaranteed aircraft deployment.",
+        "radar_relevance": "A new EU-linked aviation innovation coordination and implementation plan addressing aircraft production, energy/hydrogen supply, infrastructure readiness, supply chains, finance and workforce.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "European Commission DG DEFIS announcement opened; title, publication date and link to work plan confirmed."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected the Commission-hosted AZEA Work Plan 2027–2028 PDF supplied through the official page; full plan and adoption details read."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title confirmed on the Commission announcement and PDF cover."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Commission DG DEFIS issued the announcement on 8 Dec 2026; PDF dated December 2026 and adopted by AZEA Steering Committee on 4 Dec 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://defence-industry-space.ec.europa.eu/document/download/2d76493a-16c1-4ecc-9be4-573b164058ba_en?filename=Final+AZEA+Work+Plan+2027_2028.pdf",
+            "title": "Alliance for Zero-Emission Aviation: Work Plan 2027–2028",
+            "evidence_used": true
+          },
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en",
+            "title": "AZEA presents its Work Plan 2027–2028",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Commission announcement and full Commission-hosted plan inspected; adoption date and planned status distinguished from completed outcomes."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The Commission announcement and full work plan verify a newly adopted 2027–2028 implementation programme with specific analytical and coordination tasks for zero-emission aviation. The work plan connects directly to European aviation technology, energy infrastructure, finance and workforce capability."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [
+        {
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Alliance for Zero-Emission Aviation (AZEA)",
+            "class": "other"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The work plan is an adopted alliance programme for 2027–2028; its tasks and deliverables are planned activities, not completed results or guaranteed aircraft deployment.",
+          "text": "AZEA adopted a 2027–2028 work plan to coordinate implementation activities for hybrid, electric and hydrogen aviation in Europe.",
+          "confidence": "high",
+          "record_key": "link:https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:0d05b0366db8ac2f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "0d462e80",
+      "identity_hash": "46ca9fd2a6b9004c",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "confidence": "low",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Google News supplied URL did not provide the article body; the Financial Times article was identified by its canonical URL and exact headline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search found the Financial Times article and its canonical content URL."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "FT search result and FirstFT item confirm the 8 December 2026 story and its European transit-route subject."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "Opened the canonical FT article page; it is paywalled. The publisher’s FirstFT synopsis was inspected, but no confirmed EU enforcement action or legal finding was found."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+            "title": "Chinese smugglers reroute AI chips through Europe — Financial Times",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The FT source supports a reported transit route and possible legal exposure, not a verified EU R&I development or confirmed breach."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_EU_RI_CONNECTION_NOT_ESTABLISHED",
+        "reason": "The Financial Times article reports alleged smuggling routes for Nvidia chips through European countries after US enforcement disrupted routes elsewhere. The report notes that the trade violates US export controls and may breach European customs or dual-use rules, but it does not establish a specific EU regulatory action, confirmed EU-law breach, or direct change to European R&I capability. The geographic transit route alone is insufficient for Strand C."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:17Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJzUWxTVXBLci1rZG5fODNEMmo5eDNTc1U2SS1YQkZQajJxWWd6WFdjc3pJYUNESm9sQWZXMnFyNDBpRmN4aTdZM0Fvek5ubFVNdDB3WmxrRGpWWDdPSy1LNHM5RmFrR1N1N1JkN1NablAxVy1NRU1FdkNiSktTQ3E4VjVoeDliY2VKU1loWHg0STdsVGtaYTZmcWpnOHJaY3ZHa2thNU9hdWxHWEV2WFpydWZjOXBfbVJGTlBfclBFY3Zsb3RxMkFUcGJEUQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "92601653",
+      "identity_hash": "7af0623c0a4f83de",
+      "reader_title": "2027 EU budget adds funding to Horizon Europe",
+      "reader_what": "The adopted 2027 EU budget includes a €21.5 million increase for Horizon Europe.",
+      "reader_why": "It is a direct funding change for the EU research programme.",
+      "reader_more": "The overall budget provides €199.7 billion in commitments and €211.5 billion in payments. The Parliament page describes this as the final annual budget under the 2021–2027 multiannual financial framework. The Horizon Europe increase is one of the programme top-ups secured during budget negotiations.",
+      "deep_analysis": {
+        "work_kind": "adopted EU annual budget / institutional budgetary decision",
+        "research_question": "What changes were agreed in the 2027 EU annual budget?",
+        "main_finding": "The adopted 2027 budget sets commitments at €199.7bn and payments at €211.5bn and includes a €21.5m increase for Horizon Europe.",
+        "method_or_basis": "Official European Parliament Research summary of the adopted annual budget and the conciliation process with the Council.",
+        "qualification": "The 2027 budget is the final annual budget of the 2021–2027 MFF; the €21.5 million Horizon Europe top-up is a specific budget increase, not a change to the programme’s overall long-term design.",
+        "radar_relevance": "A formal EU funding allocation directly affecting the Horizon Europe research programme.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Supplied Google News redirect was not the underlying source; European Parliament Research official budget page located by headline and source identity."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Official Parliament Research page confirms the 2027 EU budget and adoption date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Official page dated 26 November 2026 and describes Parliament/Council budget agreement and programme top-ups."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "European Parliament Research page and budgetary-affairs materials inspected; page identifies Horizon Europe increase."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://research.europarl.europa.eu/home/topics/budgetary-affairs/BUDGET/eu-budget-2027.html",
+            "title": "The European Union’s budget for 2027",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official European Parliament budget summary inspected; the amount and adopted status are directly stated."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The European Parliament’s official budget page confirms adoption of the 2027 budget and a €21.5 million top-up for Horizon Europe. This is a new formal funding allocation with a direct EU R&I connection."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:18Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliament and Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "allocates",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The 2027 budget is the final annual budget of the 2021–2027 MFF; the €21.5 million Horizon Europe top-up is a specific budget increase, not a change to the programme’s overall long-term design.",
+          "text": "The adopted 2027 EU budget includes an additional €21.5 million for Horizon Europe.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJzUWxTVXBLci1rZG5fODNEMmo5eDNTc1U2SS1YQkZQajJxWWd6WFdjc3pJYUNESm9sQWZXMnFyNDBpRmN4aTdZM0Fvek5ubFVNdDB3WmxrRGpWWDdPSy1LNHM5RmFrR1N1N1JkN1NablAxVy1NRU1FdkNiSktTQ3E4VjVoeDliY2VKU1loWHg0STdsVGtaYTZmcWpnOHJaY3ZHa2thNU9hdWxHWEV2WFpydWZjOXBfbVJGTlBfclBFY3Zsb3RxMkFUcGJEUQ?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:7af0623c0a4f83de:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEFGT0JZNXd0YVY2d0lBQWVZbmJJdURtRFQ4ZmxwLWpyWXhXV3RNSUk5MGdobDdEbVJucUlzYnktMGxnZ0ZGT0dYNzdoenRoOWZyeVEzbUtSd1JtTm9IT3lId1FQLS1sTTJhaU54cWVsN3V4Q1k1SFVLblhBWG9na19kRkg?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "24ff7980",
+      "identity_hash": "188321ba99c9a690",
+      "reader_title": "Europe expands space infrastructure to reduce dependence",
+      "reader_what": "European institutions, governments and companies are investing in satellite, launch and defence-space capabilities.",
+      "reader_why": "The development directly concerns Europe’s strategic technology infrastructure and external dependencies.",
+      "reader_more": "The article reports a record €22.3 billion ESA commitment through 2028, the EU Iris² constellation, expansion of OneWeb and new European launch manufacturing. It also identifies gaps in satellite numbers, launch capacity and missile-warning systems, and warns that parallel national programmes may duplicate infrastructure. Dependence on US systems is expected to persist for years.",
+      "deep_analysis": {
+        "work_kind": "current strategic technology and industrial capability development",
+        "research_question": "How is Europe attempting to reduce dependence on US space infrastructure and launch services?",
+        "main_finding": "European actors are expanding satellite, launch, communications and defence-space capabilities through new investment and projects, while significant dependence on US infrastructure and fragmented national programmes persist.",
+        "method_or_basis": "Financial Times reporting based on announced ESA commitments, national programmes, company projects and interviews with industry executives and analysts.",
+        "qualification": "The article documents announced commitments, projects and investment plans; it also notes persistent capability gaps and fragmented national programmes. These do not amount to completed strategic autonomy.",
+        "radar_relevance": "Direct evidence of European space infrastructure, industrial capacity, investment and strategic dependencies.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "found",
+            "note": "Supplied Google News redirect was not the article body; canonical Financial Times article identified."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline search found the canonical FT article."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Search result and FT article confirm publication on 9 December 2026 and the article’s European space capability focus."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Financial Times publisher search result returned the substantive article text; canonical FT page opened and confirmed the same title, though the page itself is subscription-gated."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Hard-final broader searches using title fragments, FT correspondent Sylvia Pfeifer and distinctive project references corroborated the article and its underlying announced projects."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_or_publisher_source",
+            "url": "https://www.ft.com/content/07184e6f-0709-4f6c-8615-d0d61c946e14",
+            "title": "Europe’s space odyssey to escape Musk’s orbit",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Third-attempt hard-final pass completed. FT full article text was available through publisher search output; canonical FT page confirmed identity but is paywalled. Cross-checks covered the headline, author and cited programme/project names."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CONNECTION",
+        "reason": "The FT article substantiates a current European space-capability shift through ESA funding, national investment plans, satellite constellations, launch manufacturing and defence-space programmes. It also documents continuing reliance on US infrastructure and European fragmentation, preserving the distinction between plans and achieved capability."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-10T11:01:19Z",
+      "deep_scan_package_id": "worker-a-20261210T101059Z-847bfc1fabce",
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Space Agency member states and European governments",
+            "class": "other"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The article documents announced commitments, projects and investment plans; it also notes persistent capability gaps and fragmented national programmes. These do not amount to completed strategic autonomy.",
+          "text": "ESA member states committed a record €22.3 billion through 2028, while European national and company projects are expanding space infrastructure and launch capabilities.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNcEFGT0JZNXd0YVY2d0lBQWVZbmJJdURtRFQ4ZmxwLWpyWXhXV3RNSUk5MGdobDdEbVJucUlzYnktMGxnZ0ZGT0dYNzdoenRoOWZyeVEzbUtSd1JtTm9IT3lId1FQLS1sTTJhaU54cWVsN3V4Q1k1SFVLblhBWG9na19kRkg?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:188321ba99c9a690:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-12-09T20:40:12Z"
+  "claims_updated_at": "2026-12-10T11:01:20Z"
 }

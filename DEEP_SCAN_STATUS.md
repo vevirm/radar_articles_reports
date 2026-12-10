@@ -6,27 +6,23 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4533** (Main **2516** + Historical **2017**)
-- Automatic queue still needing V2 verification: **48** (Main **11** + Historical **37**)
-- Currently assigned to workers: **48** (Main **11** + Historical **37**)
+- Authoritative V2 verified: **4540** (Main **2523** + Historical **2017**)
+- Automatic queue still needing V2 verification: **40** (Main **3** + Historical **37**)
+- Currently assigned to workers: **40** (Main **3** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **58**
+- Hands-on verification needed: **59**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261210T101059Z-847bfc1fabce`
-- Assigned unresolved records: **13**
-  1. `link:https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/` — The jungle playbook: How the EU can adapt to survive – European Council on Foreign Relations
-  2. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
-  3. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
-  4. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS
-  5. `link:https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw?oc=5` — Belgium blocks second Google data centre in under two weeks
-  6. `link:https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders` — Hungary uses AI to flag corruption risks in EU-funded tenders
-  7. `link:https://defence-industry-space.ec.europa.eu/azea-presents-its-work-plan-2027-2028-occasion-8th-general-assembly-held-eurocontrol-2026-12-08_en` — AZEA presents its Work Plan 2027-2028 on the occasion of the 8th General Assembly held at EUROCONTROL
-  8. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxORzB1RjZjcU5Ka2JIVTNJdFdMd1pCZm9XbkhnX09laDYxWG9aMkJLQWtidWp6YVQyT244NFJFV2JPYkFOcXNFMExSRGlFdERWRS1kandJMV9fYXlDM29HckJaX1BCbjNmS1lVS3NDclhxaWs1amtJWVAyMHJTUkZ1c2J6cnY?oc=5` — Chinese smugglers reroute AI chips through Europe
-  - … plus 5 more in the package manifest
+- Current package: `worker-a-20261210T111602Z-e1a98835cc5c`
+- Assigned unresolved records: **5**
+  1. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
+  2. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
+  3. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS — recovery attempt 2/3
+  4. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment — recovery attempt 2/3
+  5. `historical:id:4f3e7a0b16309af7` — Security meets science governance — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261209T182355Z-3f1e9b889f9a`
@@ -107,3 +103,4 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5` — **European Research Area Act ‘must do more’** — attempts: 3/3 — Research Professional News — 2026-12-04T14:00Z — The Research Professional News headline and reported subheading are identifiable, but the article body could not be recovered. The Commission’s ERA Act proposal is a separate official source and cannot substitute for the article’s reported stakeholder reactions; defer. — https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2ptd25PX1lRRVFVTTJCOTZKbTJaTlJTcUZnUWxaRTNfUlg5UzFjQWtGSWUzOGNoQWgySUI4THN0cF9QVThaQ00wd250Vm9oNFN1SHhwMEVWRDJFdG4yWkVfeEtDVWZxdmFUTml3amdQWFpIUHI1cjVVM2JEVHlmaGVjSWZCUVJnTk13UEh3WUdMaU9NVDd4Zms0WEtHU1RIT0hoMjgwemUyNzVwWFJnek10QzBCUQ?oc=5
 - `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — **Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says** — attempts: 3/3 — Bloomberg — 2026-12-02T12:32Z — Identity is corroborated by Bloomberg’s own Money listing, but the assigned article body could not be recovered; title-level information is insufficient to judge Radar relevance. — https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5
 - `link:https://doi.org/10.1016/j.tifs.2026.106290` — **HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS** — attempts: 3/3 — Trends in Food Science & Technology — 2026-12-01 — The DOI and bibliographic identity are corroborated, but no abstract or article text is available from the publisher or trusted repositories; relevance cannot be assessed from title alone. — https://doi.org/10.1016/j.tifs.2026.106290
+- `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5` — **Tax incentives for SMEs to promote innovation and R&D in the EU** — attempts: 3/3 — European Parliament — 2026-12-07T13:08Z — The 7 December 2026 European Parliament briefing is identifiable by title and document number PE 789.734, but the matching briefing text could not be recovered after the hard-final search. A distinct 2025 EP study was not substituted for it. — https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5
