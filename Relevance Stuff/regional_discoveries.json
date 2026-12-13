@@ -1,8 +1,8 @@
 {
   "profile_version": "v5-critical-technologies-regional-priorities-25m",
-  "batch_id": "relevance-20261212T224736Z",
+  "batch_id": "relevance-20261213T005535Z",
   "source_document": "OpenAlex and Crossref DOI-bearing, venue-identified publications; leads only",
-  "compiled_at": "2026-12-12T23:12:38.124139+00:00",
+  "compiled_at": "2026-12-13T01:20:37.000202+00:00",
   "policy": {
     "admission": "Separate global R&I Deep Scan must independently verify aboutness, source integrity and future R&I significance; indexed leads are never auto-admitted",
     "topic_anchor": "Every critical technology gets BOTH EU-centred source-subject and geography-neutral global discovery queries; CELAC, UfM, Africa and ASEAN keep scoped priorities. EU source evidence is unverified until independent Deep Scan; global studies can qualify through substantiated potential EU significance.",
@@ -158803,106 +158803,107 @@
   "work_count": 5002,
   "discovery_stats": {
     "policy_focus_topics": 24,
-    "requests": 270,
-    "crossref_queries_completed": 135,
-    "already_seen_doi_or_radar_work": 889,
-    "openalex_queries_completed": 135,
-    "already_seen_title_and_venue": 10,
-    "candidate_matches": 3,
-    "unique_publication_venues": 3,
-    "publication_venues_previously_seen": 3,
-    "candidate_openalex": 3,
+    "requests": 216,
+    "openalex_queries_completed": 107,
+    "already_seen_doi_or_radar_work": 726,
+    "crossref_queries_completed": 108,
+    "already_seen_title_and_venue": 7,
+    "openalex_http_error": 1,
+    "crossref_network_or_payload_error": 1,
+    "unique_publication_venues": 0,
+    "publication_venues_previously_seen": 0,
+    "candidate_openalex": 0,
     "candidate_crossref": 0,
-    "outside_eu_uk_candidates": 3,
+    "outside_eu_uk_candidates": 0,
     "eu_uk_candidates": 0,
     "eu_subject_evidence_candidates": 0,
-    "global_technology_eu_implications_to_assess": 3,
-    "unique_focus_topics": 2,
-    "unique_focus_places": 1,
+    "global_technology_eu_implications_to_assess": 0,
+    "unique_focus_topics": 0,
+    "unique_focus_places": 0,
     "seconds_spent_discovering": 1500.03,
-    "successful_requests": 270,
-    "coverage_buckets": 1,
+    "successful_requests": 215,
+    "coverage_buckets": 0,
     "priority_funnel": {
       "Critical technology: Advanced semiconductors": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 64,
+        "successful_requests": 11,
+        "retrieved_works": 245,
+        "matching_works_before_deduplication": 50,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Critical technology: Artificial intelligence": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 107,
-        "fresh_matches_before_selection": 2,
-        "selected_new_candidates": 2
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 81,
+        "fresh_matches_before_selection": 0,
+        "selected_new_candidates": 0
       },
       "Critical technology: Quantum technologies": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 76,
-        "fresh_matches_before_selection": 0,
-        "selected_new_candidates": 0
-      },
-      "Critical technology: Biotechnologies": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 67,
-        "fresh_matches_before_selection": 0,
-        "selected_new_candidates": 0
-      },
-      "Critical technology: Advanced connectivity, navigation and digital technologies": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 57,
-        "fresh_matches_before_selection": 0,
-        "selected_new_candidates": 0
-      },
-      "Critical technology: Advanced sensing technologies": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 81,
-        "fresh_matches_before_selection": 1,
-        "selected_new_candidates": 1
-      },
-      "Critical technology: Space and propulsion technologies": {
-        "successful_requests": 16,
-        "retrieved_works": 344,
+        "successful_requests": 12,
+        "retrieved_works": 270,
         "matching_works_before_deduplication": 66,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
+      "Critical technology: Biotechnologies": {
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 44,
+        "fresh_matches_before_selection": 0,
+        "selected_new_candidates": 0
+      },
+      "Critical technology: Advanced connectivity, navigation and digital technologies": {
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 47,
+        "fresh_matches_before_selection": 0,
+        "selected_new_candidates": 0
+      },
+      "Critical technology: Advanced sensing technologies": {
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 51,
+        "fresh_matches_before_selection": 0,
+        "selected_new_candidates": 0
+      },
+      "Critical technology: Space and propulsion technologies": {
+        "successful_requests": 12,
+        "retrieved_works": 254,
+        "matching_works_before_deduplication": 55,
+        "fresh_matches_before_selection": 0,
+        "selected_new_candidates": 0
+      },
       "Critical technology: Energy technologies": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 77,
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 69,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Critical technology: Robotics and autonomous systems": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 73,
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 53,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Critical technology: Advanced materials, manufacturing and recycling technologies": {
-        "successful_requests": 16,
-        "retrieved_works": 360,
-        "matching_works_before_deduplication": 87,
+        "successful_requests": 12,
+        "retrieved_works": 270,
+        "matching_works_before_deduplication": 66,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "CELAC: Climate change, environmental sustainability and energy transition": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
-        "matching_works_before_deduplication": 11,
+        "successful_requests": 6,
+        "retrieved_works": 135,
+        "matching_works_before_deduplication": 12,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "CELAC: AI in Science": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
+        "successful_requests": 6,
+        "retrieved_works": 135,
         "matching_works_before_deduplication": 0,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
@@ -158910,84 +158911,84 @@
       "CELAC: Health": {
         "successful_requests": 6,
         "retrieved_works": 135,
-        "matching_works_before_deduplication": 6,
+        "matching_works_before_deduplication": 8,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Union for the Mediterranean: Climate change": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
-        "matching_works_before_deduplication": 24,
+        "successful_requests": 6,
+        "retrieved_works": 135,
+        "matching_works_before_deduplication": 14,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Union for the Mediterranean: Renewable energies": {
         "successful_requests": 8,
         "retrieved_works": 180,
-        "matching_works_before_deduplication": 19,
+        "matching_works_before_deduplication": 20,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Union for the Mediterranean: Health": {
         "successful_requests": 8,
         "retrieved_works": 180,
-        "matching_works_before_deduplication": 6,
+        "matching_works_before_deduplication": 2,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Africa: Innovation and technology": {
         "successful_requests": 8,
         "retrieved_works": 180,
-        "matching_works_before_deduplication": 2,
+        "matching_works_before_deduplication": 17,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Africa: Green transition": {
         "successful_requests": 8,
         "retrieved_works": 180,
-        "matching_works_before_deduplication": 34,
+        "matching_works_before_deduplication": 35,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Africa: Public health": {
         "successful_requests": 8,
         "retrieved_works": 180,
-        "matching_works_before_deduplication": 32,
+        "matching_works_before_deduplication": 27,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "Africa: Capacities for science and higher education": {
         "successful_requests": 8,
         "retrieved_works": 180,
-        "matching_works_before_deduplication": 5,
+        "matching_works_before_deduplication": 14,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "ASEAN: Green technologies": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
-        "matching_works_before_deduplication": 6,
+        "successful_requests": 6,
+        "retrieved_works": 135,
+        "matching_works_before_deduplication": 1,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "ASEAN: Space cooperation": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
+        "successful_requests": 6,
+        "retrieved_works": 135,
         "matching_works_before_deduplication": 0,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "ASEAN: Marine science": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
-        "matching_works_before_deduplication": 1,
+        "successful_requests": 6,
+        "retrieved_works": 135,
+        "matching_works_before_deduplication": 0,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       },
       "ASEAN: Mobility": {
-        "successful_requests": 8,
-        "retrieved_works": 180,
-        "matching_works_before_deduplication": 2,
+        "successful_requests": 6,
+        "retrieved_works": 135,
+        "matching_works_before_deduplication": 1,
         "fresh_matches_before_selection": 0,
         "selected_new_candidates": 0
       }
@@ -158995,6 +158996,6 @@
     "cumulative_regional_leads": 5002
   },
   "archive_mode": "cumulative-doi-deduplicated",
-  "rotation_index": 124765,
-  "latest_batch_work_count": 3
+  "rotation_index": 124766,
+  "latest_batch_work_count": 0
 }
