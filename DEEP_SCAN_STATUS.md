@@ -16,7 +16,7 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261215T124053Z-473f23c5eeb5`
+- Current package: `worker-a-20261215T131801Z-473f23c5eeb5`
 - Assigned unresolved records: **23**
   1. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
   2. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
