@@ -7,26 +7,39 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4540** (Main **2523** + Historical **2017**)
-- Automatic queue still needing V2 verification: **40** (Main **3** + Historical **37**)
-- Currently assigned to workers: **40** (Main **3** + Historical **37**)
+- Automatic queue still needing V2 verification: **129** (Main **72** + Historical **57**)
+- Currently assigned to workers: **107** (Main **69** + Historical **38**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **59**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **22**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261210T111602Z-e1a98835cc5c`
-- Assigned unresolved records: **5**
-  1. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
-  2. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
-  3. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS — recovery attempt 2/3
-  4. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment — recovery attempt 2/3
-  5. `historical:id:4f3e7a0b16309af7` — Security meets science governance — recovery attempt 2/3
+- Current package: `worker-a-20261215T091907Z-b6887ea09385`
+- Assigned unresolved records: **36**
+  1. `link:https://doi.org/10.2478/ie-2026-0054` — Chips Act 2.0 – A Game Changer?
+  2. `link:https://doi.org/10.1080/10584609.2026.2763436` — A Taxonomy of Artificial Intelligence (AI) Systems: Classifying Functions, Approaches, Capabilities, and Explainability (FACE)
+  3. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=75cc6c32-f4c2-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/858 of the European Parliament and of the Council for the purposes of strengthening the resilience of the internal market against certain risks affecting its economic security - Publications Office of the EU
+  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=57f05b87-f3eb-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directive (EU) 2016/943 of the European Parliament and of the Council on the protection of undisclosed know-how and business information (trade secrets) against their unlawful acquisition, use and disclosure for the purposes of strengthening the resilience of the Internal Market against certain risks affecting its economic security - Publications Office of the EU
+  5. `link:https://allea.org/reic-advances-next-revision-of-the-european-code-of-conduct-for-research-integrity/` — ALLEA’s Research Ethics and Integrity Council advances the next revision of the European Code of Conduct for Research Integrity - ALLEA
+  6. `link:https://www.clean-hydrogen.europa.eu/european-hydrogen-week/european-hydrogen-week-2026/eu-hydrogen-innovation-forum_en` — EU Hydrogen Innovation Forum
+  7. `link:https://merics.org/sites/default/files/2026-12/MERICS%20China%20Industries%20Template%20Q4%202026.pdf` — New energy vehicles + Pharmaceutical innovation + SMEs
+  8. `link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149159` — Quantum Technologies for Earth Observation
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261209T182355Z-3f1e9b889f9a`
-- Assigned unresolved records: **0**
+- Current package: `worker-b-20261215T091921Z-bc53cef33dbd`
+- Assigned unresolved records: **36**
+  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=5a011671-f4b3-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Directive (EU) 2016/943 of the European Parliament and of the Council on the protection of undisclosed know-how and business information (trade secrets) against their unlawful acquisition, use and disclosure for the purposes of strengthening the resilience of the Internal Market against certain risks affecting its economic security - Publications Office of the EU
+  2. `link:https://news.google.com/rss/articles/CBMimgFBVV95cUxQWTEtbFlXX3NxbElXSE1IS2QwV0ozcGNER0ZDY00xZkZvcTRBdTFpTDJmcy1DWDZmUTdqTEtoVy1jU2NGRkgtb0FOVGpWTFNlbDdndm4tR1BkVjBpWnp6UzlHWnVXS2s2OFhYaW5NNThBN1dLMU9QWFhUa3dOMVVXVU56V3YwcVNRVDdkbm1QUTlPelNQYTl4RTRn?oc=5` — A report evaluates manipulation risks by AI models - Shaping Europe’s digital future
+  3. `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxOTGJWTmFzdnZtQVg2bU5VYWg5aVhPZXNUX2lZWkoyUE1kWWxDVkNGNFZ2OEVnalVCQzlRSThpRk1pa1BIdFVOaVB5ZmhRRkdyV25ySkdpdTJTd0FiRmhKOWl0ZkR2dVFpd3ByM1pjRnBFWkpjMUlLNVFiRUM5dU5QWVlEbEliZHkzMmgtbDBjMTE5RTNsckd6Q3JxME5JYjRLYnZhODlGSTVoUGtZZDdGVldsbGp6UQ?oc=5` — Europe's space agency seeks funds to kickstart human spaceflight programme
+  4. `link:https://doi.org/10.1177/20539517261473375` — Rebooting artificial intelligence: Insurgent Afrofuturism and speculative design
+  5. `link:https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5` — Finland's ICEYE accelerates push for European alternative to Musk's SpaceX
+  6. `link:https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWU1bTkxY1VxZm5ZR1N1dmxWdjRfc2Vyek95YkxxT3pnVXFreGlOR2ZkZTlEUm9yRTBQajNrSEd0UXJkTEg5THNoNXJUTVNQQ19NSDhQVUFldGViR0FFa252OTdiczNRYzRodmQ2N1JJSzZKck1IVGZ6ZjhRbERYb183bVRBYkdyZy1kYUQxQUM2WTVvQlNadUhLTEoyaGttaEJoYzVLYmptczFieXJsVlFteEFDZFJPWXc?oc=5` — EXCLUSIVE: China institute accused of spy links funds research across US, Europe
+  7. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxOZk9aTi1tQ0RRcHR6WjNyRUFLYjZJRWc3ZFBxZmtUTWFRbnE0dThVMHNicVVxVS1Fd0txcWxIZFgyY0ZXRXpWLU1hbWcyS3djdm1Xdmk2Z2JKcWlfQ09Rd1pzb05hUmk3QmhQcTdSN3hMVzkzemFzSlNwTFFEMGxGZXVGYUw?oc=5` — Europe seeks to halt global US controls on AI hardware
+  8. `link:https://news.google.com/rss/articles/CBMiggFBVV95cUxPNFRPY0xFRUpWUGxDd19UWk9aZ1BnN25zNTNKdGx6ZFdJUHRPWGt0SHlKSmxEZzQ0WlhzVVRJdjlQalJHNlN3dVpvbngxVVJ5OGs3MDdFVFBHLTJOMEFwTGVST08tNEZMOFh6TXRkNDRtd1R5TjhxZmFyM0wySklEbjFB?oc=5` — Dutch R&I organisations call for EIT to be scrapped
+  - … plus 28 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
