@@ -1,0 +1,2580 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261215T091907Z-b6887ea09385",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.2478/ie-2026-0054",
+      "source_hash": "217e32cf",
+      "identity_hash": "d861da2a69b78da3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://reference-global.com/download/article/10.2478/ie-2026-0054.pdf",
+            "title": "Chips Act 2.0 – A Game Changer?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article analyses the EU Chips Act 2.0 as an industrial and research-capacity instrument, including the challenge of converting investment and pilot-line support into durable European semiconductor capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Chips Act 2.0 and the semiconductor capacity gap",
+      "reader_what": "A policy analysis of the EU's renewed semiconductor strategy and its capacity-building instruments.",
+      "reader_why": "It directly concerns a critical technology and Europe's ability to turn research strengths into industrial capability.",
+      "reader_more": "The article is useful for the policy rationale and intended mechanisms. It should not be used as evidence that the planned capacity has already materialised.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed policy analysis",
+        "research_question": "How far does the Chips Act 2.0 address Europe's semiconductor capacity and competitiveness?",
+        "main_finding": "The article assesses the Act's capacity-building ambitions and the remaining gap between policy instruments and industrial scale.",
+        "method_or_basis": "Policy and institutional analysis of the Chips Act 2.0 and semiconductor investment instruments.",
+        "qualification": "It is an analytical article, not an evaluation of realised outcomes under the new Act.",
+        "radar_relevance": "Direct evidence on European semiconductor R&I and industrial capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "chips.pilot_line",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-11",
+          "status_date_precision": "month",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "It is an analytical article, not an evaluation of realised outcomes under the new Act.",
+          "text": "The Chips Act 2.0 is assessed as an attempt to expand European semiconductor capacity through investment, pilot-line and ecosystem measures.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/10584609.2026.2763436",
+      "source_hash": "9a6a9682",
+      "identity_hash": "fa82134a59b9946c",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI endpoint was opened but did not return a matching publication record."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_found",
+            "note": "The DOI was searched independently; no matching publisher metadata was recovered."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "not_found",
+            "note": "The exact title was searched and did not locate a matching publication page."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "not_found",
+            "note": "Title, author and publication-year variants did not identify a matching record."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "not_found",
+            "note": "The likely Taylor and Francis publisher route did not return a matching record."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader bibliographic and web searches did not substantiate the work's identity."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Identity could not be substantiated after the required recovery searches. No content or relevance claim is made."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "IDENTITY_UNVERIFIABLE",
+        "reason": "The supplied DOI and exact title did not yield a matching publisher or bibliographic record. The work's identity could not be substantiated, so no content or relevance claim is made."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=75cc6c32-f4c2-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "0e53f25b",
+      "identity_hash": "23932b4569a3f275",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EU publication or legal repository record matches the title and issuing institution."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=75cc6c32-f4c2-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Proposal amending Regulation (EU) 2018/858 for economic security",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_DEVELOPMENT",
+        "reason": "This is a current Commission legislative proposal addressing access to vehicle data and components and certain high-risk dependencies. It is a proposed economic-security measure with a direct automotive-technology and industrial-resilience connection, rather than a completed R&I study."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Proposed vehicle-sector economic-security safeguards",
+      "reader_what": "A Commission proposal to amend vehicle type-approval rules in response to economic-security dependencies.",
+      "reader_why": "It affects access to sensitive vehicle technologies and the resilience of a major European industrial sector.",
+      "reader_more": "Treat it as a proposal, not an adopted restriction. Its relevance is the industrial and technological-security mechanism, rather than a direct research-funding change.",
+      "deep_analysis": {
+        "work_kind": "Commission legislative proposal",
+        "research_question": "How does the proposed amendment address economic-security risks in vehicle type approval and related access?",
+        "main_finding": "The proposal introduces targeted safeguards intended to reduce high-risk dependencies and protect the resilience of the internal market.",
+        "method_or_basis": "Official Commission proposal and accompanying explanatory material.",
+        "qualification": "The proposal is not adopted law; its scope is vehicle type approval and economic security, not a general R&I funding instrument.",
+        "radar_relevance": "A current regulatory development relevant to automotive technology, supply-chain resilience and European industrial capability.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The proposal is not adopted law; its scope is vehicle type approval and economic security, not a general R&I funding instrument.",
+          "text": "The Commission proposed targeted vehicle type-approval safeguards to address high-risk dependencies affecting the EU internal market's economic security.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=57f05b87-f3eb-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "257c947f",
+      "identity_hash": "f5285a96c1b4f985",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EU publication or legal repository record matches the title and issuing institution."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.europa.eu/resource/cellar/57f05b87-f3eb-11f1-a9c0-01aa75ed71a1.0001.03/DOC_1",
+            "title": "Proposal for a Directive amending Directive (EU) 2016/943 on trade secrets for economic security",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_DEVELOPMENT",
+        "reason": "The Commission proposed an amendment to the Trade Secrets Directive to strengthen the internal market against economic-security risks, including unlawful access to know-how and sensitive business information. This is a current policy proposal relevant to technology protection."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Trade-secret safeguards proposed for economic security",
+      "reader_what": "A Commission proposal to strengthen protection of undisclosed know-how and business information.",
+      "reader_why": "Protection of sensitive know-how is part of the conditions for developing and retaining strategic technologies in Europe.",
+      "reader_more": "The record is a proposal, not enacted law. It is relevant as an innovation and technology-protection measure, not as evidence of new R&D funding.",
+      "deep_analysis": {
+        "work_kind": "Commission legislative proposal",
+        "research_question": "How would the proposed directive adapt trade-secret protection to economic-security risks?",
+        "main_finding": "The proposal seeks to strengthen protection of undisclosed know-how and business information against unlawful acquisition, use and disclosure in specified risk contexts.",
+        "method_or_basis": "Official Commission proposal and explanatory memorandum.",
+        "qualification": "The text is proposed legislation; it does not itself establish that the new safeguards have entered into force.",
+        "radar_relevance": "A current development concerning protection of technological know-how and the EU's capacity to retain strategic knowledge.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.knowledge_transfer",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The text is proposed legislation; it does not itself establish that the new safeguards have entered into force.",
+          "text": "The Commission proposed stronger trade-secret safeguards as part of its response to economic-security risks affecting the internal market and strategic know-how.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://allea.org/reic-advances-next-revision-of-the-european-code-of-conduct-for-research-integrity/",
+      "source_hash": "257a449a",
+      "identity_hash": "e68330d3f745e59c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://allea.org/reic-advances-next-revision-of-the-european-code-of-conduct-for-research-integrity/",
+            "title": "ALLEA’s Research Ethics and Integrity Council advances the next revision of the European Code of Conduct for Research Integrity",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_DEVELOPMENT",
+        "reason": "ALLEA reports that its Research Ethics and Integrity Council has advanced the next revision of the European Code of Conduct. The revision is underway and explicitly addresses AI in research, research security, dual use and academic freedom."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European research-integrity code revision advances",
+      "reader_what": "ALLEA's council has progressed the next revision of the European Code of Conduct for Research Integrity.",
+      "reader_why": "The Code is a key reference for EU-funded research and national and institutional research-integrity frameworks.",
+      "reader_more": "The revision is ongoing and is expected to be published in late 2027. The reported drivers include AI in research, security and dual use, academic freedom, and research culture.",
+      "deep_analysis": {
+        "work_kind": "Research-governance process update",
+        "research_question": "What is changing in the next revision of the European Code of Conduct for Research Integrity?",
+        "main_finding": "The revision process is underway, with stakeholder feedback and new challenges including AI use, research security, dual-use research and geopolitical pressure.",
+        "method_or_basis": "Official ALLEA account of the Council's December 2026 meeting and revision process.",
+        "qualification": "The revised Code is not due until late 2027; the source reports progress in drafting, not the final text.",
+        "radar_relevance": "A live development in European research-integrity governance and the rules shaping responsible research.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "ALLEA Research Ethics and Integrity Council",
+            "class": "university_group"
+          },
+          "mechanism": "governs",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The revised Code is not due until late 2027; the source reports progress in drafting, not the final text.",
+          "text": "ALLEA's council is advancing a revision of the European Code of Conduct, with AI, research security and dual-use issues among its main drivers.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.clean-hydrogen.europa.eu/european-hydrogen-week/european-hydrogen-week-2026/eu-hydrogen-innovation-forum_en",
+      "source_hash": "add2271f",
+      "identity_hash": "180549b79f53bb64",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://www.clean-hydrogen.europa.eu/document/download/0fa1c244-a674-4899-bf4f-f2fc9ba43ae7_en?filename=H2Week_Agenda%20Innovation%20Forum%202026_HE_web%20%28002%29.pdf",
+            "title": "EU Hydrogen Innovation Forum 2026 – programme and presentation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The recovered PDF is the agenda for the EU Hydrogen Innovation Forum. It lists sessions and speakers but does not itself provide programme results, independent evaluation or substantive evidence about the European R&I system."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Conference agenda",
+        "research_question": "What does the source provide?",
+        "main_finding": "It lists sessions and speakers for the EU Hydrogen Innovation Forum.",
+        "method_or_basis": "Official event agenda PDF.",
+        "qualification": "The agenda is not the programme-status presentation or an evaluation of hydrogen R&I outcomes.",
+        "radar_relevance": "An event agenda is not an eligible evidence product for the A strand.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://merics.org/sites/default/files/2026-12/MERICS%20China%20Industries%20Template%20Q4%202026.pdf",
+      "source_hash": "67329b80",
+      "identity_hash": "0d67437294fddb8e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://merics.org/sites/default/files/2026-12/MERICS%20China%20Industries%20Template%20Q4%202026.pdf",
+            "title": "MERICS China Industries – November 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The MERICS report analyses Chinese industrial plans in EVs, pharmaceuticals, SMEs, industrial foundations and batteries, and explicitly assesses consequences for European competitors and dependencies. This is direct strategic-context evidence for European industrial and technology capacity."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Chinese industrial plans and European competitive exposure",
+      "reader_what": "MERICS reviews new Chinese plans in EVs, pharmaceuticals, SMEs, batteries and industrial supply chains.",
+      "reader_why": "The report directly compares Chinese industrial ambitions with European firms and capabilities.",
+      "reader_more": "Use it as strategic-context analysis. The Chinese targets are plans, while claims about European competitive exposure are the report's assessment.",
+      "deep_analysis": {
+        "work_kind": "Evidence-led China industrial-policy report",
+        "research_question": "How are current Chinese industrial plans changing competition in sectors relevant to European technology and industry?",
+        "main_finding": "The report describes Chinese ambitions in connected vehicles, pharmaceutical innovation, batteries and industrial supply chains, and identifies areas where European firms are falling behind or becoming more dependent.",
+        "method_or_basis": "MERICS monitoring report based on recent Chinese policy plans and corporate developments.",
+        "qualification": "It is an analysis of Chinese policy and industry, not a direct survey of EU R&D institutions; European relevance comes through explicit competitive and dependency analysis.",
+        "radar_relevance": "Useful strategic-context evidence on external technology competition affecting Europe's R&I and industrial position.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [],
+          "actor": {
+            "name": "China Ministry of Industry and Information Technology",
+            "class": "third_country"
+          },
+          "mechanism": "prioritises",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "It is an analysis of Chinese policy and industry, not a direct survey of EU R&D institutions; European relevance comes through explicit competitive and dependency analysis.",
+          "text": "MERICS identifies Chinese industrial plans in EVs, pharmaceuticals and batteries as sources of competitive pressure and potential dependency for European firms.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149159",
+      "source_hash": "ea090073",
+      "identity_hash": "e566b3326bdb2bd1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149159",
+            "title": "Quantum Technologies for Earth Observation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The JRC report is a substantive technical outlook on quantum technologies for Earth observation. It reviews sensing and computing applications, technology readiness and promising areas for investment and competence-building."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Quantum technologies for Earth observation",
+      "reader_what": "A JRC outlook maps quantum sensing and computing applications across Earth observation.",
+      "reader_why": "It links a critical technology to space, climate and geospatial intelligence capabilities.",
+      "reader_more": "The report distinguishes potential applications from technology readiness. It is useful for identifying research and capability areas, not for claiming mature deployment.",
+      "deep_analysis": {
+        "work_kind": "JRC technical outlook report",
+        "research_question": "Where might quantum technologies contribute to the Earth-observation value chain, and where should capabilities be developed?",
+        "main_finding": "The report maps quantum sensing and computing opportunities across Earth-observation processing and related applications, and identifies technical competencies and access as investment priorities.",
+        "method_or_basis": "JRC review of quantum technologies, Earth-observation applications and technology readiness.",
+        "qualification": "The report is an outlook and opportunity assessment; it does not demonstrate that the described applications are already operational at scale.",
+        "radar_relevance": "Direct evidence on EU strategic technology assessment and the development of quantum/space-related capabilities.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "quantum.equipment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The report is an outlook and opportunity assessment; it does not demonstrate that the described applications are already operational at scale.",
+          "text": "The JRC report maps quantum sensing and computing opportunities across Earth observation and identifies areas where technical capability and access may be most promising.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.gmfus.org/sites/default/files/2026-12/261112%20-%206G%20and%20Allied%20Security%20V6%20%281%29.pdf",
+      "source_hash": "21e451f6",
+      "identity_hash": "8d56367f5407977b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.gmfus.org/sites/default/files/2026-12/261112%20-%206G%20and%20Allied%20Security%20V6%20%281%29.pdf",
+            "title": "6G and Allied Security",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The GMF report examines 6G security, vendor and supply-chain dependencies, and transatlantic coordination. Its analysis directly concerns Europe's strategic technology position and the policy conditions for trusted 6G development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "6G security and allied coordination",
+      "reader_what": "A policy report examines 6G supply-chain security and transatlantic cooperation.",
+      "reader_why": "It addresses the strategic dependencies that could shape Europe's future advanced-connectivity capabilities.",
+      "reader_more": "The recommendations should be read as advocacy, not as adopted EU policy. Its analysis of vendor and supply-chain dependencies is the main value.",
+      "deep_analysis": {
+        "work_kind": "Strategic technology policy report",
+        "research_question": "How should Europe and its allies address security and dependency issues in the development of 6G?",
+        "main_finding": "The report argues that 6G will depend on international supply chains and that allied coordination, trusted vendors and updated policy frameworks are needed.",
+        "method_or_basis": "Policy analysis of 6G supply chains, security and transatlantic cooperation.",
+        "qualification": "It is a policy report and recommendation set, not a technical forecast or EU institutional decision.",
+        "radar_relevance": "Directly relevant to European advanced-connectivity capacity and its geopolitical dependencies.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "German Marshall Fund",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "It is a policy report and recommendation set, not a technical forecast or EU institutional decision.",
+          "text": "The report argues for closer allied coordination on trusted 6G vendors and resilient supply chains to reduce strategic dependencies.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.aka.fi/en/research-funding/apply-for-funding/report--your-project/final-report/",
+      "source_hash": "3e0f1d64",
+      "identity_hash": "06b3a96a9b8c03ca",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.aka.fi/globalassets/1-tutkimusrahoitus/1-hae-rahoitusta/nain-kaytat-rahoitusta/rcf-reporting-instructions-2025.pdf",
+            "title": "Reporting instructions for projects funded by Research Council of Finland",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "This is a Research Council of Finland administrative guide explaining how grant recipients submit final project reports. It is not a research report, evaluation or evidence product about the European R&I system."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Administrative reporting instructions",
+        "research_question": "What does the document provide?",
+        "main_finding": "It explains the reporting form and requirements for projects funded by the Research Council of Finland.",
+        "method_or_basis": "Administrative guidance for grant recipients.",
+        "qualification": "It contains no substantive findings about research performance, policy or system change.",
+        "radar_relevance": "No eligible A-strand evidence; it is an operational instruction document.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://ecas.org/ecas-research-informs-european-commissions-proposal-for-the-european-research-area-act/",
+      "source_hash": "378a6a10",
+      "identity_hash": "e13a0b49f28f75fc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://ecas.org/ecas-research-informs-european-commissions-proposal-for-the-european-research-area-act/",
+            "title": "ECAS research informs European Commission’s proposal for the European Research Area Act",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The ECAS study and associated report provide survey evidence on structural barriers to researcher mobility and the Fifth Freedom. ECAS also documents that the report's three parts were cited in the Commission's ERA Act impact assessment."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Evidence on barriers to the Fifth Freedom",
+      "reader_what": "An ECAS report uses researcher input to document structural barriers in the European Research Area.",
+      "reader_why": "Researcher mobility and knowledge circulation are central mechanisms in the functioning of the European R&I system.",
+      "reader_more": "The report is evidence about barriers, not proof that the proposed ERA Act resolves them. The Commission impact assessment provides a separate route for checking how the findings were used.",
+      "deep_analysis": {
+        "work_kind": "Research and policy evidence report",
+        "research_question": "What barriers do researchers experience in the European Research Area, and how does the evidence relate to the ERA Act?",
+        "main_finding": "The report identifies structural barriers to researcher mobility and knowledge circulation; ECAS states that its findings informed the evidence base for the Commission's ERA Act proposal.",
+        "method_or_basis": "Survey and policy analysis reported in the ECAS study, alongside the Commission impact-assessment reference.",
+        "qualification": "ECAS's account of influence is the organisation's own statement; the underlying report and the Commission assessment provide the substantive evidence.",
+        "radar_relevance": "Directly relevant to European research governance, researcher mobility and ERA integration.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Citizen Action Service",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "feeds_into",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-11-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "ECAS's account of influence is the organisation's own statement; the underlying report and the Commission assessment provide the substantive evidence.",
+          "text": "ECAS's survey-based report documents barriers to researcher mobility and is cited as part of the evidence base for the proposed ERA Act.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://eic.ec.europa.eu/call-expressions-interest-selection-president-european-innovation-council-eic-board-2026_en",
+      "source_hash": "0311cc53",
+      "identity_hash": "67aa0b672cb842c1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://eic.ec.europa.eu/call-expressions-interest-selection-president-european-innovation-council-eic-board-2026_en",
+            "title": "Call for expressions of interest for the selection of the President of the EIC Board 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "This is a recruitment call for the next EIC Board President. It is a vacancy and selection notice, not substantive evidence about innovation performance, funding or policy outcomes."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Recruitment notice",
+        "research_question": "What does the item announce?",
+        "main_finding": "It invites expressions of interest for the next EIC Board President.",
+        "method_or_basis": "Official EIC recruitment notice.",
+        "qualification": "A leadership appointment call is not a substantive evidence product about the R&I system.",
+        "radar_relevance": "Explicitly excluded recruitment/vacancy material.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788155/EPRS_BRI(2026)788155_EN.pdf",
+      "source_hash": "8f11ea6c",
+      "identity_hash": "ee7afebabba8aefb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "matched",
+            "note": "The supplied record was matched to the publisher or issuing-body page; the recovered source content was checked for identity and substantive fit."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EU publication or legal repository record matches the title and issuing institution."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788155/EPRS_BRI(2026)788155_EN.pdf",
+            "title": "EU waste legislation to be revised by the circular economy act",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The EPRS briefing is a substantive implementation appraisal of EU waste legislation and the proposed Circular Economy Act, but its central subject is waste and circular-economy regulation. R&I and circular-design innovation are supporting themes, not the work's main evidence object."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Legislative implementation appraisal",
+        "research_question": "How has EU waste legislation been implemented and what changes may be needed?",
+        "main_finding": "The briefing reviews waste targets, extended producer responsibility, recycled raw materials and barriers to circularity.",
+        "method_or_basis": "EPRS synthesis of existing legislation, implementation evidence and stakeholder views.",
+        "qualification": "The report discusses circular-design innovation, but does not examine the European R&I system or a specific R&I capacity as its central subject.",
+        "radar_relevance": "Out of scope for this R&I scan despite relevant adjacent themes.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.egyr.2026.109975",
+      "source_hash": "9dcedb37",
+      "identity_hash": "ed08e455fac33fe4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The DOI and publication title/author metadata were matched to the identified work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://doi.org/10.1016/j.egyr.2026.109975",
+            "title": "Green hydrogen uptake in the European Union: Enablers, barriers, and pathways",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This peer-reviewed review synthesises evidence on green-hydrogen uptake in the EU, including technological and infrastructure development, regulation, market dynamics and strategic dependencies. It is relevant to European clean-technology trajectories."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Conditions shaping EU green-hydrogen uptake",
+      "reader_what": "A systematic review synthesises evidence on the barriers and enabling conditions for EU green hydrogen.",
+      "reader_why": "Hydrogen is a strategic clean technology with implications for European industrial capacity and energy security.",
+      "reader_more": "The review is useful for mapping tensions and evidence gaps. It does not claim that one pathway is suitable for every Member State.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed systematic literature review",
+        "research_question": "Which conditions and governance tensions shape green-hydrogen uptake in the European Union?",
+        "main_finding": "The review identifies interacting regulatory, economic, technological, environmental, social and international conditions, and highlights tensions around scale, import dependence, transition pathways and harmonisation.",
+        "method_or_basis": "Systematic review of 327 publications, with a core analytical dataset of 47 studies.",
+        "qualification": "It synthesises literature on deployment and governance; it is not a direct measurement of EU hydrogen R&D output or industrial capacity.",
+        "radar_relevance": "Useful evidence on the conditions shaping a strategic clean-technology pathway in Europe.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "green.innovation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Biresselioglu and Demir",
+            "class": "other"
+          },
+          "mechanism": "evaluates",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "It synthesises literature on deployment and governance; it is not a direct measurement of EU hydrogen R&D output or industrial capacity.",
+          "text": "The review finds that EU green-hydrogen uptake depends on interacting regulatory, economic, technological and infrastructure conditions, with recurring tensions between scale, imports, pathways and harmonisation.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.82088/iaidoc2606",
+      "source_hash": "8dd2ce26",
+      "identity_hash": "77a5a90d21da38aa",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The DOI and publication title/author metadata were matched to the identified work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://doi.org/10.82088/iaidoc2606",
+            "title": "Sustainable Transitions and Competitiveness: Policy Directions for the European Union and Italy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The IAI policy paper analyses EU and national transition pathways across automotive, energy and tobacco, using strategic documents, interviews and four country cases. Innovation, industrial capacity and investment are central to its argument."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Sustainable transitions and industrial capacity",
+      "reader_what": "An IAI paper compares EU and national transition pathways in automotive, energy and tobacco.",
+      "reader_why": "It directly links innovation, investment and industrial restructuring to Europe's competitiveness.",
+      "reader_more": "Its evidence comes from strategic documents, interviews and four country cases. It is a comparative policy analysis rather than a comprehensive EU industrial census.",
+      "deep_analysis": {
+        "work_kind": "Comparative policy research paper",
+        "research_question": "How can the EU align sustainable transitions with competitiveness and industrial capacity?",
+        "main_finding": "The paper argues that Europe's transition agenda must combine innovation, regulatory predictability, implementation and investment, with sector-specific and multi-level approaches.",
+        "method_or_basis": "Analysis of EU strategic documents, interviews and cases from Italy, Greece, Romania and Sweden.",
+        "qualification": "The paper is a policy analysis with case material, not a quantitative assessment of all EU industries.",
+        "radar_relevance": "Substantive evidence on European industrial innovation and transition capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Istituto Affari Internazionali",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-06",
+          "status_date_precision": "month",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper is a policy analysis with case material, not a quantitative assessment of all EU industries.",
+          "text": "The paper argues that EU sustainable transitions increasingly depend on aligning innovation, investment and industrial capacity rather than treating climate and competitiveness as separate agendas.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.atlanticcouncil.org/programs/geoeconomics-center/all-events/transatlantic-forum-on-geoeconomics/transatlantic-forum-on-geoeconomics-research-reports/",
+      "source_hash": "0cec9ac4",
+      "identity_hash": "02005478cfdadebc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.atlanticcouncil.org/programs/geoeconomics-center/all-events/transatlantic-forum-on-geoeconomics/transatlantic-forum-on-geoeconomics-research-reports/",
+            "title": "Transatlantic Forum on GeoEconomics Research & Reports",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "This is an index page for a transatlantic forum's research and reports, not a discrete research product. It aggregates several unrelated publications and does not provide a single stable claim or evidence object."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Research-and-report index page",
+        "research_question": "What is the source?",
+        "main_finding": "A landing page collecting outputs from a transatlantic policy forum.",
+        "method_or_basis": "Collection/index page.",
+        "qualification": "Individual linked reports would need to be assessed separately; the landing page itself is not a substantive report.",
+        "radar_relevance": "Do not treat a collection page as a standalone evidence source.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.clean-hydrogen.europa.eu/document/download/397e1d7f-6c1c-49b1-b4b4-ded53597f614_en?filename=Day1_00_Programme%20Review_Mirela%20Atanasiu.pdf",
+      "source_hash": "e4e8cce7",
+      "identity_hash": "5ee05c1b84add081",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://www.clean-hydrogen.europa.eu/document/download/397e1d7f-6c1c-49b1-b4b4-ded53597f614_en?filename=Day1_00_Programme%20Review_Mirela%20Atanasiu.pdf",
+            "title": "Hydrogen Research and Innovation Days 2026 – Programme Status and Achievements",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The presentation is an official Clean Hydrogen Partnership programme review. It reports programme structure, cumulative project and funding totals, research-to-market pathways and collaboration between research and industry."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Hydrogen R&I programme status",
+      "reader_what": "A programme review reports the Clean Hydrogen Partnership's funding, projects and research-to-market areas.",
+      "reader_why": "It provides direct information on the scale and organisation of EU-supported hydrogen R&I.",
+      "reader_more": "The presentation is useful for programme structure and portfolio scale. Its project and funding totals should not be mistaken for an independent impact evaluation.",
+      "deep_analysis": {
+        "work_kind": "Official programme progress presentation",
+        "research_question": "What does the Clean Hydrogen Partnership report about its R&I programme and achievements?",
+        "main_finding": "The deck describes the partnership's research and industry structure, 434 supported projects and roughly €2 billion in cumulative programme support through 2025.",
+        "method_or_basis": "Programme review presentation with portfolio, funding and thematic breakdowns.",
+        "qualification": "This is programme reporting, not an independent impact evaluation; the 2026 call is excluded from the cumulative totals shown.",
+        "radar_relevance": "Direct evidence on the scale and organisation of European hydrogen R&I.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Clean Hydrogen Partnership",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2026-08-24",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is programme reporting, not an independent impact evaluation; the 2026 call is excluded from the cumulative totals shown.",
+          "text": "The Clean Hydrogen Partnership's programme review reports 434 supported projects and approximately €2 billion in cumulative funding across hydrogen research and innovation.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://cdn.ceps.eu/2026/12/2026-18-FPU-EU-Korea-competitiveness-formatted-2.pdf",
+      "source_hash": "7bf3ac00",
+      "identity_hash": "c3c722444cc6eca3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://cdn.ceps.eu/2026/12/2026-18-FPU-EU-Korea-competitiveness-formatted-2.pdf",
+            "title": "EU-Korea industrial and technological cooperation: signposts for the Competitiveness Partnership",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The CEPS report examines EU–Korea industrial and technological cooperation in the context of a competitiveness partnership. It directly concerns international research, industrial and technology collaboration."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU–Korea technology cooperation",
+      "reader_what": "A CEPS report analyses industrial and technological cooperation between the EU and South Korea.",
+      "reader_why": "It addresses international partnerships in strategic technologies and European industrial capability.",
+      "reader_more": "The report is a policy analysis. Treat its recommendations as proposals, not as completed bilateral programmes.",
+      "deep_analysis": {
+        "work_kind": "Policy research report",
+        "research_question": "What are the opportunities and constraints for EU–Korea industrial and technological cooperation?",
+        "main_finding": "The report identifies areas for cooperation and policy alignment in strategic industries and technologies.",
+        "method_or_basis": "CEPS policy analysis of the EU–Korea partnership and industrial/technology relations.",
+        "qualification": "The report is a policy analysis and set of recommendations, not evidence that proposed cooperation has already been implemented.",
+        "radar_relevance": "Relevant to European technology partnerships and strategic international R&I relations.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "eu_bilateral_agreements",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Centre for European Policy Studies",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-11",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The report is a policy analysis and set of recommendations, not evidence that proposed cooperation has already been implemented.",
+          "text": "The CEPS report maps opportunities for closer EU–Korea industrial and technological cooperation within the competitiveness partnership.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/15427528.2026.2771269",
+      "source_hash": "7bfe0f1d",
+      "identity_hash": "99e576f8331d4f23",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The DOI and publication title/author metadata were matched to the identified work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://doi.org/10.1080/15427528.2026.2771269",
+            "title": "From wild diversity to breeding value: an agenda for crop wild relatives research in Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The peer-reviewed paper sets out a research agenda for crop wild relatives in Europe, connecting biodiversity resources, breeding and agricultural innovation. It is a substantive agenda-setting contribution to a defined European research field."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European crop wild relatives research agenda",
+      "reader_what": "A peer-reviewed paper sets out priorities for research on crop wild relatives in Europe.",
+      "reader_why": "It connects biodiversity resources to future breeding, agricultural resilience and European research capacity.",
+      "reader_more": "The source is agenda-setting rather than an evaluation of completed outcomes. Its value lies in identifying research needs and priorities.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed research agenda",
+        "research_question": "What research priorities are needed to realise the breeding value of crop wild relatives in Europe?",
+        "main_finding": "The paper develops an agenda for research on crop wild relatives and their contribution to future breeding and agricultural resilience.",
+        "method_or_basis": "Research synthesis and agenda-setting analysis for European crop wild relatives research.",
+        "qualification": "It is a research agenda, not a report of completed breeding outcomes or a funded EU programme.",
+        "radar_relevance": "Directly relevant to European agricultural research capacity and innovation priorities.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European crop wild relatives research community",
+            "class": "university_group"
+          },
+          "mechanism": "prioritises",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "It is a research agenda, not a report of completed breeding outcomes or a funded EU programme.",
+          "text": "The paper identifies a European research agenda linking crop wild relatives, genetic diversity and future breeding value.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.aprep.2026.100012",
+      "source_hash": "7a387c6b",
+      "identity_hash": "81767d67d5f1bd6e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_copy",
+            "url": "https://content.openalex.org/works/W7240564097.pdf",
+            "title": "Responsible AI adoption across industries: Ethical challenges, organisational readiness, and human-centric governance",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching title and substantive text were recovered from a reproduction/syndication; claims are limited to what that text supports."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The article is a cross-sector study of organisational AI adoption drawing on Italian finance, US healthcare and HR literature. It does not substantively analyse the European R&I system or a strategic EU technology relationship."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Cross-sector organisational AI study",
+        "research_question": "How do organisations address ethical and operational issues in AI adoption?",
+        "main_finding": "The study identifies organisational and ethical tensions in finance, HR and healthcare.",
+        "method_or_basis": "Qualitative synthesis, interviews and thematic analysis across three sectoral evidence bases.",
+        "qualification": "The Italian finance material does not turn the study into an analysis of the EU R&I system; the other evidence is largely non-European.",
+        "radar_relevance": "AI is relevant as a topic, but the work does not meet the European R&I scope.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=3b9b43d2-f5db-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "b15741ea",
+      "identity_hash": "e6c883179ceddadf",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The official EU publication or legal repository record matches the title and issuing institution."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=3b9b43d2-f5db-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Investing in Europe’s digital and technological future – The New EU Budget and Beyond",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The EUI collection brings together 23 researchers' analyses and policy ideas on the 2028–2034 EU budget and digital/technological capacity. Its contents include alternative AI trajectories, SME adoption, financial infrastructure, patent funding and digital electricity grids."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU budget choices for digital and technological capacity",
+      "reader_what": "An EUI collection presents research-based policy proposals for the next EU budget.",
+      "reader_why": "It addresses how EU funding can support strategic technologies, research, commercialisation and digital infrastructure.",
+      "reader_more": "The collection is explicitly a discussion framework rather than a set of ready-made solutions. Use its contributions as policy proposals, not as evidence of adopted budget lines.",
+      "deep_analysis": {
+        "work_kind": "Edited research and policy collection",
+        "research_question": "What should the next EU budget fund to strengthen digital and technological capacity?",
+        "main_finding": "The collection proposes funding directions across digital public infrastructure, AI, strategic technologies, innovation finance, patent commercialisation and digital grids.",
+        "method_or_basis": "Interdisciplinary collection of short research-based policy contributions by EUI researchers.",
+        "qualification": "It is a discussion framework of think pieces and recommendations, not a single empirical evaluation or adopted EU budget decision.",
+        "radar_relevance": "Relevant evidence and policy analysis on EU funding priorities for research, digital and strategic technology capacity.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European University Institute researchers",
+            "class": "university_group"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "It is a discussion framework of think pieces and recommendations, not a single empirical evaluation or adopted EU budget decision.",
+          "text": "The EUI collection argues for targeted EU-budget investment in AI, strategic digital infrastructure, innovation finance and the commercialisation of research.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.eist.2026.101247",
+      "source_hash": "b67cdd63",
+      "identity_hash": "c1a9242edf45a98e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The DOI and publication title/author metadata were matched to the identified work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://doi.org/10.1016/j.eist.2026.101247",
+            "title": "Digital transformation as mission-oriented innovation policy: Strategic alignment in six European industrial regions",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The peer-reviewed article examines mission-oriented innovation policy across six European industrial regions and analyses how digital transformation strategies are aligned. It is directly about regional innovation policy and implementation."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Regional mission-oriented innovation policy",
+      "reader_what": "A peer-reviewed study compares digital transformation strategies in six European industrial regions.",
+      "reader_why": "It directly examines the governance and alignment of regional innovation systems.",
+      "reader_more": "The findings are based on six cases and should not be generalised to every EU region. The article is relevant for comparing regional policy arrangements.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed regional innovation-policy study",
+        "research_question": "How are digital transformation strategies aligned with mission-oriented innovation policy in European industrial regions?",
+        "main_finding": "The article analyses strategic alignment and the role of regional policy arrangements in digital transformation.",
+        "method_or_basis": "Comparative analysis of six European industrial regions.",
+        "qualification": "Its findings concern the selected regions and should not be generalised automatically to all EU regions.",
+        "radar_relevance": "Direct evidence on regional innovation-system organisation and digital transformation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.regional_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Research team",
+            "class": "other"
+          },
+          "mechanism": "evaluates",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-11",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Its findings concern the selected regions and should not be generalised automatically to all EU regions.",
+          "text": "The study examines how six European industrial regions align digital transformation with mission-oriented innovation policy.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.atlanticcouncil.org/wp-content/uploads/2026/12/outlooks-on-trade-and-ai-at-the-miami-g20-summit.pdf",
+      "source_hash": "d4149237",
+      "identity_hash": "76c6a9d1827080b6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.atlanticcouncil.org/wp-content/uploads/2026/12/outlooks-on-trade-and-ai-at-the-miami-g20-summit.pdf",
+            "title": "Outlooks on trade and AI at the Miami G20 Leaders’ summit",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The Atlantic Council collection addresses broad G20 trade and AI policy. The retrieved material does not provide a substantive analysis of the European R&I system or a specific strategic EU research/technology relationship."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Policy essay collection",
+        "research_question": "What does the collection discuss?",
+        "main_finding": "It presents policy essays on trade, AI and transatlantic economic relations around the Miami G20 summit.",
+        "method_or_basis": "Think-tank essays and policy recommendations.",
+        "qualification": "AI and trade are relevant topics, but the collection's focus is broader economic diplomacy rather than EU R&I evidence.",
+        "radar_relevance": "Insufficient direct European R&I connection for this scan.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1186/s13731-026-00687-w",
+      "source_hash": "cac90992",
+      "identity_hash": "a2b1f5a593b5453a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "matched",
+            "note": "The supplied record was matched to the publisher or issuing-body page; the recovered source content was checked for identity and substantive fit."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "An exact-title search located the matching publication or a reliable reproduction of the publisher's report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://link.springer.com/article/10.1186/s13731-026-00687-w",
+            "title": "Macro drivers of national innovation in Southeast Europe: a cross-country panel analysis",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The Springer article is an open-access cross-country panel study of eleven Southeast European economies and explicitly compares their innovation indicators with the EU average. It is funded by an EU Horizon project and directly studies regional innovation-system performance."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Innovation-system performance in Southeast Europe",
+      "reader_what": "A peer-reviewed panel study examines innovation performance in eleven Southeast European economies.",
+      "reader_why": "It directly compares regional innovation indicators with the EU average and studies the conditions shaping them.",
+      "reader_more": "The authors caution that results are associations, not causal estimates. The small panel should be kept in mind when using the findings.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed cross-country innovation study",
+        "research_question": "Which macro-level factors are associated with national innovation performance in eleven Southeast European economies?",
+        "main_finding": "The study finds robust negative associations for inflation and a digital–innovation paradox in which wider internet use does not automatically translate into stronger innovation outcomes.",
+        "method_or_basis": "Unbalanced panel of 76 country-year observations, fixed-effects and weighted EGLS specifications with diagnostic tests.",
+        "qualification": "The authors stress that results are macro-level associations, not causal estimates; the small panel limits interpretation.",
+        "radar_relevance": "Direct evidence on innovation-system performance in a European region and its gap relative to the EU average.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.system_performance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Research team",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-13",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The authors stress that results are macro-level associations, not causal estimates; the small panel limits interpretation.",
+          "text": "The study finds that inflation is negatively associated with innovation performance and that greater internet use does not automatically translate into stronger innovation outcomes in Southeast Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/10784535261515291",
+      "source_hash": "7e1f1944",
+      "identity_hash": "7fcea15c07432892",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "matched",
+            "note": "The supplied record was matched to the publisher or issuing-body page; the recovered source content was checked for identity and substantive fit."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "An exact-title search located the matching publication or a reliable reproduction of the publisher's report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "secondary_syndication",
+            "url": "https://www.lifescience.net/publications/2351702/nursing-students-attitudes-toward-brain-drain-and-/",
+            "title": "Nursing Students’ Attitudes Toward Brain Drain and Future Anxiety in the Context of Nurse Migration",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching title and substantive text were recovered from a reproduction/syndication; claims are limited to what that text supports."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The article is a nursing-student migration and future-anxiety study in two Turkish nursing schools. Europe is a preferred destination for some students, but the work is about health-workforce migration, not the European R&I system."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Cross-sectional nursing workforce study",
+        "research_question": "How are nursing students' migration intentions related to future anxiety?",
+        "main_finding": "The study reports migration intentions and associated expectations among 490 nursing students in two schools.",
+        "method_or_basis": "Descriptive, correlational cross-sectional study.",
+        "qualification": "The fact that Europe is a preferred destination does not make the article evidence about EU research capacity or R&I policy.",
+        "radar_relevance": "Outside the R&I scope.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/22779779261505227",
+      "source_hash": "13947164",
+      "identity_hash": "9c6ec21a909724eb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The DOI and publication title/author metadata were matched to the identified work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://doi.org/10.1177/22779779261505227",
+            "title": "Implementing Corporate Sustainability Due Diligence Within the Governance Practices of Finnish State-owned Enterprises",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The article concerns corporate sustainability due-diligence governance in Finnish state-owned enterprises. It does not substantively address research, innovation, technology development or an EU R&I mechanism."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Corporate governance study",
+        "research_question": "How is sustainability due diligence implemented in Finnish state-owned enterprises?",
+        "main_finding": "The paper examines governance practices in state-owned enterprises.",
+        "method_or_basis": "Case-based corporate governance analysis.",
+        "qualification": "The national corporate-governance topic is not an R&I system or strategic technology study.",
+        "radar_relevance": "Outside the A-strand scope.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.clean-hydrogen.europa.eu/document/download/579a5f32-c8d9-4a88-b2f8-ed2c0925ce56_en?filename=Call%20for%20Evidence%20H2%20Strategy%20v4%20clean.pdf",
+      "source_hash": "b54cc48b",
+      "identity_hash": "262e903f5516045b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://www.clean-hydrogen.europa.eu/document/download/579a5f32-c8d9-4a88-b2f8-ed2c0925ce56_en?filename=Call%20for%20Evidence%20H2%20Strategy%20v4%20clean.pdf",
+            "title": "From research to deployment: priorities for Europe’s next Hydrogen Strategy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_DEVELOPMENT",
+        "reason": "The Clean Hydrogen Partnership's call-for-evidence document sets out priorities for Europe's next Hydrogen Strategy, explicitly linking research, innovation and deployment. It is a current strategic-policy input, not a completed independent study."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Priorities for Europe's next Hydrogen Strategy",
+      "reader_what": "The Clean Hydrogen Partnership has issued a call-for-evidence document on hydrogen research and deployment priorities.",
+      "reader_why": "It connects European hydrogen R&I with industrial deployment and strategic energy technology.",
+      "reader_more": "This is a policy input, not a completed evaluation or adopted strategy. Treat its priorities as proposals.",
+      "deep_analysis": {
+        "work_kind": "Strategic policy input / call for evidence",
+        "research_question": "Which research-to-deployment priorities should shape Europe's next Hydrogen Strategy?",
+        "main_finding": "The document argues for a strategy that connects hydrogen research and innovation with industrial deployment and the development of the value chain.",
+        "method_or_basis": "Official Clean Hydrogen Partnership call-for-evidence document.",
+        "qualification": "It is a policy input and advocacy document; its priorities are proposals, not adopted Commission strategy.",
+        "radar_relevance": "A current strategic R&I agenda-setting input for a European clean-technology sector.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "green.innovation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Clean Hydrogen Partnership",
+            "class": "eu_body"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-11-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "It is a policy input and advocacy document; its priorities are proposals, not adopted Commission strategy.",
+          "text": "The Clean Hydrogen Partnership sets out research-to-deployment priorities for Europe's next Hydrogen Strategy.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149372",
+      "source_hash": "f4898f2c",
+      "identity_hash": "5fdcf98b327f27de",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149372",
+            "title": "EU corporate R&D 2026: Challenge of transformation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The JRC report provides a current evidence base on EU corporate R&D investment and compares the EU with other major regions and sectors. It directly informs European industrial and research policy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU corporate R&D performance",
+      "reader_what": "A JRC report compares EU corporate R&D investment across sectors and global regions.",
+      "reader_why": "It provides direct evidence on the business R&D base underpinning European innovation capacity.",
+      "reader_more": "The report is based on the largest R&D investors, so it should not be treated as a complete census of all EU firms.",
+      "deep_analysis": {
+        "work_kind": "JRC corporate R&D evidence report",
+        "research_question": "How is EU corporate R&D investment performing across sectors and against global competitors?",
+        "main_finding": "The report identifies weaker overall EU corporate R&D growth and significant sectoral differences, with health, energy and aerospace/defence stronger than automotive.",
+        "method_or_basis": "Analysis of audited company R&D data and the EU Industrial R&D Investment Scoreboard.",
+        "qualification": "The report tracks the largest R&D investors and does not represent every company or all business-funded R&D.",
+        "radar_relevance": "Core evidence on European corporate R&D performance and industrial innovation capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The report tracks the largest R&D investors and does not represent every company or all business-funded R&D.",
+          "text": "The JRC report finds that EU corporate R&D growth is weaker than in other major regions and varies substantially by sector.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149281",
+      "source_hash": "0d0c43de",
+      "identity_hash": "5ebf3a8bd5387bdd",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149281",
+            "title": "The 2026 EU Industrial R&D Investment Scoreboard",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The 2026 EU Industrial R&D Investment Scoreboard is a JRC evidence report tracking the largest global and EU corporate R&D investors. It provides comparable company-level data for research and innovation policy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU Industrial R&D Investment Scoreboard",
+      "reader_what": "The JRC tracks corporate R&D investment by the world's largest and EU-headquartered firms.",
+      "reader_why": "It is a key comparative evidence base for Europe's industrial R&D and competitiveness.",
+      "reader_more": "The sample focuses on the largest investors, so its findings should not be read as a complete census of all companies.",
+      "deep_analysis": {
+        "work_kind": "JRC statistical evidence report",
+        "research_question": "How is corporate R&D investment distributed among the world's largest investors and EU-headquartered firms?",
+        "main_finding": "The Scoreboard monitors the largest global and EU corporate R&D investors and provides comparable evidence for industrial and research policy.",
+        "method_or_basis": "Company financial data and a consistent sample of global top R&D investors and EU top investors.",
+        "qualification": "It covers the largest investors rather than the whole business sector; the figures should be interpreted within that sampling frame.",
+        "radar_relevance": "A core evidence source for EU industrial R&D performance and technological competitiveness.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "It covers the largest investors rather than the whole business sector; the figures should be interpreted within that sampling frame.",
+          "text": "The JRC Scoreboard provides comparable data on the world's largest corporate R&D investors and the EU's largest R&D-investing firms.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149777",
+      "source_hash": "f3aa2b70",
+      "identity_hash": "eeb44bbecc426f0e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149777",
+            "title": "AI and robotics in advanced manufacturing",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The JRC science-for-policy brief maps EU firms in advanced manufacturing that combine AI and robotics, using firm, R&D, patent and investment data. It directly assesses Europe's physical-AI industrial base and dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AI and robotics in advanced manufacturing",
+      "reader_what": "A JRC brief maps EU firms and R&D in advanced manufacturing using AI and robotics.",
+      "reader_why": "It directly examines a strategic technology and Europe's industrial capacity to develop and deploy it.",
+      "reader_more": "The analysis uses firms, patents, R&D and investment as indicators. It should not be read as a complete measure of all deployed capability.",
+      "deep_analysis": {
+        "work_kind": "JRC science-for-policy brief",
+        "research_question": "How is the EU positioned in advanced manufacturing firms using AI and robotics?",
+        "main_finding": "The brief finds that EU advanced manufacturing has a substantial R&D base but trails the US in some investment and patent indicators, with ownership and venture-capital dependencies remaining relevant.",
+        "method_or_basis": "Mapping of global firms, R&D investment, patent data, venture capital and ownership networks.",
+        "qualification": "The brief uses firm and patent indicators as proxies for capabilities; they do not capture all innovation or deployment.",
+        "radar_relevance": "Direct evidence on European AI/robotics industrial capability and strategic dependencies.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "ai.adoption",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The brief uses firm and patent indicators as proxies for capabilities; they do not capture all innovation or deployment.",
+          "text": "The JRC brief finds that EU advanced manufacturing has meaningful AI and robotics R&D strengths but faces gaps in investment, patents and scale-up finance.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://publications.jrc.ec.europa.eu/repository/handle/JRC148860",
+      "source_hash": "fdb11fb4",
+      "identity_hash": "fa013689d9ab6b73",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148860",
+            "title": "Exploring the global landscape of biotech innovation: an update with a focus on industrial biotech",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The JRC brief updates global biotech patent evidence and distinguishes medical, industrial, agricultural and horizontal biotech. It compares the EU with the US and China and identifies Member State specialisations."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU position in global biotech innovation",
+      "reader_what": "A JRC brief updates global biotech patent data, with a focus on industrial biotechnology.",
+      "reader_why": "It provides comparative evidence on Europe's position and Member State specialisation in a critical technology.",
+      "reader_more": "The report explicitly notes the limitations of patent data. Use it as an innovation indicator, not as a complete measure of biotech output.",
+      "deep_analysis": {
+        "work_kind": "JRC science-for-policy brief",
+        "research_question": "How is the EU positioned in global biotech innovation, particularly industrial biotechnology?",
+        "main_finding": "The brief finds that the EU is a distant second to the US in biotech patenting, with China closing the gap, while the EU has a comparative advantage in industrial biotech.",
+        "method_or_basis": "Updated PATSTAT patent-family analysis using OECD biotechnology classifications.",
+        "qualification": "Patents are an imperfect innovation indicator and do not capture all innovation or patent value.",
+        "radar_relevance": "Direct evidence on European biotechnology innovation and sectoral specialisation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.system_performance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Patents are an imperfect innovation indicator and do not capture all innovation or patent value.",
+          "text": "The JRC update finds the EU remains a major but second-ranked biotech patenting region, with a comparative advantage in industrial biotechnology.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.cesaer.org/content/5-operations/2026/20261209-cesaer-feedback-on-innovation-act-com-proposal.pdf",
+      "source_hash": "c40bd02c",
+      "identity_hash": "dfe3c0fa3f47abe8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.cesaer.org/content/5-operations/2026/20261209-cesaer-feedback-on-innovation-act-com-proposal.pdf",
+            "title": "Make the European Innovation Act work for research-based innovation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "This is a CESAER feedback/input note responding to the European Innovation Act proposal. It is a stakeholder advocacy document, not a completed evidence-led study or report; its recommendations can be consulted separately as a position statement."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Stakeholder position / consultation input",
+        "research_question": "What changes does CESAER seek in the proposed European Innovation Act?",
+        "main_finding": "The note advocates changes to R&D procurement, IP valuation, university spinouts and technology transfer.",
+        "method_or_basis": "Policy feedback from a network of European universities of science and technology.",
+        "qualification": "The document is a stakeholder position rather than independent evidence; it does not meet the A-strand evidence-product threshold.",
+        "radar_relevance": "Useful as advocacy context only, not as a verified evidence item for this scan.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMipAFBVV95cUxOREFqT1BEbW0tdk4tN0hTVERTZUtjVVMzY2F5Q00xcVMyMmpCWlM2ZUp0YUFwRDY3WGpZRmtpcWhqdDk4Z0VyRFFfYXlublRqWW0tQWVzVHhZOTQzWWRWVmlKWmNvNndpdExUNXpwaDhNNkVqeG8xQTV1TUs4aFFsV1VhQUs1aEZLZXAxTmZnSzI4amh5X21XZzNDS0kwVEJhR1Axaw?oc=5",
+      "source_hash": "0c9be315",
+      "identity_hash": "a966dc3c2247e545",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "matched",
+            "note": "The supplied record was matched to the publisher or issuing-body page; the recovered source content was checked for identity and substantive fit."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact headline was matched to the publisher's article and its substantive report text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://sciencebusiness.net/news/horizon-europe/dont-cut-space-and-defence-budget-says-eu-commissioner",
+            "title": "Don’t cut space and defence budget, says EU commissioner",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CURRENT_DEVELOPMENT",
+        "reason": "Science|Business reports that the EU Commissioner for Defence and Space challenged proposed cuts to the future Competitiveness Fund's defence and space window, including support for research and innovation. The budget negotiation is a live EU R&I funding development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU defence and space R&I budget under negotiation",
+      "reader_what": "The Commissioner for Defence and Space opposed proposed reductions to future EU defence and space funding.",
+      "reader_why": "The proposed budget window includes support for research, innovation and strategic space infrastructure.",
+      "reader_more": "The figures are negotiating positions, not final allocations. The article is useful for tracking the live budget debate and the Commissioner's stated position.",
+      "deep_analysis": {
+        "work_kind": "Current EU budget negotiation report",
+        "research_question": "How might proposed cuts to the Competitiveness Fund affect European defence and space R&I?",
+        "main_finding": "The report describes proposed reductions in the defence/space window and Horizon Europe relative to the Commission's proposal, alongside the Commissioner's objections.",
+        "method_or_basis": "Reporting on the Commissioner's public remarks and current Council budget negotiating figures.",
+        "qualification": "The figures are negotiating proposals, not a final adopted EU budget.",
+        "radar_relevance": "A current development affecting the scale and allocation of strategic EU research, defence and space funding.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commissioner for Defence and Space",
+            "class": "eu_body"
+          },
+          "mechanism": "advocates",
+          "direction": "contracts",
+          "status": "in_negotiation",
+          "status_date": "2026-12-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The figures are negotiating proposals, not a final adopted EU budget.",
+          "text": "The Commissioner argued against proposed cuts to EU defence and space funding, warning that they would reduce collaborative projects and strategic R&I capacity.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzZRWl84SGZwRGZLdG1BTlR3Zm92U3A0VS1aZFE4dnNYTVQ5U1docGE5U3M3ZTBIVV9Wc0FHeVd0elBoSGF3NGRmQWJuTnBGYUp6ejFwWFo0dVVZU0JYcUVfdlNHNExWeGNKbVRZMGNKT0lwMWkta2NFeklJRFVaWXNvME83RWkzNERyb0NMVF9VdXJMMndLeG1qM1U3aThIaU91M0ZET0I1bmVEMUc5c0dkQ3U?oc=5",
+      "source_hash": "9464c47c",
+      "identity_hash": "31da2a8e32c0ecd7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "matched",
+            "note": "The supplied record was matched to the publisher or issuing-body page; the recovered source content was checked for identity and substantive fit."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "An exact-title search located the matching publication or a reliable reproduction of the publisher's report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "secondary_syndication",
+            "url": "https://www.affiliatedpress.org/2026/12/10/ebrd-weighs-romania-bet-on-energy-storage-and-ai-infrastructure/",
+            "title": "EBRD Weighs Romania Bet on Energy Storage and AI Infrastructure",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching title and substantive text were recovered from a reproduction/syndication; claims are limited to what that text supports."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The Bloomberg-attributed report says the EBRD is considering possible Romanian energy-storage and data-centre investments. It does not report a committed financing decision or a specific R&I project; the connection to EU R&I capacity is indirect."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Media report on a possible investment",
+        "research_question": "What development is reported?",
+        "main_finding": "The EBRD is reportedly considering investment in Romanian energy storage and possible data-centre backing.",
+        "method_or_basis": "Bloomberg-attributed report reproduced by a secondary news site.",
+        "qualification": "The report describes consideration, not an approved investment or committed project; no research or innovation programme is identified.",
+        "radar_relevance": "Too preliminary and indirect to count as a substantive EU R&I development.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHY1TklWU2pORjZzS3JSSTRBNC1jY1pvMkFZc09zLXFaM08xZl90cWxVWTR6dkg3X0VKRUl5dzFtdTVOZ1F5Q19wLVNPcWcyQll4Nk1tb2tUN0lyN2NlQTEyNUs2WlpRMFFuSUh1dktvSmlkZG8yODlaX2F1aXk1bVp6ZXM?oc=5",
+      "source_hash": "8dac83e0",
+      "identity_hash": "2915cf0d6854b7f6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "matched",
+            "note": "The supplied record was matched to the publisher or issuing-body page; the recovered source content was checked for identity and substantive fit."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact headline was matched to the publisher's article and its substantive report text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+            "title": "EU to ensure nobody gets fired by an AI agent",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "The Financial Times article concerns a proposed EU employment-law initiative on AI agents and workplace dismissals. It is a labour-regulation development, not a substantive R&I system or strategic technology-capacity item."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "Policy-news report",
+        "research_question": "What is the proposed Quality Jobs Act expected to address?",
+        "main_finding": "The article reports a planned EU initiative concerning AI agents and employment protections.",
+        "method_or_basis": "Financial Times reporting on a prospective EU policy initiative.",
+        "qualification": "The policy concerns labour relations and AI deployment, not research funding, research governance or technology development capacity.",
+        "radar_relevance": "Outside the R&I scope despite its AI subject.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.euronews.com/video/2026/12/10/ai-industry-knows-it-cant-manage-possible-threats-says-mep-barry-andrews",
+      "source_hash": "6f113585",
+      "identity_hash": "06f5b056b3795279",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching source text; title, issuing body and substantive content were checked against the recovered document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact headline was matched to the publisher's article and its substantive report text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/video/2026/12/10/ai-industry-knows-it-cant-manage-possible-threats-says-mep-barry-andrews",
+            "title": "AI industry knows it can’t manage possible threats, says MEP",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source identity and substantive content were checked against the recovered publication or issuing-body record. Claims are limited to the evidence described in the source."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "This is a short video/interview in which an MEP comments on AI risks and liability. It is an individual political statement, not a policy proposal, decision or substantive evidence product."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "News video / political comment",
+        "research_question": "What does the MEP say about AI risks?",
+        "main_finding": "The MEP argues that AI companies should bear responsibility for possible harms.",
+        "method_or_basis": "Short Euronews video interview.",
+        "qualification": "The item reports a political view, not a new measure or research finding.",
+        "radar_relevance": "No substantive R&I evidence or qualifying current development.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    }
+  ]
+}
