@@ -16,16 +16,16 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261215T103344Z-b2abca25b507`
+- Current package: `worker-a-20261215T124053Z-473f23c5eeb5`
 - Assigned unresolved records: **23**
-  1. `historical:id:690e4c0880bcf647` — EU’s strategic autonomy in a resource-constrained world - Strategic autonomy starts with natural resources
-  2. `historical:id:3b7460572f3bde32` — North America and European Union Policy Changes Towards Higher Education Relations with China: A Comparative Study
-  3. `historical:id:2dc2f09e451f821c` — International competitiveness and innovation dynamics in the European automotive industry: a creative, self-reinforcing and greening relation
-  4. `historical:id:9336c45f72904d7f` — Deep pockets, DeepSeek, and the EU’s digital drift – European Council on Foreign Relations
-  5. `historical:id:0df5d8d8b8c633c0` — New Book: The US and EU, and the Emerging Supply Chain Network: Politics, Prospects and Allies
-  6. `historical:id:ce014ae18e30e0b9` — The Resilience of Liberalism: Two Years After Russia’s Invasion of Ukraine
-  7. `historical:id:9b3839e42b9fbc17` — More bark than bite? European digital sovereignty discourse and changes to the European Union’s external relations policy
-  8. `historical:id:e9bb578c36777966` — Ari Aalto appointed as Vice President for Safe and connected society research area | VTT
+  1. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
+  2. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
+  3. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS — recovery attempt 2/3
+  4. `link:https://doi.org/10.1002/ffo2.70061` — Technological Forecasting Artifacts: Sources, Mechanisms, and Systemic Vulnerabilities in Foresight Practice — recovery attempt 2/3
+  5. `historical:id:690e4c0880bcf647` — EU’s strategic autonomy in a resource-constrained world - Strategic autonomy starts with natural resources
+  6. `historical:id:9c7d546781ea47dd` — Strategic Foresight in the Digital Transformation Era: Roadmapping Inspired by Design Thinking
+  7. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment — recovery attempt 2/3
+  8. `historical:id:3b7460572f3bde32` — North America and European Union Policy Changes Towards Higher Education Relations with China: A Comparative Study
   - … plus 15 more in the package manifest
 
 ### Worker B
