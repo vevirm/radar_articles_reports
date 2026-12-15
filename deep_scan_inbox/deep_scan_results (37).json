@@ -1,0 +1,1866 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261215T124053Z-473f23c5eeb5",
+  "results": [
+    {
+      "record_key": "link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/",
+      "source_hash": "467f3817",
+      "identity_hash": "5f21fb04c67c68da",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the ERA Portal Austria page; it identifies the joint ERC–Science Europe report and summarizes its research-funding and evaluation findings."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened Science Europe's official report page and the co-published November 2026 report PDF; the PDF identifies Bettina Trueb as author and contains the workshop findings."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_publisher_page",
+            "url": "https://scienceeurope.org/our-resources/research-evaluation-in-the-era-of-ai-workshop-summary-report/",
+            "title": "Research Evaluation in the Era of AI: Workshop Summary Report",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_full_document",
+            "url": "https://www.scienceeurope.org/media/z5vhhgdq/public-report-research-evaluation-in-the-ai-era-final-1.pdf",
+            "title": "Report on the joint ERC-Science Europe workshop on research evaluation in the era of AI",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The report is a substantive European research-funding and evaluation evidence product: it records funders' experience of rising application volumes, peer-review pressure and emerging AI use, and identifies cooperation needs."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Research Evaluation in the Era of AI: Workshop Summary Report",
+          "authors": "Bettina Trueb",
+          "source": "European Research Council and Science Europe",
+          "date": "2026-11",
+          "type": "workshop summary report"
+        },
+        "unset": [],
+        "reason": "The official report PDF gives the formal title, author, co-organising bodies and November 2026 report date; the scanner had used the ERA Portal news headline and outlet as bibliographic fields."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Research evaluation under AI pressure",
+      "reader_what": "A joint ERC–Science Europe workshop report documents funding-application growth, peer-review pressures and emerging uses of AI.",
+      "reader_why": "AI-driven evaluation pressures may alter funding fairness, peer-review sustainability and shared safeguards across research organisations.",
+      "reader_more": "The report draws on a September 2026 workshop involving more than 40 research-funding and research-performing organisations. Participants discussed growing application volumes, AI use by evaluators, confidentiality, fairness and transparency. It records proposals and shared priorities, not adopted common rules.",
+      "deep_analysis": {
+        "work_kind": "workshop summary report",
+        "research_question": "How are AI tools changing research funding applications and evaluation, and what responses are being considered?",
+        "main_finding": "The report records rising application volumes and pressure on peer review, alongside emerging AI-assisted screening and calls for common safeguards.",
+        "method_or_basis": "A workshop summary based on participant discussions, prior questionnaires and case-study presentations; it records shared concerns and possible cooperation rather than measured effects.",
+        "qualification": "This is a workshop summary of participant discussions, not an evaluation of AI tools or measured policy outcomes; recommendations are not adopted rules.",
+        "radar_relevance": "Direct evidence about European research-funding organisations, peer-review systems and research-evaluation governance.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.assessment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Research Council and Science Europe",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-11",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is a workshop summary of participant discussions, not an evaluation of AI tools or measured policy outcomes; recommendations are not adopted rules.",
+          "text": "The ERC–Science Europe workshop report advocates shared safeguards, evidence exchange and common standards for AI-assisted research evaluation.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1007/s11192-026-05928-z",
+      "source_hash": "d71f781b",
+      "identity_hash": "1d7bebdf605bf4d6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI identifies the Scientometrics article by Burmaoğlu, Saritas and Kara; publisher-index records match the title and authors."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching Research Square full-text PDF supplied through the OpenAlex retrieval route; its title, authors and abstract match the journal article and the body describes the full three-layer pipeline."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Cross-checked DOI 10.1007/s11192-026-05928-z against Springer-indexed and bibliographic records for the same title and author team."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_record",
+            "url": "https://doi.org/10.1007/s11192-026-05928-z",
+            "title": "LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_full_text",
+            "url": "https://assets-eu.researchsquare.com/files/rs-9166858/v1_covered_8e145e06-885a-4dad-8f1c-5a8ed404407f.pdf?c=1774983076#page=6",
+            "title": "LLM-Augmented Innovation Regime Classification: A Hybrid Framework for Patentometric Foresight",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_TRANSFERABLE_FORESIGHT_METHOD",
+        "reason": "The article proposes and empirically tests a transferable patent-foresight pipeline: quantitative patent indicators are mapped to an ontology, with an LLM used only to calibrate structurally ambiguous cases."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "A hybrid pipeline for patentometric foresight",
+      "reader_what": "The article combines patent indicators, an eight-regime ontology and constrained LLM calibration to classify innovation trajectories.",
+      "reader_why": "It offers a replicable approach to interpreting patent-based innovation trajectories for technology foresight.",
+      "reader_more": "The framework is tested on 41,475 green-hydrogen patents across 2005–2024. It uses seven indicators, rolling windows, an eight-regime ontology and an LLM to adjudicate ambiguous cases. The authors report fewer unclassified observations and use Markov analysis to characterize regime transitions.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed methods article",
+        "research_question": "How can patentometric indicators be translated into interpretable innovation regimes for technology foresight?",
+        "main_finding": "The authors propose a three-layer framework and test it on a large green-hydrogen patent corpus, using LLMs as constrained calibration agents rather than standalone classifiers.",
+        "method_or_basis": "The study combines seven patentometric indicators, an eight-regime ontology and constrained LLM calibration, followed by Markov-chain analysis and predictive-validity tests.",
+        "qualification": "The framework is evaluated on one green-hydrogen patent corpus; reported improvements and predictive relationships do not establish general validity across technologies.",
+        "radar_relevance": "A transferable patent-foresight method, not an EU-specific finding; it belongs in the geography-independent methods strand.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "methods.foresight",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Serhat Burmaoğlu, Ozcan Saritas and Karahan Kara",
+            "class": "other"
+          },
+          "mechanism": "integrates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-09",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The framework is evaluated on one green-hydrogen patent corpus; reported improvements and predictive relationships do not establish general validity across technologies.",
+          "text": "The authors propose a three-layer patentometric foresight pipeline combining indicators, an innovation-regime ontology and constrained LLM semantic calibration.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5",
+      "source_hash": "ad258175",
+      "identity_hash": "f1c6a729f9e02fb7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "Opened the supplied Google News RSS redirect; the reader-facing redirect was inaccessible and yielded no Science article text."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "The assigned Science news article has no DOI or other DOI identifier in the job record."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "partial",
+            "note": "Searched the exact headline in quotation marks; results identify a Science Magazine article but do not expose the Science article body."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "partial",
+            "note": "Searched the headline with Gretchen Vogel and 9 December 2026; a publication database lists the matching Science Magazine byline and date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "not_found",
+            "note": "Searched Science.org for the exact headline and author; no accessible Science article page or legitimate full-text copy was returned."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "partial",
+            "note": "Broader searches found independent reporting on Saxony-Anhalt's new government and secondary listings of the Science headline, but not the assigned article's substantive text."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "C",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The Science article is identifiable by title, byline and publication date, but its reader-facing Google News redirect and the Science article text could not be recovered. Secondary reports on the underlying German development are not substitutes for the assigned article."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1002/ffo2.70061",
+      "source_hash": "9fbcba1e",
+      "identity_hash": "96a32e9d63d158bd",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "Opened the supplied DOI and Wiley article route; the Wiley page returned an access error and no article body."
+          },
+          {
+            "step": "doi",
+            "outcome": "partial",
+            "note": "The DOI is indexed as Reza Hafezi's 2026 Futures & Foresight Science article with the assigned title, but DOI resolution did not provide readable full text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "partial",
+            "note": "Searched the exact title; bibliographic and abstract records match, but the returned content is limited to the abstract."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "partial",
+            "note": "Searched the title with Reza Hafezi and 2026; records consistently identify the same article and DOI."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "blocked",
+            "note": "Checked Wiley's article and PDF routes; no accessible publisher full text or author/repository copy was found."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "partial",
+            "note": "Broader searches found the same abstract and bibliographic record on secondary indexing sites, but no additional primary full-text source."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "B",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The DOI, title and author are corroborated, and a substantive abstract describes a proposed diagnostic framework, but the article's full text or an adequate primary text could not be recovered."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:690e4c0880bcf647",
+      "source_hash": "6fd3c514",
+      "identity_hash": "62c4150c5879be79",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the JRC Publications Repository record for JRC149354; it confirms the report title, European Commission publisher, authors and strategic-autonomy scope."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching JRC149354 PDF excerpt, including its highlights on critical raw materials, imported inputs, ecosystem degradation and clean-transition dependencies."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_repository_record",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149354",
+            "title": "EU’s strategic autonomy in a resource-constrained world - Strategic autonomy starts with natural resources",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document_excerpt",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC149354/JRC149354_01.pdf",
+            "title": "EU’s strategic autonomy in a resource-constrained world - Strategic autonomy starts with natural resources",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The JRC brief provides an evidence-based assessment of the EU's strategic resource base and critical dependencies that condition the material foundations of strategic technologies and the clean transition."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "European Commission, Joint Research Centre",
+          "date": "2026-12-01"
+        },
+        "unset": [],
+        "reason": "The official JRC repository identifies the European Commission as publisher and gives the report's issue date as 1 December 2026; the scanner had used the repository name and an incorrect date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Natural resources and EU strategic autonomy",
+      "reader_what": "A JRC brief maps Europe's natural-resource assets, imported inputs and ecosystem vulnerabilities affecting strategic autonomy.",
+      "reader_why": "It documents material dependencies and ecosystem pressures that constrain the resource base for strategic technologies and the clean transition.",
+      "reader_more": "The brief is Part I of a three-part JRC series and provides an evidence-based stocktake of critical raw materials, water, soils, forests, biomass and oceans. It identifies imported inputs and domestic ecosystem degradation as distinct vulnerabilities. Its relevance to R&I is through the material conditions for strategic technology and industrial development.",
+      "deep_analysis": {
+        "work_kind": "JRC science-for-policy brief",
+        "research_question": "What natural-resource assets and dependencies condition the EU's open strategic autonomy?",
+        "main_finding": "The brief identifies natural capital as an asset while highlighting imported critical inputs and domestic ecosystem degradation as vulnerabilities.",
+        "method_or_basis": "An evidence-based stocktake of critical raw materials, water, soils, forests, biomass and oceans, drawing on JRC analysis.",
+        "qualification": "This is an evidence-based resource stocktake, not a direct assessment of R&I performance; its R&I relevance is through critical-resource dependencies for strategic technologies.",
+        "radar_relevance": "Strategic-resource dependencies form part of the external and material environment for EU clean-technology and industrial capability.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "materials.critical_raw",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission, Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is an evidence-based resource stocktake, not a direct assessment of R&I performance; its R&I relevance is through critical-resource dependencies for strategic technologies.",
+          "text": "The JRC brief identifies imported critical inputs and degradation of domestic natural capital as vulnerabilities for EU strategic autonomy and the clean transition.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:9c7d546781ea47dd",
+      "source_hash": "5a48ce02",
+      "identity_hash": "0b749cbd2cbb4351",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves to the Wiley Futures & Foresight Science article; the full 21-page publisher PDF was opened."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The Wiley PDF confirms DOI 10.1002/ffo2.70029, title, three authors, journal and 2025 publication year."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Recovered and read the complete 21-page Wiley PDF; it names the Design-inspired Roadmapping (DiRM) model, describes its five-stage integration with design thinking, and reports the airline case study."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/ffo2.70029",
+            "title": "Strategic Foresight in the Digital Transformation Era: Roadmapping Inspired by Design Thinking",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_TRANSFERABLE_FORESIGHT_METHOD",
+        "reason": "The article proposes an improved strategic-roadmapping process that combines design-thinking principles and tools, then tests and refines it through an in-depth organisational case study."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Futures & Foresight Science",
+          "date": "2025-12-29"
+        },
+        "unset": [],
+        "reason": "The Wiley article PDF and issue record identify Futures & Foresight Science and first publication on 29 December 2025."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Design thinking for strategic roadmapping",
+      "reader_what": "The article proposes and tests an improved roadmapping process combining design-thinking principles with established foresight practice.",
+      "reader_why": "The case shows how design-thinking practices can change corporate roadmapping under uncertainty.",
+      "reader_more": "The authors identify limitations in conventional roadmapping and propose a process using human-centredness, creative reframing, learning by doing, and divergence and convergence. They test and develop the process through participant observation, feedback and verification interviews in an airline undergoing digital transformation.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed methods article",
+        "research_question": "How can design-thinking principles improve roadmapping for strategic foresight in disruptive digital transformation?",
+        "main_finding": "The authors propose the Design-inspired Roadmapping (DiRM) model, integrating design-thinking principles and tools into a five-stage roadmapping process, then develop it through an airline case.",
+        "method_or_basis": "A literature-derived process model is tested and refined through participant observation, feedback and verification interviews in an airline undergoing digital transformation.",
+        "qualification": "The process model is developed and tested in one airline case; transferability beyond that organisational setting remains to be demonstrated.",
+        "radar_relevance": "A transferable improvement to strategic foresight roadmapping, with empirical scrutiny in a corporate case.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "methods.roadmapping",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Hung Nguyen, Shalini Mohanty and Jae-Yun Ho",
+            "class": "other"
+          },
+          "mechanism": "integrates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2025-12-29",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The process model is developed and tested in one airline case; transferability beyond that organisational setting remains to be demonstrated.",
+          "text": "The authors propose a roadmapping process that integrates design-thinking practices such as human-centred reframing, learning by doing, and divergent and convergent exploration.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          }
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:cf1f875c1f7390dc",
+      "source_hash": "ee344f7a",
+      "identity_hash": "f2e6d00b89d756c7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves to Emerald's Foresight article record with matching title, author and publication metadata; full text is not available there."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI 10.1108/FS-12-2023-0252 matches Jan Kleňha's article in Foresight, volume 27, issue 5."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search returned the Emerald publisher record and the matching abstract."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "A title-author-year search confirmed Jan Kleňha, Charles University, and the 2025 article; results did not provide the full article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "partial",
+            "note": "Checked Emerald's article page and Charles University repository routes; publisher access is restricted and repository results relate to the author's broader dissertation, not a copy of this article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "partial",
+            "note": "Broader searches found the author's dissertation and associated OSF datasets, but these are related research materials and cannot substitute for the assigned journal article."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "B",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The publisher record confirms the article's identity and its empirical comparison of nonexpert and expert megatrend estimates, but only the abstract was accessible; the full article could not be recovered."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:3b7460572f3bde32",
+      "source_hash": "451de450",
+      "identity_hash": "232fca4ccba582a3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves to the open-access SAGE article; the publisher page and full article PDF were inspected."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching article PDF excerpt; it confirms title, authors, journal, DOI and substantive discussion of EU research collaboration and security policy."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://journals.sagepub.com/doi/10.1177/10283153251315264",
+            "title": "North America and European Union Policy Changes Towards Higher Education Relations with China: A Comparative Study",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_pdf",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1177/10283153251315264",
+            "title": "North America and European Union Policy Changes Towards Higher Education Relations with China: A Comparative Study",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article substantively examines European research-security and higher-education policy toward China, including Horizon participation, sensitive high-tech collaboration and the EU's de-risking approach."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Qiang Zha; Ya Xuan Wang"
+        },
+        "unset": [],
+        "reason": "The publisher PDF gives the second author's name as Ya Xuan Wang; the scanner's 'Yingyi Wang' is incorrect."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU research relations with China",
+      "reader_what": "The article compares North American and EU policy shifts, finding EU de-risking rather than comprehensive decoupling in research and higher education.",
+      "reader_why": "It documents how research security is being balanced against continued research and student exchange with China.",
+      "reader_more": "The study applies the Multiple Streams Framework to policy texts and selected cases, including Germany. It describes EU concerns about knowledge transfer and sensitive high-tech collaboration, while noting that EU policy continues to balance risks with the benefits of engagement.",
+      "deep_analysis": {
+        "work_kind": "comparative policy study",
+        "research_question": "How have geopolitical tensions reshaped North American and EU higher-education relations with China?",
+        "main_finding": "The article finds a divergence between North American decoupling and EU de-risking, including risk controls on sensitive research collaboration.",
+        "method_or_basis": "The study applies the Multiple Streams Framework to policy texts and selected country cases, including Germany.",
+        "qualification": "The study compares policy texts and selected country cases; EU-level policy is not uniform, and the article notes limited published EU-specific policy material.",
+        "radar_relevance": "Evidence about European research security, international collaboration and the governance of research links with China.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research_security.screening",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and selected EU member-state governments",
+            "class": "eu_body"
+          },
+          "mechanism": "screens",
+          "direction": "becomes_conditional",
+          "status": "operating",
+          "status_date": "2025",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The study compares policy texts and selected country cases; EU-level policy is not uniform, and the article notes limited published EU-specific policy material.",
+          "text": "The study finds that EU policy has moved toward risk-based de-risking in research and higher-education relations with China while retaining engagement.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:2dc2f09e451f821c",
+      "source_hash": "afe6d6a3",
+      "identity_hash": "40df85a2902994be",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI identifies the Taylor & Francis article; publisher metadata confirms title, authors, journal and online publication date."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching OpenAlex-cached article PDF excerpt and cross-checked it against the publisher record."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Recovered the author-deposited full article PDF from the University of Turin repository; its title, authors and DOI match the publisher record."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_record",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/10438599.2025.2464593",
+            "title": "International competitiveness and innovation dynamics in the European automotive industry: a creative, self-reinforcing and greening relation",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_repository_full_text",
+            "url": "https://iris.unito.it/bitstream/2318/2071670/2/2025_EINT_Novaresio_Patrucco.pdf#page=2",
+            "title": "International competitiveness and innovation dynamics in the European automotive industry: a creative, self-reinforcing and greening relation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This peer-reviewed empirical study directly examines innovation and R&D dynamics in a major European industrial sector, including the relationship between trade, productivity and greener vehicle technologies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Innovation dynamics in European automotive industry",
+      "reader_what": "The study links export performance, productivity and R&D to innovation dynamics and greener vehicle technologies in Europe's automotive sector.",
+      "reader_why": "It links trade performance, productivity and innovation to greener technological change in a major European sector.",
+      "reader_more": "The authors use an empirical approach to examine whether out-of-equilibrium export performance is associated with greater innovation, and whether trade and R&D reinforce one another. They find support for a self-reinforcing relationship and a shift toward greener innovations in hybrid and electric vehicles.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed empirical article",
+        "research_question": "How do trade performance and innovation interact in the European automotive industry, including its greening?",
+        "main_finding": "The authors find evidence of a self-reinforcing relationship between exports, productivity and innovation, associated with greener vehicle technologies.",
+        "method_or_basis": "An empirical analysis of out-of-equilibrium export performance, productivity and R&D expenditure in the European automotive sector.",
+        "qualification": "The empirical study examines trade, productivity and R&D relationships in the European automobile sector; it does not establish that the same dynamics apply across all industries.",
+        "radar_relevance": "Evidence about innovation and industrial capability in a major European sector undergoing technological and environmental transition.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European automotive industry",
+            "class": "other"
+          },
+          "mechanism": "feeds_into",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2025",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The empirical study examines trade, productivity and R&D relationships in the European automobile sector; it does not establish that the same dynamics apply across all industries.",
+          "text": "The study finds a self-reinforcing association between exports, productivity and innovation in the European automotive industry, favouring greener hybrid- and electric-vehicle innovations.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:9336c45f72904d7f",
+      "source_hash": "3cebcb18",
+      "identity_hash": "05d640234096bcc3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied ECFR article page; it confirms title, author Ángel Melguizo, date and the argument about EU industrial AI capability."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Read the stored article text and cross-checked its content against the live ECFR page."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_publisher_page",
+            "url": "https://ecfr.eu/article/deep-pockets-deepseek-and-the-eus-digital-drift/",
+            "title": "Deep pockets, DeepSeek, and the EU’s digital drift",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The ECFR commentary addresses the EU's strategic position in industrial AI relative to the United States and China, and connects existing European industrial strengths to R&D, skills, computing and scale-up constraints."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Ángel Melguizo"
+        },
+        "unset": [],
+        "reason": "The official ECFR page identifies Ángel Melguizo as the author; the scanner record omitted the author."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe's industrial AI strategy",
+      "reader_what": "An ECFR commentary argues that Europe should build on its industrial strengths to develop sector-specific AI capabilities.",
+      "reader_why": "It frames industrial AI adoption as a way to leverage existing European industries despite infrastructure and scale gaps.",
+      "reader_more": "The author contrasts US and Chinese investment with Europe's weaker position in frontier AI. He argues that industrial AI, specialised smaller models, improved financing and less fragmented regulation could help European sectors use their existing data and capabilities. These are policy arguments, not measured outcomes.",
+      "deep_analysis": {
+        "work_kind": "policy commentary",
+        "research_question": "How might the EU use its industrial strengths to compete in an AI-driven economy?",
+        "main_finding": "The author argues for sector-specific industrial AI, stronger financing and a more innovation-friendly implementation of EU rules.",
+        "method_or_basis": "A short author commentary drawing on industry comparisons and cited external estimates, rather than a systematic empirical study.",
+        "qualification": "This is a short author commentary rather than a systematic empirical study; its recommendations and projections should be treated as argument, not established effects.",
+        "radar_relevance": "Strategic analysis of Europe's industrial AI position and the policy conditions shaping future technological competitiveness.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "ai.adoption",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Ángel Melguizo",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2025-01-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is a short author commentary rather than a systematic empirical study; its recommendations and projections should be treated as argument, not established effects.",
+          "text": "Ángel Melguizo argues that the EU should promote industry-specific AI, reduce regulatory fragmentation and improve financing conditions to strengthen its technological position.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:04784e236434fa61",
+      "source_hash": "f772fc62",
+      "identity_hash": "f150765f7a6feb77",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The DOI resolves to the Karazin University journal article; the official journal PDF was opened and matched the title and author."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the official Karazin journal PDF, including the abstract, methods and proposed regulatory transformation matrix."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_journal_full_text",
+            "url": "https://periodicals.karazin.ua/tpdu/article/download/25824/23201",
+            "title": "Transformation of state regulation mechanisms for economic security amid modern hybrid threats: European experience and Ukrainian realities",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The article analyzes general economic-security regulation and Ukrainian state reform; European examples and references to foresight do not establish a substantive EU R&I-system or strategic R&I-position connection."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Denys Papyrin",
+          "source": "Theory and Practice of Public Administration",
+          "type": "peer-reviewed journal article"
+        },
+        "unset": [],
+        "reason": "The official journal PDF identifies the author as Denys Papyrin and the publication as Theory and Practice of Public Administration."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Economic-security regulation in Ukraine",
+      "reader_what": "The article compares regulatory approaches to economic security and proposes a modernization matrix for Ukraine.",
+      "reader_why": "",
+      "reader_more": "The paper reviews neoclassical, institutional, network-based and proactive approaches to economic security, using European experience to inform Ukrainian reform. Its references to foresight concern general economic-security regulation rather than EU research and innovation.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed public-administration article",
+        "research_question": "How might Ukraine modernize economic-security regulation using European experience?",
+        "main_finding": "The article proposes a framework for Ukrainian economic-security regulation and draws on selected European practices.",
+        "method_or_basis": "The paper reviews four approaches to economic-security regulation and proposes a transformation matrix for Ukrainian public administration.",
+        "qualification": "Its European examples concern general economic-security regulation rather than EU research and innovation; references to foresight are general regulatory tools.",
+        "radar_relevance": "A Routes 1–3 fail because the source does not examine a European R&I-system mechanism or strategic R&I position.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:0df5d8d8b8c633c0",
+      "source_hash": "27684d51",
+      "identity_hash": "90dd41695eb38be5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the ECIPE announcement page; it identifies the book, its authors and the broad supply-chain/geoeconomic subject."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched the book title and author names; the Institute for Security and Development Policy book listing independently confirms the 2024 monograph and authors."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_announcement",
+            "url": "https://ecipe.org/insights/us-eu-supply-chain-network-politics/",
+            "title": "New Book: The US and EU, and the Emerging Supply Chain Network: Politics, Prospects and Allies",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_book_record",
+            "url": "https://www.isdp.eu/publication/the-us-and-eu-and-the-emerging-supply-chain-network-politics-prospects-and-allies/",
+            "title": "The US and EU, and the Emerging Supply Chain Network: Politics, Prospects, and Allies",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The ECIPE page announces a broad book on transatlantic supply chains and geopolitical economic security; its mentions of R&D infrastructure and innovation are contextual, not a substantive analysis of European R&I."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Transatlantic supply-chain geopolitics",
+      "reader_what": "The page announces a book about US–EU supply chains, strategic dependencies and economic security.",
+      "reader_why": "",
+      "reader_more": "The book's stated themes include diversification, domestic capabilities, alliances and economic resilience. R&D infrastructure and innovation appear as elements of a wider geoeconomic discussion, not as the central subject or a developed account of the European R&I system.",
+      "deep_analysis": {
+        "work_kind": "book announcement",
+        "research_question": "What strategic dependencies and policy responses shape US–EU supply-chain relations?",
+        "main_finding": "The announcement describes a broad geoeconomic analysis of supply chains and strategic dependency.",
+        "method_or_basis": "The ECIPE page summarizes a book on supply-chain networks, geopolitical shifts and economic security.",
+        "qualification": "The book's references to R&D infrastructure and innovation are contextual elements, not a substantive analysis of European R&I.",
+        "radar_relevance": "A Routes 1–3 fail because the source does not substantively analyze European research, innovation or strategic technology capability.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:ce014ae18e30e0b9",
+      "source_hash": "a1ea671c",
+      "identity_hash": "aa86289d36bd3698",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the ECIPE article page; it confirms the title, February 2024 date, author Renata Zilli and political focus."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the complete ECIPE article text, including its discussion of sanctions, Ukraine, European unity and labour-market pressures in Russia."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_publisher_page",
+            "url": "https://ecipe.org/insights/resilience-of-liberalism-two-years-russia-ukraine/",
+            "title": "The Resilience of Liberalism: Two Years After Russia’s Invasion of Ukraine",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The article discusses liberalism, the war in Ukraine, sanctions and European political unity; it does not substantively address research, innovation or strategic technology capability."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Renata Zilli"
+        },
+        "unset": [],
+        "reason": "The official ECIPE page identifies Renata Zilli as the author; the scanner record omitted the author."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Liberalism and the war in Ukraine",
+      "reader_what": "The commentary discusses the political resilience of liberalism, European unity, sanctions and Ukraine's future.",
+      "reader_why": "",
+      "reader_more": "The article argues for sustaining liberal democratic alliances and support for Ukraine. It also discusses Russia's labour shortages and access to high-tech goods, but does not analyze European research or innovation mechanisms.",
+      "deep_analysis": {
+        "work_kind": "policy commentary",
+        "research_question": "What does Russia's invasion of Ukraine mean for liberalism and European political unity?",
+        "main_finding": "The author argues that the war has revived the need for a cohesive liberal alliance and sustained European support for Ukraine.",
+        "method_or_basis": "The article is a political commentary drawing on contemporary events and economic comparisons.",
+        "qualification": "References to high-tech goods and labour-market change concern Russia's war economy, not EU research and innovation capacity.",
+        "radar_relevance": "A Routes 1–3 fail because the source does not substantively address European research, innovation or strategic technology capability.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:9b3839e42b9fbc17",
+      "source_hash": "b194c5ff",
+      "identity_hash": "63603608e01c3ae6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI identifies Julia Carver's Journal of European Public Policy article; the publisher record and article PDF match."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching OpenAlex-cached PDF excerpt and cross-checked the title, author, journal, DOI and abstract against the publisher record."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Recovered the publisher's article record and full-article PDF; the abstract identifies archival research and 20 elite interviews."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_record",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/13501763.2023.2295523",
+            "title": "More bark than bite? European digital sovereignty discourse and changes to the European Union’s external relations policy",
+            "evidence_used": true
+          },
+          {
+            "kind": "cached_primary_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W4390511955.pdf",
+            "title": "More bark than bite? European digital sovereignty discourse and changes to the European Union’s external relations policy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The peer-reviewed study provides substantive evidence about the EU's strategic digital-sovereignty agenda and its external cyber and 5G policy instruments, a clearly supported strategic-technology governance connection."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Digital sovereignty and EU external action",
+      "reader_what": "The study finds that digital-sovereignty discourse shaped the 5G Toolbox but did not produce comparable changes across other EU cyber instruments.",
+      "reader_why": "It shows that digital-sovereignty discourse has uneven effects across EU external cyber-policy instruments.",
+      "reader_more": "The article combines archival research and 20 elite interviews to examine the Cyber Diplomacy Toolbox, external cyber-capacity-building initiatives and the 5G Toolbox. It finds substantial discourse-related change in the 5G Toolbox process, but not in the other two policy areas.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed policy study",
+        "research_question": "Has European digital-sovereignty discourse driven concrete changes in EU external-action policies using cyber instruments?",
+        "main_finding": "The study finds uneven effects: discourse influenced the 5G Toolbox but failed to drive comparable changes in two other instruments.",
+        "method_or_basis": "The article combines archival research and 20 elite interviews to examine the Cyber Diplomacy Toolbox, external cyber-capacity-building initiatives and the 5G Toolbox.",
+        "qualification": "The study examines three EU external-action policy instruments over 2017–2022; its findings concern discourse and policy change, not measured industrial or research outcomes.",
+        "radar_relevance": "Evidence about the EU's strategic digital-sovereignty agenda and governance of cyber-relevant technology instruments; not a measure of R&D performance.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "feeds_into",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2024-01-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The study examines three EU external-action policy instruments over 2017–2022; its findings concern discourse and policy change, not measured industrial or research outcomes.",
+          "text": "The study finds that European digital-sovereignty discourse influenced the 5G Toolbox process but did not drive comparable changes in the Cyber Diplomacy Toolbox or external cyber-capacity-building initiatives.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:e9bb578c36777966",
+      "source_hash": "ce18eb47",
+      "identity_hash": "30f5af0f2b10ca35",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened VTT's official news page; it confirms the appointment, date, role and research-area themes."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the full VTT announcement; it describes Ari Aalto's career and the remit of the Safe and Connected Society research area."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_institutional_announcement",
+            "url": "https://www.vttresearch.com/en/news-and-ideas/ari-aalto-appointed-vice-president-safe-and-connected-society-research-area",
+            "title": "Ari Aalto appointed as Vice President for Safe and connected society research area",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The VTT page announces a single leadership appointment; it does not report a new research programme, funding instrument, governance change or measurable shift in Finnish R&I capacity."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Ari Aalto appointed as Vice President for Safe and connected society research area"
+        },
+        "unset": [],
+        "reason": "The official VTT page gives the title without the scanner's appended '| VTT' suffix."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "VTT research leadership appointment",
+      "reader_what": "VTT announced Ari Aalto's appointment as vice president of its Safe and Connected Society research area.",
+      "reader_why": "",
+      "reader_more": "The announcement describes the appointee's career and the research area's themes, including situational awareness, secure communications, 5G, cybersecurity and remote sensing. It reports a personnel change rather than a substantive new R&I development.",
+      "deep_analysis": {
+        "work_kind": "institutional personnel announcement",
+        "research_question": "Who will lead VTT's Safe and Connected Society research area?",
+        "main_finding": "VTT announced that Ari Aalto would take up the vice-presidency in January 2024.",
+        "method_or_basis": "The source is an institutional news announcement describing the appointment and the research area's remit.",
+        "qualification": "A single leadership appointment does not establish a change in research funding, capacity, infrastructure, collaboration or technology policy.",
+        "radar_relevance": "A Routes 1–3 fail because the source reports a routine personnel change rather than a substantive R&I development.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:debf9c2b7bf0e07c",
+      "source_hash": "e3db4429",
+      "identity_hash": "97dac59914cb63f3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened Interface's official RELOADED policy brief; it confirms the title, authors, publication date, data and EU RTO findings."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the stored full article text and checked its quantitative findings and stated methodological limitations against the official page."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_text",
+            "url": "https://www.interface-eu.org/publications/who-developing-chips-future-reloaded",
+            "title": "Who is developing the chips of the future? RELOADED",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The policy brief provides quantitative evidence about EU semiconductor research capacity, the role of research and technology organisations, and the changing relationship between academia, industry and international collaborators."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Jan-Peter Kleinhans; Julia Christina Hess; Laurenz Hemmen",
+          "source": "Interface"
+        },
+        "unset": [],
+        "reason": "The official publication page identifies all three authors and lists Interface as publisher."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU semiconductor research power",
+      "reader_what": "The analysis finds that EU research and technology organisations are major contributors to semiconductor research, while industry contributions have declined.",
+      "reader_why": "It shows that EU semiconductor research power depends heavily on RTOs and is unevenly distributed across member states.",
+      "reader_more": "The authors analyze 17,518 invited papers from three leading semiconductor conferences over 1995–2022. They find that EU RTOs contributed 36% of the EU's papers in 2022, twice the contribution of EU companies, with imec and CEA-Leti especially prominent. The authors caution that conference papers are only a proxy for research power.",
+      "deep_analysis": {
+        "work_kind": "quantitative policy brief",
+        "research_question": "How has semiconductor research power shifted between academia, industry and RTOs, and what role do EU RTOs play?",
+        "main_finding": "The analysis finds a growing role for EU RTOs and a decline in EU industry paper contributions, with research concentrated in a small number of institutions and member states.",
+        "method_or_basis": "The authors analyze 17,518 invited papers from three leading semiconductor conferences over 1995–2022, using conference-paper contributions as a proxy for research power.",
+        "qualification": "Conference-paper contributions are used as a proxy for research power and cover three major semiconductor conferences, not the full R&D or industrial innovation landscape.",
+        "radar_relevance": "Direct evidence about European strategic-technology research capacity, institutional concentration and academia-industry collaboration.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "EU semiconductor research and technology organisations",
+            "class": "other"
+          },
+          "mechanism": "adds_capacity",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2023-06-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Conference-paper contributions are used as a proxy for research power and cover three major semiconductor conferences, not the full R&D or industrial innovation landscape.",
+          "text": "The analysis finds that EU research and technology organisations contributed 36% of EU semiconductor conference papers in 2022, twice the contribution of EU companies.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:1efe5ff0021d7d57",
+      "source_hash": "5f7c8670",
+      "identity_hash": "c8e2ccc25a7e63fa",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI identifies the Comparative European Politics article; the publisher version and accepted author manuscript were checked."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching author-manuscript PDF excerpt, including its abstract, research question, 1,004-project corpus and topic-model methods."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Recovered the accepted author manuscript from Roskilde University and checked the publication record against the journal citation."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_repository_full_text",
+            "url": "https://rucforsk.ruc.dk/ws/portalfiles/portal/108766158/Changing_the_topics_AUG_2022_final.pdf",
+            "title": "Changing the topics: The social sciences in EU-funded research projects",
+            "evidence_used": true
+          },
+          {
+            "kind": "institutional_publication_record",
+            "url": "https://forskning.ruc.dk/en/publications/changing-the-topics-the-social-sciences-in-eu-funded-research-pro/",
+            "title": "Changing the topics: the social sciences in EU-funded research projects",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This empirical article directly studies how EU Framework Programme funding has shaped the topics and intended users of social-science research, qualifying as evidence about a European R&I-system mechanism."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2023"
+        },
+        "unset": [],
+        "reason": "The institutional publication record lists the article as published in April 2023; the scanner date corresponds to an earlier manuscript/repository timestamp."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Changing priorities in EU-funded social science",
+      "reader_what": "The study finds a shift from integration- and welfare-state research toward stakeholder-driven innovation in EU-funded social-science projects.",
+      "reader_why": "It provides evidence that EU funding priorities shape the topics and intended users of social-science research.",
+      "reader_more": "The authors analyze 1,004 projects funded from Framework Programme 4 through Horizon 2020 using topic modelling and multiple correspondence analysis. They identify a shift toward stakeholder-oriented and market-innovation themes, while noting differences among topic clusters and funding periods.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed empirical article",
+        "research_question": "How has EU research funding changed the topics and intended users of social-science research?",
+        "main_finding": "The analysis identifies a shift from structural challenges of European integration toward research framed around immediate solutions for enterprises and public institutions.",
+        "method_or_basis": "The authors analyze 1,004 projects funded from Framework Programme 4 through Horizon 2020 using topic modelling and multiple correspondence analysis.",
+        "qualification": "The analysis covers 1,004 EU-funded social-science projects from FP4 to Horizon 2020 and does not establish that all disciplines or later programmes follow the same pattern.",
+        "radar_relevance": "Direct evidence about the relationship between EU funding priorities and the organization and orientation of publicly funded research.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union Framework Programmes",
+            "class": "eu_body"
+          },
+          "mechanism": "prioritises",
+          "direction": "becomes_conditional",
+          "status": "operating",
+          "status_date": "2023",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The analysis covers 1,004 EU-funded social-science projects from FP4 to Horizon 2020 and does not establish that all disciplines or later programmes follow the same pattern.",
+          "text": "The study finds a shift in EU-funded social-science projects from research on European integration and welfare-state challenges toward stakeholder-driven innovation and immediate solutions.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:6dec61ff939f82ba",
+      "source_hash": "46c1131b",
+      "identity_hash": "82fcc9f275b5654a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the official NSF/NSB news update; it identifies the report, U.S.-focused findings and the single EU aggregate comparison."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the full official NSF page and its linked Publications Output report description; the subject is the U.S. science and engineering enterprise."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_institutional_page",
+            "url": "https://www.nsf.gov/nsb/updates/nsb-report-highlights-key-role-united-states-scientific",
+            "title": "NSB report highlights key role of United States in scientific collaborations",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The NSB update concerns U.S. publication output and collaboration; the EU appears only as an aggregate comparator statistic, not as the subject of a European R&I analysis."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "U.S. publication-output trends",
+      "reader_what": "The NSB update reports U.S. publication output, international collaboration and demographic differences in research publishing.",
+      "reader_why": "",
+      "reader_more": "The report analyzes more than 44 million publications from 1996–2020 and focuses on U.S. trends. It notes that EU countries collectively produced 24% of global publications in 2020, but this is a comparator statistic rather than a substantive EU analysis.",
+      "deep_analysis": {
+        "work_kind": "institutional report announcement",
+        "research_question": "What does the NSB report show about U.S. scientific publication output and collaboration?",
+        "main_finding": "The report highlights the United States' collaboration patterns and demographic differences in publication rates.",
+        "method_or_basis": "The NSB update summarizes analysis of more than 44 million publications from 1996–2020, focused on U.S. trends.",
+        "qualification": "The EU appears only as an international comparator in one aggregate statistic.",
+        "radar_relevance": "A Routes 1–3 fail because the source does not examine European R&I mechanisms or trajectories.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:573222ea74da489f",
+      "source_hash": "faeca4cf",
+      "identity_hash": "1136ab19570c0450",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened Interface's official 2021 policy brief; it confirms title, authors, date and the international semiconductor R&D analysis."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the stored full text, including the conference-paper dataset, regional comparisons and the EU member-state/RTO findings."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_text",
+            "url": "https://www.interface-eu.org/publications/who-developing-chips-future",
+            "title": "Who is developing the chips of the future?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The policy brief provides quantitative historical evidence about Europe's semiconductor R&D position and the concentration of research contributions across member states and institutions."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Jan-Peter Kleinhans; Julia Christina Hess; Pegah Maham; Anna Semenova",
+          "source": "Interface"
+        },
+        "unset": [],
+        "reason": "The official publication page identifies all four authors and lists Interface as publisher."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe's semiconductor R&D baseline",
+      "reader_what": "The 2021 analysis identifies Europe as a major semiconductor R&D region, with research concentrated in a small number of countries and institutions.",
+      "reader_why": "It provides an earlier baseline for the geography and institutional concentration of semiconductor R&D.",
+      "reader_more": "The authors analyze paper contributions to three leading semiconductor conferences over 1995–2020. They identify the United States and Japan as dominant contributors, while Europe remains among the major research regions and EU contributions are concentrated in a handful of member states and RTOs.",
+      "deep_analysis": {
+        "work_kind": "quantitative policy brief",
+        "research_question": "Which countries and institutions contribute to semiconductor R&D, and how has this changed over time?",
+        "main_finding": "The analysis maps conference-paper contributions and identifies a small group of regions and institutions as the principal sources of semiconductor research.",
+        "method_or_basis": "The authors analyze invited papers from three leading semiconductor conferences over 1995–2020.",
+        "qualification": "The analysis uses invited papers from three semiconductor conferences as a proxy for R&D power and treats EU28, including the UK, as a fixed set across 1995–2020; it does not capture all industrial research or innovation.",
+        "radar_relevance": "Historical evidence about Europe's position and institutional concentration in a strategic technology research field.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European semiconductor research organisations",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2021-06-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The analysis uses invited papers from three semiconductor conferences as a proxy for R&D power and treats EU28, including the UK, as a fixed set across 1995–2020; it does not capture all industrial research or innovation.",
+          "text": "The study reports that the EU's share of invited semiconductor-conference papers rose from 13% in 1995 to 25% in 2020, with more than 80% of EU contributions concentrated in six member states.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:7889294316a73bef",
+      "source_hash": "cf635e2b",
+      "identity_hash": "f3e4bc99b35c450b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied PDF URL now serves a different 2024 document about AI doctoral careers; it does not match the assigned 2020 report."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search found the original Interface policy brief by Sven Herpig, dated 29 October 2020."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "A title-author-year search confirmed the 2020 report and author Sven Herpig in Interface's publication catalogue."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Recovered the correct official Interface publication page under its current index.php route and the matching October 2020 PDF."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A broader search found a second institutional listing with the same title, author and substantive text; the official Interface page remains the primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_publisher_page",
+            "url": "https://www.interface-eu.org/index.php/publications/understanding-security-implications-machine-learning-supply-chain",
+            "title": "Understanding the Security Implications of the Machine-Learning Supply Chain",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_full_document",
+            "url": "https://www.interface-eu.org/index.php/publications/downloadPdf/understanding-security-implications-machine-learning-supply-chain",
+            "title": "Understanding the Security Implications of the Machine-Learning Supply Chain",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The report analyzes machine-learning supply-chain security globally; EU GDPR and NIS rules appear only as regulatory examples alongside U.S. law, not as evidence about EU R&I."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Dr. Sven Herpig",
+          "source": "Interface",
+          "date": "2020-10-29",
+          "type": "policy brief"
+        },
+        "unset": [],
+        "reason": "The recovered official Interface page confirms the author, publisher and date; the original supplied PDF route had become misdirected to an unrelated later document."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Machine-learning supply-chain security",
+      "reader_what": "The policy brief recommends securing the machine-learning supply chain through transparency, validation, resilience and threat exchange.",
+      "reader_why": "",
+      "reader_more": "The report discusses global AI and machine-learning supply-chain risks and recommends security measures for governments and companies. It cites the EU GDPR and NIS Directive among existing regulatory examples, but its analysis is not about European research or innovation capacity.",
+      "deep_analysis": {
+        "work_kind": "policy brief",
+        "research_question": "What security measures should be applied across the machine-learning supply chain?",
+        "main_finding": "The author recommends supply-chain transparency, traceability, validation, fail-safes, threat exchange and machine-learning literacy.",
+        "method_or_basis": "The policy brief synthesizes security risks across the machine-learning supply chain and presents recommendations for governments and companies.",
+        "qualification": "EU GDPR and NIS rules appear only as regulatory examples alongside U.S. law; the report does not analyze EU R&I.",
+        "radar_relevance": "A Routes 1–3 fail because the source does not provide substantive evidence about EU research funding, capacity, governance or strategic technology position.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:4f3e7a0b16309af7",
+      "source_hash": "ff8be497",
+      "identity_hash": "6b6f3bd73ec58ac8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "Opened the supplied Routledge DOI route; the publisher page was inaccessible through the reader."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI 10.4324/9780429351846-11 is associated with Dagmar Rychnovská's chapter in the Routledge volume Emerging Security Technologies and EU Governance."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search found the institutional repository record and the Routledge book contents listing."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "A title-author-year search confirmed Dagmar Rychnovská, 2020, and the chapter's book contribution status."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "partial",
+            "note": "The Routledge table of contents and the author's institutional repository confirm the chapter identity, but the repository explicitly has no full text."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "partial",
+            "note": "Broader searches found the chapter abstract describing EU dual-use research governance, but no legitimate full chapter copy."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The chapter's identity and its focus on EU governance of dual-use research are confirmed by the Routledge book contents and an institutional repository record, but the chapter text itself was not accessible after recovery attempts."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:ea3c8b49a8a8bde9",
+      "source_hash": "fdc5cbfe",
+      "identity_hash": "ae2dc1ecba5ebb4c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the official ITIF press-release page; it confirms the title, date, author and the report's global ranking of policy examples."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected the full ITIF release and its listed policy examples; the European item concerns a proposed digital-services tax."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_institutional_page",
+            "url": "https://itif.org/publications/2019/01/28/china%E2%80%99s-digital-protectionism-and-mercantilist-policies-rank-among-world%E2%80%99s/",
+            "title": "China’s Digital Protectionism and Mercantilist Policies Rank Among the World’s Worst for Sixth Consecutive Year, Undermining Trade and Competition in Key Tech Sectors",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SCOPE_GATE_FAILED",
+        "reason": "A Routes 1–3 were checked. The ITIF release ranks global digital-protectionist policies; its European example is a proposed digital-services tax, not substantive evidence about the EU R&I system or strategic research and technology position."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Global digital-protectionism ranking",
+      "reader_what": "The ITIF release summarizes a global ranking of digital-protectionist policies and innovation-mercantilist measures.",
+      "reader_why": "",
+      "reader_more": "The release identifies China, Europe, Italy and several other jurisdictions among the cases discussed. Its European example is a proposed digital-services and digital-profits tax; it does not analyze EU research funding, innovation capacity or strategic technology position.",
+      "deep_analysis": {
+        "work_kind": "think-tank press release",
+        "research_question": "Which policies did ITIF identify as examples of digital protectionism and innovation mercantilism in 2018?",
+        "main_finding": "The release criticizes a range of national and regional measures that it considers discriminatory toward foreign technology firms.",
+        "method_or_basis": "The release summarizes an annual ITIF ranking of proposed, drafted or implemented policy measures across multiple jurisdictions.",
+        "qualification": "The European example concerns a proposed digital-services tax, not a European R&I-system mechanism.",
+        "radar_relevance": "A Routes 1–3 fail because the source does not provide substantive evidence about the EU R&I system or strategic research and technology position.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:4af3f8680ad004e8",
+      "source_hash": "06b2dcb6",
+      "identity_hash": "0d2d806c7670c859",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves to the Central European Journal of Public Policy article; the publisher PDF and record match title, author and issue."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Inspected the matching PDF excerpt, including the abstract, CORDIS corpus description and analysis of EC nanotechnology roadmapping."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened the publisher's open-access article record and PDF; it confirms the journal's full title and 2018 volume and issue."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_record",
+            "url": "https://reference-global.com/article/10.2478/cejpp-2018-0005",
+            "title": "Technology Roadmaps, Innovation Journeys, and Nanoworld: A Spatio-temporal Consolidation of the EC Nanotechnology Policy",
+            "evidence_used": true
+          },
+          {
+            "kind": "cached_primary_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W4295023718.pdf",
+            "title": "Technology Roadmaps, Innovation Journeys, and Nanoworld: A Spatio-temporal Consolidation of the EC Nanotechnology Policy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": ""
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article directly analyzes European Commission nanotechnology policy roadmapping and its role in shaping research and innovation governance, making it historical evidence about an EU R&I-system mechanism."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Central European Journal of Public Policy"
+        },
+        "unset": [],
+        "reason": "The publisher record identifies the journal as Central European Journal of Public Policy, not the generic Journal of Public Policy."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Nanotechnology roadmaps as EU policy narratives",
+      "reader_what": "The article analyzes how European Commission nanotechnology roadmaps organize policy meanings, actors and imagined innovation pathways.",
+      "reader_why": "It shows how policy roadmaps shape the narrative and governance of an emerging technology field.",
+      "reader_more": "The author combines cognitive linguistics and narratology to analyze approximately 200 CORDIS news items and reports from 1999–2015. The article argues that roadmap narratives stabilize particular understandings of nanotechnology development and privilege some policy choices over others.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed policy analysis",
+        "research_question": "How do technology roadmaps consolidate the European Commission's nanotechnology policy narratives?",
+        "main_finding": "The study identifies recurring metaphors and narrative structures through which EC roadmaps frame nanotechnology as an innovation journey.",
+        "method_or_basis": "The author combines cognitive linguistics and narratology to analyze approximately 200 CORDIS news items and reports from 1999–2015.",
+        "qualification": "The study analyzes a selected corpus of approximately 200 CORDIS news items and reports from 1999–2015; its findings concern policy discourse and narrative structures, not direct innovation outcomes.",
+        "radar_relevance": "Historical evidence about European Commission technology roadmapping and the discursive organization of EU research and innovation policy.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2018",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The study analyzes a selected corpus of approximately 200 CORDIS news items and reports from 1999–2015; its findings concern policy discourse and narrative structures, not direct innovation outcomes.",
+          "text": "The study argues that European Commission nanotechnology roadmaps stabilize an innovation-journey narrative that privileges some policy meanings and excludes alternatives.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    }
+  ]
+}
