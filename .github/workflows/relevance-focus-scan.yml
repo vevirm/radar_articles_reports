@@ -2,8 +2,8 @@ name: Relevance Focus — global aboutness + futures
 
 on:
   schedule:
-    # Between the normal four-hour Radar slots; shared lock prevents overlap.
-    - cron: '47 2,6,10,14,18,22 * * *'
+    # Two independent daily runs (UTC), separate from all other scanner/import events.
+    - cron: '47 2,14 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -14,14 +14,6 @@ on:
           - scan
           - backfill-only
         default: scan
-  workflow_run:
-    workflows:
-      - R&I Radar Scan
-      - R&I Radar Quick Scan — 6 min
-      - R&I Radar Focused Strand Scan — 20 min
-      - Deep Scan V2 — Import Returned Results
-    types: [completed]
-
 permissions:
   contents: read
 
@@ -35,10 +27,9 @@ env:
 
 jobs:
   relevance:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    # A successful upstream trigger also runs full discovery; backfill-only is the sole refresh path.
-    # Global discovery plus independent review-package preparation.
+    # Runs only on the twice-daily UTC schedule or an explicit manual dispatch.
+    # Completion of another scanner or a Deep Scan import never triggers this workflow.
     timeout-minutes: 55
     permissions:
       contents: write
