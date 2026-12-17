@@ -6,40 +6,32 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4611** (Main **2591** + Historical **2020**)
-- Automatic queue still needing V2 verification: **119** (Main **49** + Historical **70**)
-- Currently assigned to workers: **107** (Main **49** + Historical **58**)
+- Authoritative V2 verified: **4673** (Main **2633** + Historical **2040**)
+- Automatic queue still needing V2 verification: **57** (Main **7** + Historical **50**)
+- Currently assigned to workers: **57** (Main **7** + Historical **50**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **59**
-- Automatic queue pending and not yet assigned: **12**
+- Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261217T111419Z-1d3e4c0fbb41`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.54648/eerr2026035` — The New Normal: Securitization of EU Community Policy Areas and the Case of Space
-  2. `link:https://doi.org/10.1080/00036846.2026.2776240` — Artificial intelligence: what drives adoption in EU countries?
-  3. `link:https://allea.org/allea-deepens-collaboration-european-parliament/` — Strengthening the Science-Policy Interface: ALLEA Deepens Collaboration with the European Parliament - ALLEA
-  4. `link:https://cdn.ceps.eu/2026/12/2026-19-ERCC-EU-Korea-nuclear-energy-no1-formatted.pdf` — Licensed to build? EU-Korea nuclear industry cooperation between the Westinghouse settlement and Made in Europe – CEPS
-  5. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=df8ea6c1-f900-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — A framework for investment in research and innovation policy - Publications Office of the EU
-  6. `link:https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics` — The Doral G20: Geopolitics Trumps Economics | Council on Foreign Relations
-  7. `link:https://doi.org/10.2777/2094394` — Future research careers : today's choices for tomorrow's science : final report
-  8. `link:https://doi.org/10.1080/13501763.2026.2779323` — Governing the unverifiable: infrastructural power and the limits of EU regulatory capacity in the quantum transition
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261217T122850Z-e908d86e7b4a`
+- Assigned unresolved records: **21**
+  1. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS — recovery attempt 3/3
+  2. `link:https://doi.org/10.1002/ffo2.70061` — Technological Forecasting Artifacts: Sources, Mechanisms, and Systemic Vulnerabilities in Foresight Practice — recovery attempt 3/3
+  3. `link:https://doi.org/10.54648/eerr2026035` — The New Normal: Securitization of EU Community Policy Areas and the Case of Space — recovery attempt 2/3
+  4. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUI4VkFzRXRKdVJsS3k2TUlndGR6bWI2QkpSTDI3RlIxNURHWmE5NTIweHlibkZpZVJHckZpX056UTdocGpZdDNDSklTZTVaY2tva0hmTk9CVFJzRzFMdGRDZ2xHV3NQeUpfY3hSOWl4Z0JmUjVzQTRrckVjVG16Qnp2UVM?oc=5` — Italian judge censured for using AI to help write rulings — recovery attempt 2/3
+  5. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlUyeExxbTNXZEh2LXNfSDhEZTRkWE1sTGpNYThPS3BkOXE3dGNIeVk3NDQ2ak94LUlGLUhPNXFfUEQxLWMzajRiN1F5eWFmMGhLS3JUS3pUZjg0TV9nRmpWRF9nSFZPcFlLUU9lN1lPNFk4cWI0WVI2aGp3VWVjZm9vTGY?oc=5` — Tesla gets EU approval for ‘hands-off’ driving technology — recovery attempt 2/3
+  6. `link:https://op.europa.eu/en/publication-detail/-/publication/63b65592-f9b0-11f1-b38b-01aa75ed71a1/language-en` — BUDGETARY ASSESSMENT - of the Committee on Budgets - for the Committee on Industry, Research and Energy - on the proposal for a regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (the Cybersecurity Act 2) - (COM(2026)0011 - C10-0015/2026 - 2026/0011(COD)) - Rapporteur for budgetary assessment: Hélder Sousa Silva - Publications Office of the EU — recovery attempt 2/3
+  7. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZ3aDQ4QXlWbktLQm9oZnRzeFVKRnJTUWFsRW1GUFdCNXdsMFM3Znh6LXJlNmQ3dVRkMXd0UlVMRUVpRUFTa2Zxc2pia1NLZ1E5NmFNZGI2Q0xDcy0yblBVLXhiRmVmZElFVVFRblBwSUZ3RzZyODBIZGRJTE1NRnF3RFo3UHZ2M0M2eENfRmFLM2tHSFQydkwtRmxnSTg5Y1o1RUVwQ1gwS3U0dXhFZGl6SzdsV3NMMnNtTTFRUQ?oc=5` — Council debate exposes hurdles ahead for Horizon Europe partnerships — recovery attempt 2/3
+  8. `historical:id:fdcfa760fdd9ce9b` — Leveraging Organizational Ambidexterity for Sustained Growth in Agri‐Food Born Global Firms: A Strategic Foresight Approach — recovery attempt 2/3
+  - … plus 13 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261217T111426Z-05a6d430d015`
-- Assigned unresolved records: **36**
-  1. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDZiMjJIcE1kUEZ2SGExREtoczMzVUJMcW50M2phYmktWHJoNGhZWFVRRXNfaEtfeFlEUXR2NEhqWDZlUWhKVk5VOVR6NUg4aEZnRzdiTXFMb05uLU9JVTlUbTY0VXMxaHhTbUFGT3h3eEJZSDk3bEFUV2ptdkRsMzhCVG5rNkFkUHMzRm9BTXpPa3ptLTk5Y1ZWNV9YZXIzT19Fd2wxTXV6d3JBMjJVRnJmYWQ?oc=5` — Office Workers’ Brain Data Under Scrutiny in EU Bid to Manage AI
-  2. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV9vejgwLWJ6VDdweVFaaktHWXNEQlJicVdQOGYya1RHZHZsS1BiVDJXWk5zcVBvS0JWX2VnSkQ3R2trblIzcGtIdG5yajd0M0xPS2FYV1UzNVA4SS1FTE5BdzhtZ19Zdi05U2NEOUVDR1pRckoyZTZreks3Mmh3Z3NrYUE1S050aVdiNjNEN1dRclBqVjRFOHlSNFRpZmhnY0RuLVVQWjhGTi02UnJhRDk1b3g?oc=5` — Russian Satellite Row Spurs Europe to Strengthen Space Security
-  3. `link:https://www.clean-hydrogen.europa.eu/media/news/clean-hydrogen-partnership-awards-celebrate-innovation-outreach-and-leadership-2026-12-04_en` — Clean Hydrogen Partnership Awards celebrate innovation, outreach and leadership
-  4. `link:https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMzc3WGFHY3FhYktQNDlpd2FZaGpmTHNiRWZfSHJ6R1drOHlYOTJzSUI5bHQ2OWNMV2RaTmlNV3pqMWlPbDhiVWljcEFhVWdiQXE4dk5yc3lwbkk0S0FMZmtfdGNQYWZBS0ZUaHpXYU5qN3hTeGxnamRkU1Q0V01pRElMWVBDYi0wbXMxS3RkUExQZ19iLVluRFF6eVpIOS1FOHpPcmVHQWNYbzVBRHZoRkMyVERKUGtNNmFRTmxueHk5SExyajJPWGxnbkcyMmVINV85X3Y4RkVEZw?oc=5` — Commission collects feedback on deploying cellular-based dual-use drone detection capacity - Shaping Europe’s digital future
-  5. `link:https://doi.org/10.1002/sys.70101` — A Comparative Analysis of Engineer‐to‐Order and Configure‐to‐Order Product Development Using an Enterprise Systems Engineering Framework
-  6. `link:https://doi.org/10.1016/j.segan.2026.102672` — Electrification of the taxi sector and strategies for charging infrastructure locations
-  7. `link:https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc2MxSTM4c3BWQnNkdl9FQXBjajZmWFc5UXZiUm0yVUdlbGE4WGxIbWhMcTNOWFZ3Mlg4ZjRqNk5pcklpSEROczVtRnFQNFVRRE1RVnFvWEVFQml1dnBoN1F4YVAtVE1RUklleDJ1TGZaNklTQW1OSWtoWkxFeGxmNzNWdGJtQ1RyMjBwUFRaSGFnOFNoUFNDS0cwQWJ1R0kyNzc5em1PcGExQktDZmVGS25nNldhYXdCQWpNbFdpcmFpU2h1OS0waEwwRU9uQjN4MlFTY04tSQ?oc=5` — Iceye-Avio deal with stronger Leonardo role will boost Europe's space autonomy, Italy says
-  8. `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXpWQ1ZfMHBpbThUU2VBMkRON2FJcHhiOVp0YlRjT3RNMEgtWFZ3YmhQc0kxNEd5WDd3QUdYRVdQeEY0ZWg3ZWgtbHo5amZxYkdtdkg3MEQ0N0t0QldTLVVWUzRObU9yS01tbUlZbW1MRUtQandhc1M3RlFMSVNmdkJFb3FXSUZqTU44bkdWOEdQQzAwc2FHNndfT0F2LWRlUTRWVmY3dFNseWFiM2paeTVFQWpCRkVnbzB6WGhJMTdlSHdyRXhLdEphaWZJZw?oc=5` — Health, energy, and software keep EU corporate R&D growing - EU Science Hub
-  - … plus 28 more in the package manifest
+- Current package: `worker-b-20261217T122857Z-5017c7c0d055`
+- Assigned unresolved records: **1**
+  1. `historical:id:e81599235a30a902` — Open a new door in dual-use technology – accelerate your business with VTT’s NATO DIANA test centres | VTT
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
