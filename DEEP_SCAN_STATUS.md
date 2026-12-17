@@ -7,30 +7,39 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4611** (Main **2591** + Historical **2020**)
-- Automatic queue still needing V2 verification: **58** (Main **4** + Historical **54**)
-- Currently assigned to workers: **58** (Main **4** + Historical **54**)
+- Automatic queue still needing V2 verification: **119** (Main **49** + Historical **70**)
+- Currently assigned to workers: **107** (Main **49** + Historical **58**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **59**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **12**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261215T131801Z-473f23c5eeb5`
-- Assigned unresolved records: **23**
-  1. `link:https://era.gv.at/news-items/erc-and-science-europe-report-looks-at-challenges-of-ai-and-research-funding/` — ERC and Science Europe report looks at challenges of AI and research funding
-  2. `link:https://doi.org/10.1007/s11192-026-05928-z` — LLM-augmented innovation regime classification: a hybrid framework for patentometric foresight
-  3. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — New far-right state government could shake up German research - Science | AAAS — recovery attempt 2/3
-  4. `link:https://doi.org/10.1002/ffo2.70061` — Technological Forecasting Artifacts: Sources, Mechanisms, and Systemic Vulnerabilities in Foresight Practice — recovery attempt 2/3
-  5. `historical:id:690e4c0880bcf647` — EU’s strategic autonomy in a resource-constrained world - Strategic autonomy starts with natural resources
-  6. `historical:id:9c7d546781ea47dd` — Strategic Foresight in the Digital Transformation Era: Roadmapping Inspired by Design Thinking
-  7. `historical:id:cf1f875c1f7390dc` — Participation in strategic foresight: feasibility of using nonexpert methods for megatrend assessment — recovery attempt 2/3
-  8. `historical:id:3b7460572f3bde32` — North America and European Union Policy Changes Towards Higher Education Relations with China: A Comparative Study
-  - … plus 15 more in the package manifest
+- Current package: `worker-a-20261217T111419Z-1d3e4c0fbb41`
+- Assigned unresolved records: **36**
+  1. `link:https://doi.org/10.54648/eerr2026035` — The New Normal: Securitization of EU Community Policy Areas and the Case of Space
+  2. `link:https://doi.org/10.1080/00036846.2026.2776240` — Artificial intelligence: what drives adoption in EU countries?
+  3. `link:https://allea.org/allea-deepens-collaboration-european-parliament/` — Strengthening the Science-Policy Interface: ALLEA Deepens Collaboration with the European Parliament - ALLEA
+  4. `link:https://cdn.ceps.eu/2026/12/2026-19-ERCC-EU-Korea-nuclear-energy-no1-formatted.pdf` — Licensed to build? EU-Korea nuclear industry cooperation between the Westinghouse settlement and Made in Europe – CEPS
+  5. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=df8ea6c1-f900-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — A framework for investment in research and innovation policy - Publications Office of the EU
+  6. `link:https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics` — The Doral G20: Geopolitics Trumps Economics | Council on Foreign Relations
+  7. `link:https://doi.org/10.2777/2094394` — Future research careers : today's choices for tomorrow's science : final report
+  8. `link:https://doi.org/10.1080/13501763.2026.2779323` — Governing the unverifiable: infrastructural power and the limits of EU regulatory capacity in the quantum transition
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261215T091921Z-bc53cef33dbd`
-- Assigned unresolved records: **0**
+- Current package: `worker-b-20261217T111426Z-05a6d430d015`
+- Assigned unresolved records: **36**
+  1. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDZiMjJIcE1kUEZ2SGExREtoczMzVUJMcW50M2phYmktWHJoNGhZWFVRRXNfaEtfeFlEUXR2NEhqWDZlUWhKVk5VOVR6NUg4aEZnRzdiTXFMb05uLU9JVTlUbTY0VXMxaHhTbUFGT3h3eEJZSDk3bEFUV2ptdkRsMzhCVG5rNkFkUHMzRm9BTXpPa3ptLTk5Y1ZWNV9YZXIzT19Fd2wxTXV6d3JBMjJVRnJmYWQ?oc=5` — Office Workers’ Brain Data Under Scrutiny in EU Bid to Manage AI
+  2. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV9vejgwLWJ6VDdweVFaaktHWXNEQlJicVdQOGYya1RHZHZsS1BiVDJXWk5zcVBvS0JWX2VnSkQ3R2trblIzcGtIdG5yajd0M0xPS2FYV1UzNVA4SS1FTE5BdzhtZ19Zdi05U2NEOUVDR1pRckoyZTZreks3Mmh3Z3NrYUE1S050aVdiNjNEN1dRclBqVjRFOHlSNFRpZmhnY0RuLVVQWjhGTi02UnJhRDk1b3g?oc=5` — Russian Satellite Row Spurs Europe to Strengthen Space Security
+  3. `link:https://www.clean-hydrogen.europa.eu/media/news/clean-hydrogen-partnership-awards-celebrate-innovation-outreach-and-leadership-2026-12-04_en` — Clean Hydrogen Partnership Awards celebrate innovation, outreach and leadership
+  4. `link:https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMzc3WGFHY3FhYktQNDlpd2FZaGpmTHNiRWZfSHJ6R1drOHlYOTJzSUI5bHQ2OWNMV2RaTmlNV3pqMWlPbDhiVWljcEFhVWdiQXE4dk5yc3lwbkk0S0FMZmtfdGNQYWZBS0ZUaHpXYU5qN3hTeGxnamRkU1Q0V01pRElMWVBDYi0wbXMxS3RkUExQZ19iLVluRFF6eVpIOS1FOHpPcmVHQWNYbzVBRHZoRkMyVERKUGtNNmFRTmxueHk5SExyajJPWGxnbkcyMmVINV85X3Y4RkVEZw?oc=5` — Commission collects feedback on deploying cellular-based dual-use drone detection capacity - Shaping Europe’s digital future
+  5. `link:https://doi.org/10.1002/sys.70101` — A Comparative Analysis of Engineer‐to‐Order and Configure‐to‐Order Product Development Using an Enterprise Systems Engineering Framework
+  6. `link:https://doi.org/10.1016/j.segan.2026.102672` — Electrification of the taxi sector and strategies for charging infrastructure locations
+  7. `link:https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc2MxSTM4c3BWQnNkdl9FQXBjajZmWFc5UXZiUm0yVUdlbGE4WGxIbWhMcTNOWFZ3Mlg4ZjRqNk5pcklpSEROczVtRnFQNFVRRE1RVnFvWEVFQml1dnBoN1F4YVAtVE1RUklleDJ1TGZaNklTQW1OSWtoWkxFeGxmNzNWdGJtQ1RyMjBwUFRaSGFnOFNoUFNDS0cwQWJ1R0kyNzc5em1PcGExQktDZmVGS25nNldhYXdCQWpNbFdpcmFpU2h1OS0waEwwRU9uQjN4MlFTY04tSQ?oc=5` — Iceye-Avio deal with stronger Leonardo role will boost Europe's space autonomy, Italy says
+  8. `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXpWQ1ZfMHBpbThUU2VBMkRON2FJcHhiOVp0YlRjT3RNMEgtWFZ3YmhQc0kxNEd5WDd3QUdYRVdQeEY0ZWg3ZWgtbHo5amZxYkdtdkg3MEQ0N0t0QldTLVVWUzRObU9yS01tbUlZbW1MRUtQandhc1M3RlFMSVNmdkJFb3FXSUZqTU44bkdWOEdQQzAwc2FHNndfT0F2LWRlUTRWVmY3dFNseWFiM2paeTVFQWpCRkVnbzB6WGhJMTdlSHdyRXhLdEphaWZJZw?oc=5` — Health, energy, and software keep EU corporate R&D growing - EU Science Hub
+  - … plus 28 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
