@@ -6,40 +6,23 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4673** (Main **2633** + Historical **2040**)
-- Automatic queue still needing V2 verification: **91** (Main **33** + Historical **58**)
-- Currently assigned to workers: **91** (Main **33** + Historical **58**)
+- Authoritative V2 verified: **4727** (Main **2664** + Historical **2063**)
+- Automatic queue still needing V2 verification: **36** (Main **1** + Historical **35**)
+- Currently assigned to workers: **36** (Main **1** + Historical **35**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **59**
+- Hands-on verification needed: **60**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261218T102429Z-d6ecaa0896de`
-- Assigned unresolved records: **36**
-  1. `link:https://www.interface-eu.org/publications/semiconductor-startup-funding-activities` — Who is funding the chips of the future? Analysis of global semiconductor startup funding activities
-  2. `link:https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/` — The Heads of the Hydra: Inside Russia's propaganda and disinformation ecosystem - Hybrid CoE - The European Centre of Excellence for Countering Hybrid Threats
-  3. `link:https://www.hybridcoe.fi/publications/defending-europe-against-hybrid-warfare/` — Defending Europe against hybrid warfare - Hybrid CoE - The European Centre of Excellence for Countering Hybrid Threats
-  4. `link:https://doi.org/10.1016/j.onehlt.2026.101705` — Economic and trade impacts of aflatoxin regulations: A comparative analysis of EU, US, China, Iran, and African standards
-  5. `link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149535` — EU’s strategic autonomy in a resource-constrained world - EU’s global role - A focus on mutual benefit
-  6. `link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149266` — An All-of-Society Approach to Digital Sovereignty
-  7. `link:https://doi.org/10.1093/jhmas/jrag054` — The Care of Foreigners: How Immigrant Physicians Changed US Healthcare
-  8. `link:https://allea.org/wp-content/uploads/2026/12/ALLEA_statement_ERA-Act-1.pdf` — ALLEA Statement on ERA Act - ALLEA
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261218T124127Z-10f3a2028650`
+- Assigned unresolved records: **1**
+  1. `link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5` — A French dessert is a study of innovation—done the European way — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261218T102437Z-7b40dd0f84a8`
-- Assigned unresolved records: **20**
-  1. `link:https://doi.org/10.54648/eerr2026035` — The New Normal: Securitization of EU Community Policy Areas and the Case of Space — recovery attempt 2/3
-  2. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUI4VkFzRXRKdVJsS3k2TUlndGR6bWI2QkpSTDI3RlIxNURHWmE5NTIweHlibkZpZVJHckZpX056UTdocGpZdDNDSklTZTVaY2tva0hmTk9CVFJzRzFMdGRDZ2xHV3NQeUpfY3hSOWl4Z0JmUjVzQTRrckVjVG16Qnp2UVM?oc=5` — Italian judge censured for using AI to help write rulings — recovery attempt 2/3
-  3. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlUyeExxbTNXZEh2LXNfSDhEZTRkWE1sTGpNYThPS3BkOXE3dGNIeVk3NDQ2ak94LUlGLUhPNXFfUEQxLWMzajRiN1F5eWFmMGhLS3JUS3pUZjg0TV9nRmpWRF9nSFZPcFlLUU9lN1lPNFk4cWI0WVI2aGp3VWVjZm9vTGY?oc=5` — Tesla gets EU approval for ‘hands-off’ driving technology — recovery attempt 2/3
-  4. `link:https://op.europa.eu/en/publication-detail/-/publication/63b65592-f9b0-11f1-b38b-01aa75ed71a1/language-en` — BUDGETARY ASSESSMENT - of the Committee on Budgets - for the Committee on Industry, Research and Energy - on the proposal for a regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (the Cybersecurity Act 2) - (COM(2026)0011 - C10-0015/2026 - 2026/0011(COD)) - Rapporteur for budgetary assessment: Hélder Sousa Silva - Publications Office of the EU — recovery attempt 2/3
-  5. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZ3aDQ4QXlWbktLQm9oZnRzeFVKRnJTUWFsRW1GUFdCNXdsMFM3Znh6LXJlNmQ3dVRkMXd0UlVMRUVpRUFTa2Zxc2pia1NLZ1E5NmFNZGI2Q0xDcy0yblBVLXhiRmVmZElFVVFRblBwSUZ3RzZyODBIZGRJTE1NRnF3RFo3UHZ2M0M2eENfRmFLM2tHSFQydkwtRmxnSTg5Y1o1RUVwQ1gwS3U0dXhFZGl6SzdsV3NMMnNtTTFRUQ?oc=5` — Council debate exposes hurdles ahead for Horizon Europe partnerships — recovery attempt 2/3
-  6. `historical:id:fdcfa760fdd9ce9b` — Leveraging Organizational Ambidexterity for Sustained Growth in Agri‐Food Born Global Firms: A Strategic Foresight Approach — recovery attempt 2/3
-  7. `historical:id:a5045d1a368ab5f0` — Policy failure in public support for small business innovation: the case of innovation vouchers in China — recovery attempt 2/3
-  8. `historical:id:e81599235a30a902` — Open a new door in dual-use technology – accelerate your business with VTT’s NATO DIANA test centres | VTT
-  - … plus 12 more in the package manifest
+- Assigned unresolved records: **0**
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
@@ -117,3 +100,4 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5` — **Europe Key to Diversifying AI Bets, Vanguard’s Marchioni Says** — attempts: 3/3 — Bloomberg — 2026-12-02T12:32Z — Identity is corroborated by Bloomberg’s own Money listing, but the assigned article body could not be recovered; title-level information is insufficient to judge Radar relevance. — https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2txN01ONHhjMzlfTlpfTE5jRV9tcGVMTUNxNzhFVFZQNjMyMzR2ZFQ3bzlicUp2cjBSb1VKQW14VVJfZ2d0MVdiMGw0aWozMVdpTXNnM2VoQWZLRF9hLWFQVnBkbmpHbkdxWHFqTUthQkxYWTJSMVlSWm54dU00dTNleUlTVkhmbEhKaWVnU3JvYTNaYXFNLUYxdDFVa01vcV8zZHp3OWJPdmc4NmtRZA?oc=5
 - `link:https://doi.org/10.1016/j.tifs.2026.106290` — **HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS** — attempts: 3/3 — Trends in Food Science & Technology — 2026-12-01 — The DOI and bibliographic identity are corroborated, but no abstract or article text is available from the publisher or trusted repositories; relevance cannot be assessed from title alone. — https://doi.org/10.1016/j.tifs.2026.106290
 - `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5` — **Tax incentives for SMEs to promote innovation and R&D in the EU** — attempts: 3/3 — European Parliament — 2026-12-07T13:08Z — The 7 December 2026 European Parliament briefing is identifiable by title and document number PE 789.734, but the matching briefing text could not be recovered after the hard-final search. A distinct 2025 EP study was not substituted for it. — https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5
+- `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — **New far-right state government could shake up German research - Science | AAAS** — attempts: 3/3 — Science — 2026-12-09T20:40Z — Assigned article identity is established; independent primary sources confirm the underlying event but the assigned article remains insufficiently accessible for source-specific substantive assessment. — https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5
