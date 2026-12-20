@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4727** (Main **2664** + Historical **2063**)
-- Automatic queue still needing V2 verification: **36** (Main **1** + Historical **35**)
-- Currently assigned to workers: **36** (Main **1** + Historical **35**)
+- Automatic queue still needing V2 verification: **80** (Main **37** + Historical **43**)
+- Currently assigned to workers: **80** (Main **37** + Historical **43**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **60**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,13 +16,30 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261218T124127Z-10f3a2028650`
-- Assigned unresolved records: **1**
-  1. `link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5` — A French dessert is a study of innovation—done the European way — recovery attempt 2/3
+- Current package: `worker-a-20261220T095229Z-85312c2c2809`
+- Assigned unresolved records: **36**
+  1. `link:https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
+  2. `link:https://www.nature.com/articles/d41586-026-03912-4` — European research funding under threat as ‘runner up’ schemes face budget cuts
+  3. `link:https://doi.org/10.5281/zenodo.25183521` — Implementing Standardisation Education in Line with EU Values and Interests (Stand-EUVI): The German Case
+  4. `link:https://doi.org/10.1016/j.resglo.2026.100404` — Geopolitical risk and the restructuring of global commodity trade: evidence from Indonesia's palm oil sector
+  5. `link:https://eua.eu/images/publications/Publication_PDFs/AI_in_science_briefing.pdf` — AI in science: trends, opportunities and challenges for universities
+  6. `link:https://doi.org/10.1093/grurint/ikag121` — Mind the European Innovation Gap: Preserving Access to Knowledge in Insolvency
+  7. `link:https://doi.org/10.1016/j.ecolmodel.2026.111911` — Half a century of Ecological Modelling: a bibliometric retrospective
+  8. `link:https://publications.jrc.ec.europa.eu/repository/handle/JRC149354` — EU’s strategic autonomy in a resource-constrained world - Strategic autonomy starts with natural resources
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261218T102437Z-7b40dd0f84a8`
-- Assigned unresolved records: **0**
+- Current package: `worker-b-20261220T095238Z-856c5f0c123c`
+- Assigned unresolved records: **9**
+  1. `historical:id:6439f37daefc96db` — Belfer Center Annual Report: 2026
+  2. `historical:id:9b345aad70f1f43a` — ALLEA Science Policy Standing Committee Sets Priorities for Horizon Scanning, Task Force Coordination, and Emerging Policy Challenges - ALLEA
+  3. `historical:id:506b228a77379da9` — The geopolitics of compute in the aftermath of the AI diffusion framework
+  4. `historical:id:69293fb2e5540d65` — The Renewable Energy Transition: A New Geopolitical Game
+  5. `historical:id:64d7a0fd39c028b6` — Funding allocations 2019-2020: quality-related research funding data
+  6. `historical:id:4cf1fad9e3263bba` — Exploring ‘brain circulation’ as a concept to mitigate brain drain in Africa and improve EU–Africa cooperation in the field of science and technology
+  7. `historical:id:248b90d72c7a99c4` — Designing the (Most) Mobile University: The Centrality of International Student Mobility in Luxembourg’s Higher Education Policy Discourse
+  8. `historical:id:a87d772da9199701` — Futures of Outcome‐Based Contracts for industrial equipment: A Disaggregative Delphi study
+  - … plus 1 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
