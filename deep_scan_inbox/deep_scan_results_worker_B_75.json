@@ -1,0 +1,731 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261220T095238Z-856c5f0c123c",
+  "results": [
+    {
+      "record_key": "historical:id:6439f37daefc96db",
+      "source_hash": "12881202",
+      "identity_hash": "517803be873934fa",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.belfercenter.org/collection/belfer-center-annual-report-2026 — web open returned inaccessible."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Exact title search returned the 2025 edition, not the claimed 2026 edition."
+          },
+          {
+            "step": "package_source_material",
+            "outcome": "success",
+            "note": "Examined the matching scanner-captured first-party 2026 annual report collection page at the named Harvard Belfer Center URL."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_source",
+            "url": "https://www.belfercenter.org/collection/belfer-center-annual-report-2026",
+            "title": "Belfer Center Annual Report: 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The supplied first-party page body explicitly dates the Center-wide annual activities and names its institutional programs. The publisher path specifies the 2026 collection. No live copy recovered; decision based on nature of the matching supplied official page, not on the different 2025 edition."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "A Route 1: the institutional retrospective names broad geopolitical/technology challenges but does not establish a European strategic R&I relationship. Route 2: the collection lists activities rather than European R&I capability trajectories. Route 3: it is a center-wide annual showcase, not a substantive study of European R&I systems."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Belfer Center 2026 annual activities",
+      "reader_what": "The center showcases its research, educational resources, events and public discussions.",
+      "reader_why": "",
+      "reader_more": "The institutional retrospective mentions international order, technological change and energy-security challenges. It also showcases a soft-power learning hub and public events. The captured page is an institutional activity collection rather than an analytical European research-system evidence product.",
+      "deep_analysis": {
+        "work_kind": "institutional_report",
+        "research_question": "What did the Belfer Center report about its activities in 2026?",
+        "main_finding": "The collection presents annual institutional activity highlights rather than evidence of European research-system changes.",
+        "method_or_basis": "Scanner-captured matching Belfer Center annual collection text; exact title search returned an earlier edition only.",
+        "qualification": "No independent live copy of 2026 page; supplied official collection does not provide analytical measurements.",
+        "radar_relevance": "The collection does not establish any of the three historical A routes.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:9b345aad70f1f43a",
+      "source_hash": "215bebae",
+      "identity_hash": "b41e43a65730b47c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://allea.org/allea-science-policy-standing-committee-sets-priorities-for-horizon-scanning-task-force-coordination-and-emerging-policy-challenges/ — Opened ALLEA official news post, title/date/body matched supplied text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_source",
+            "url": "https://allea.org/allea-science-policy-standing-committee-sets-priorities-for-horizon-scanning-task-force-coordination-and-emerging-policy-challenges/",
+            "title": "ALLEA Science Policy Standing Committee Sets Priorities for Horizon Scanning, Task Force Coordination, and Emerging Policy Challenges - ALLEA",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read the full official post dated 11 May 2026, reporting the 7 May committee meeting in Brussels."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "A Route 1: a meeting discusses security and technology policy without establishing strategic R&I relationships. Route 2: no European R&I state or trajectory is measured. Route 3: an official meeting report listing agenda and priorities is not a completed evidence-led research-system study. Historical scope cannot target C."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "ALLEA committee discusses European science priorities",
+      "reader_what": "ALLEA committee members discussed research security, open science, AI and possible horizon-scanning formats.",
+      "reader_why": "",
+      "reader_more": "The committee met to exchange views and consider ways to engage the member academies. The published account lists possible future priorities and the role of independent science advice. It does not report a completed assessment, adopted research-policy instrument or novel foresight method.",
+      "deep_analysis": {
+        "work_kind": "official_news",
+        "research_question": "What priorities did the committee discuss?",
+        "main_finding": "A European academy network discussed several policy topics and possible mechanisms to engage member academies.",
+        "method_or_basis": "Full ALLEA meeting news report dated 11 May 2026.",
+        "qualification": "Discussion and exploration are not implementation or measured effects.",
+        "radar_relevance": "Historical A requires a substantive evidence product; B requires a transferable method not provided here.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:506b228a77379da9",
+      "source_hash": "eaf9ff00",
+      "identity_hash": "0e31ffa88c755dd9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1080/23738871.2026.2642613 — web open returned inaccessible."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Examined matching OpenAlex-hosted publisher PDF excerpt with author, article title, DOI, date and body."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Publisher title listing and RePEc full abstract supplied matching title, DOI and publication issue; publisher indexed body section A divided world explicitly discusses the EU tier split."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://content.openalex.org/works/W7154497954.pdf",
+            "title": "The geopolitics of compute in the aftermath of the AI diffusion framework",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_excerpt",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/23738871.2026.2642613",
+            "title": "The geopolitics of compute in the aftermath of the AI diffusion framework",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_abstract",
+            "url": "https://ideas.repec.org/a/taf/rcybxx/v10y2025i2p118-139.html",
+            "title": "The geopolitics of compute in the aftermath of the AI diffusion framework",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher PDF excerpt matches the DOI and online publication date of 15 April 2026 despite assignment to a 2025 issue. DOI and direct publisher web open were inaccessible; matched indexed publisher abstract and body section and opened RePEc publisher-provided abstract."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1: the risk analysis directly examines how US AI compute export-control tiers split EU states into differently treated access groups, a cross-border dependency and European governance risk."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2026-04-15"
+        },
+        "unset": [],
+        "reason": "Publisher PDF and title listing explicitly give the online publication date; nominal issue year is 2025."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "US AI compute export tiers divided EU member states",
+      "reader_what": "A historical analysis examines tensions created by differentiated US compute export controls across EU countries.",
+      "reader_why": "Unequal access conditions could fragment European access to AI infrastructure and spur supplier diversification.",
+      "reader_more": "The article analyzes the motivations and weaknesses of the rescinded US AI diffusion framework. Its discussion describes how the tier system grouped EU countries differently, contrary to a common market approach. It also examines other strategic risks, including more compute-efficient models and possible Chinese domestic compute adaptation.",
+      "deep_analysis": {
+        "work_kind": "research_article",
+        "research_question": "What strategic risks arose from the US AI diffusion framework?",
+        "main_finding": "The paper identifies intra-EU differentiation and potential incentives for countries to diversify suppliers as governance risks.",
+        "method_or_basis": "Strategic and governance risk analysis using policy texts and prior research; scanner PDF excerpt and matching indexed publisher body.",
+        "qualification": "The framework was no longer in force when analyzed; projected risks are not observed outcomes.",
+        "radar_relevance": "Historical Route 1 evidence of possible fractures in European access to AI compute.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "export_control.regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "US Bureau of Industry and Security",
+            "class": "third_country"
+          },
+          "mechanism": "conditions",
+          "direction": "becomes_conditional",
+          "status": "lapsed",
+          "status_date": "2026-04-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The framework was no longer in force when analyzed; projected risks are not observed outcomes.",
+          "text": "The author analyzes a now-rescinded US compute export framework that divided EU states between access tiers.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:69293fb2e5540d65",
+      "source_hash": "3ddd17e4",
+      "identity_hash": "3e5ce23a96e2cba6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://doi.org/10.25019/perspol/25.18.3 — DOI redirected to publisher article/PDF viewer; read linked publisher PDF, which matches supplied excerpt."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://perspective.politice.ro/index.php/ppol/article/download/282/255/1037",
+            "title": "The Renewable Energy Transition: A New Geopolitical Game",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Article PDF and publisher abstract confirm author, DOI, journal and publication month December 2025. The scanner outlet/date are incorrect."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1 and 2: the analysis explicitly compares EU clean-energy innovation and standards-setting with US and Chinese models and identifies material dependencies and European scale-up weaknesses. EU is a substantive part of the central geopolitical R&I analysis."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Perspective Politice",
+          "date": "2025-12"
+        },
+        "unset": [],
+        "reason": "Publisher PDF citation identifies Perspective Politice and December 2025; no day given in PDF."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European clean-energy standards and scale-up in global competition",
+      "reader_what": "Amato compares three clean-energy innovation models, emphasizing European regulatory power and capital-market fragmentation.",
+      "reader_why": "EU technical standards can influence overseas suppliers, while limited scale-up capacity constrains European firms.",
+      "reader_more": "The paper traces how renewable technologies shift energy competition toward critical minerals, clean-tech manufacturing, electricity networks and technical standards. It characterizes EU rule-setting as a distinct source of influence while identifying fragmented capital markets as a challenge. Its conclusions are theoretical and comparative, not an estimated effect of particular policies.",
+      "deep_analysis": {
+        "work_kind": "research_article",
+        "research_question": "How does the renewable energy transition reshape geopolitical technological leadership?",
+        "main_finding": "The comparative analysis argues that EU standard-setting provides leverage, but financing fragmentation and scale-up limit industrial competition.",
+        "method_or_basis": "Conceptual geopolitical political-economy analysis based on published research and comparative policy examples.",
+        "qualification": "Qualitative analytical argument; it does not quantitatively measure the causal effect of European regulations or scale-up policy.",
+        "radar_relevance": "Historical context for European clean-technology innovation capacity and strategic standards.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.green_technology",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "standardises",
+          "direction": "becomes_contested",
+          "status": "operating",
+          "status_date": "2025-12",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Qualitative analytical argument; it does not quantitatively measure the causal effect of European regulations or scale-up policy.",
+          "text": "Amato describes EU clean-technology standard-setting as an avenue to influence global manufacturers while noting scale-up limitations.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:64d7a0fd39c028b6",
+      "source_hash": "a3d1ec04",
+      "identity_hash": "88ebad6017cc7971",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.ukri.org/wp-content/uploads/2021/10/RE-04102021-RecurrentResearchFunding-DataSources-2019-20.pdf — Opened and read the complete four-page UKRI/Research England technical document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://www.ukri.org/wp-content/uploads/2021/10/RE-04102021-RecurrentResearchFunding-DataSources-2019-20.pdf",
+            "title": "Funding allocations 2019-2020: quality-related research funding data",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official PDF gives the 2019–20 QR calculation data sources and weighting table; matches supplied four pages."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 3: official technical documentation sets out the actual English research funding allocation mechanism, including quality weights and eligibility data inputs. This is substantive historical research-funding system evidence, not a programme listing."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Research England quality-related funding allocation inputs",
+      "reader_what": "Research England specifies how research quality, postgraduate research students and external income inform annual quality-related funding.",
+      "reader_why": "The funding formula determines which research activity is counted in the allocation.",
+      "reader_more": "The mainstream allocation used the 2014 Research Excellence Framework, assigning four times the weight to the highest-rated activity relative to the next rating and zero to lower levels. Separate documented inputs were used for research degree supervision and charity and business research support. It is a historical explanation of allocation rules, not an evaluation of how they changed research output.",
+      "deep_analysis": {
+        "work_kind": "official_document",
+        "research_question": "How were the inputs for 2019–20 quality-related research funding selected?",
+        "main_finding": "Research quality and specified historical student and income records determine the technical calculation inputs for funding streams.",
+        "method_or_basis": "Full official UKRI Research England technical documentation, including weighting and indicator/data-source tables.",
+        "qualification": "No institution-level allocation totals or causal effects are reported in this document.",
+        "radar_relevance": "Historical Route 3 evidence of European research financing and research assessment governance; the UK was still an EU member during the cited period.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.assessment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Research England",
+            "class": "national_funder"
+          },
+          "mechanism": "allocates",
+          "direction": "unchanged",
+          "status": "operating",
+          "status_date": "2019-08-23",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "GB"
+            ]
+          },
+          "kind": "action",
+          "qualification": "No institution-level allocation totals or causal effects are reported in this document.",
+          "text": "For 2019–20, Research England allocated mainstream quality-related funding using REF 2014 4-star and 3-star activity, weighted 4:1.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:4cf1fad9e3263bba",
+      "source_hash": "a4591225",
+      "identity_hash": "f877e907a283dcd1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1080/10220461.2018.1551151 — web open returned inaccessible."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title search located publisher abstract and issue listing, giving DOI, author, journal and online publication date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Publisher book preview confirms original article was reprinted as Chapter 5; author-uploaded ResearchGate indexed article text includes original DOI, journal/pages and substantive methods, proposals and conclusion. Direct opens of journal and ResearchGate URLs failed, so only indexed full-body segments and abstract read."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_posted_article_excerpt",
+            "url": "https://www.researchgate.net/publication/342284014_Exploring_%27brain_circulation%27_as_a_concept_to_mitigate_brain_drain_in_Africa_and_improve_EU-Africa_cooperation_in_the_field_of_science_and_technology",
+            "title": "Exploring brain circulation as a concept to mitigate brain drain in Africa and improve EU–Africa cooperation in the field of science and technology",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_abstract",
+            "url": "https://www.tandfonline.com/doi/abs/10.1080/10220461.2018.1551151",
+            "title": "Exploring ‘brain circulation’ as a concept to mitigate brain drain in Africa and improve EU–Africa cooperation in the field of science and technology",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The ResearchGate record indexes a chapter/reprint with an inconsistent contributor label, but indexed primary text itself identifies Radwan and Mahmoud Sakr, original exact title, DOI and original journal pagination. Official journal record and publisher book preview confirm identity. Read indexed primary body sections and full abstract, not the entire PDF."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1 and 2: the review explicitly studies EU–Africa research collaboration and researcher knowledge circulation, using diaspora networks and bilateral programme mechanisms. EU R&I cooperation is a central object, not a passing reference."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "South African Journal of International Affairs",
+          "date": "2018-12-20"
+        },
+        "unset": [],
+        "reason": "The original publisher issue and article metadata identify the full journal name and online publication date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Brain circulation and EU–Africa research cooperation",
+      "reader_what": "A literature review examines how African diaspora expertise and cross-border research networks could strengthen EU–Africa scientific collaboration.",
+      "reader_why": "Joint programmes, researcher mobility and networking could facilitate bidirectional knowledge transfer without permanent return.",
+      "reader_more": "The authors review literature on talent migration, incentives and research networks. They argue diaspora expertise can be engaged through short assignments, partnerships and joint programmes and propose a coordinated EU–Africa framework. These are policy recommendations based on reviewed findings, not measured effects of the proposed framework.",
+      "deep_analysis": {
+        "work_kind": "research_article",
+        "research_question": "How could brain circulation mitigate African brain drain and improve EU–Africa scientific cooperation?",
+        "main_finding": "The authors recommend a coordinated framework and diaspora engagement through researcher exchange, institutional links and joint innovation funding.",
+        "method_or_basis": "Literature review and author-developed matrix of brain-gain measures; full abstract and matching indexed article body and conclusion.",
+        "qualification": "The framework is recommended, not an observed policy outcome; additional conceptual and empirical research is proposed.",
+        "radar_relevance": "Historical evidence about EU external R&I collaboration and researcher mobility.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.collaboration",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Amr Radwan and Mahmoud Sakr",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2018-12-20",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The framework is recommended, not an observed policy outcome; additional conceptual and empirical research is proposed.",
+          "text": "The review proposes EU–Africa joint research programmes and a coordinated framework to leverage diaspora expertise and researcher exchange.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:248b90d72c7a99c4",
+      "source_hash": "7dff2347",
+      "identity_hash": "800ee15958177170",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://doi.org/10.1057/s41307-018-0118-4 — DOI resolves to Springer primary abstract, which matches article and date; inspected scanner publisher PDF excerpt with matched DOI and primary body."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "University of Luxembourg ORBilu repository and Springer record confirm title, journal and DOI."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://content.openalex.org/works/W2893222343.pdf",
+            "title": "Designing the (Most) Mobile University: The Centrality of International Student Mobility in Luxembourg’s Higher Education Policy Discourse",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_abstract",
+            "url": "https://link.springer.com/article/10.1057/s41307-018-0118-4",
+            "title": "Designing the (Most) Mobile University: The Centrality of International Student Mobility in Luxembourg’s Higher Education Policy Discourse",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The supplied article body is cross-checked against the Springer listing and University of Luxembourg repository. Online publication 28 September 2018; issue 2020. Corrected journal is Higher Education Policy, not Higher Education."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 3: discourse analysis of founding a national public research university examines the national mobility and skilled-talent policy rationale for international research-university design, with an explicit knowledge-economy policy link; not ordinary teaching or student attitudes."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Higher Education Policy"
+        },
+        "unset": [],
+        "reason": "Springer and University of Luxembourg ORBilu both identify Higher Education Policy as the actual journal."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Student mobility in Luxembourg’s research-university founding",
+      "reader_what": "A discourse analysis identifies talent attraction and international networks as reasons for establishing a highly mobile national university.",
+      "reader_why": "The university’s internationalization rationale linked incoming talent with outgoing knowledge networks and a competitive knowledge economy.",
+      "reader_more": "The authors study parliamentary documents surrounding the establishment of the University of Luxembourg in 2003. Incoming mobility was framed as a way to attract talented people, while overseas study helped cultivate networks and future domestic leaders. The evidence describes political rationales for a national research university, rather than actual researcher mobility or proven productivity gains.",
+      "deep_analysis": {
+        "work_kind": "research_article",
+        "research_question": "Why did international student mobility become central to Luxembourg’s higher education policy?",
+        "main_finding": "Parliamentary debates link incoming and outgoing mobility to building national human resources and knowledge networks.",
+        "method_or_basis": "Discourse analysis of parliamentary debates and policy documents associated with the founding of the University of Luxembourg.",
+        "qualification": "Student mobility is not equivalent to researcher mobility, and findings describe policy discourse rather than measured workforce effects.",
+        "radar_relevance": "Historical Route 3 context on the talent and internationalization rationale for a national research-university system.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Luxembourg parliamentary policymakers",
+            "class": "member_state"
+          },
+          "mechanism": "prioritises",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2018-09-28",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "LU"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Student mobility is not equivalent to researcher mobility, and findings describe policy discourse rather than measured workforce effects.",
+          "text": "The authors identify incoming and outgoing student mobility as central policy rationales in Luxembourg’s establishment of an international public research university.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:a87d772da9199701",
+      "source_hash": "fadf48a2",
+      "identity_hash": "e23ac2242a268124",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "http://dx.doi.org/10.1016/j.futures.2024.103477 — web open returned inaccessible."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read matching Tampere University repository PDF and checked publisher listing, title, DOI, author, date and journal against supplied PDF."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_pdf",
+            "url": "https://trepo.tuni.fi/bitstream/handle/10024/212003/Futures_of_Outcome_Based.pdf?sequence=1",
+            "title": "Futures of Outcome-Based Contracts for industrial equipment: A Disaggregative Delphi study",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching repository PDF includes method, results and findings; scanner excerpt corroborates bibliographic identity."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "B",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "B transferable-method criterion was checked: authors employ existing Disaggregative Delphi, literature-driven projection development, expert panels, follow-up interviews and cross-impact mapping to study industrial equipment contract feasibility. The documented contribution is to business model understanding, not a material improvement, validation or innovation of a general foresight method."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Futures of outcome-based industrial equipment contracts",
+      "reader_what": "A two-round Delphi inquiry explores how external change affects feasibility and supplier profitability of outcome-based equipment contracts.",
+      "reader_why": "",
+      "reader_more": "The researchers identify drivers and projections and elicit expert assessments and interviews about possible impacts. They trace ways changes could interact and generate downstream contract consequences. Although the design is a substantive foresight application, its contribution focuses on equipment-contract business models and associated uncertainty rather than methodological innovation.",
+      "deep_analysis": {
+        "work_kind": "research_article",
+        "research_question": "How might external developments change the feasibility of outcome-based contracts in industrial equipment?",
+        "main_finding": "The expert study identifies direct and indirect impacts on supplier feasibility and the importance of context and adaptive responses.",
+        "method_or_basis": "Disaggregative Delphi with expert workshops, projections, survey and follow-up interviews, plus qualitative and quantitative analysis.",
+        "qualification": "Expert projections are not future measurements; no generalizable systematic cross-impact analysis was possible according to the authors.",
+        "radar_relevance": "Fails Strand B novelty/transferable method gate despite employing foresight techniques.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5",
+      "source_hash": "0b42b6c7",
+      "identity_hash": "7be83a0362519df1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened supplied Google News RSS redirect https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5; inaccessible. Package contained stored headline only."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This is a dated Economist journalism item; no DOI or scholarly identifier is provided."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline searches recovered the matching Economist RSS feed archive entry at https://rss.silver.sigmaray.com/?feed_id=29, dated 17 December 2026 15:02:40, with canonical article URL and subtitle, but no body."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched exact title + The Economist + December 2026 and columnist/Charlemagne variants; identified the exact title in RSS and third-party issue contents, no original full article recovered."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Opened https://www.economist.com/europe/2026/12/17/a-french-dessert-is-a-study-of-innovation-done-the-european-way, its trailing-slash version, the official Europe and latest RSS feeds, and weekly edition page https://www.economist.com/weeklyedition/2026-12-19; inaccessible. Exact domain/article-title searches found no substantive publisher extract."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Identity corroborated by matching RSS mirror and Biztoc exact headline/timestamp/canonical link. Read all four pages of Hungarian Contextus attributed secondary account (https://contextus.hu/cafe-gourmand-francia-desszert-innovacio/4/ links to Economist); it is not the original. Hindustan Times syndication, PressReader/library indexing, Factiva-style news databases, PDF/issue searches, audio/transcript and official author/column variants, French translated title/subtitle and alternate café gourmand searches yielded only listings/summaries, related coverage or no matching full text. Followed publisher social short URL https://t.co/68NkkrARDE without success. Scholarly repository, author-institution manuscript, DOI and legal document registers do not apply to ordinary news commentary."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "failed",
+            "note": "Inspected supplied source_material: stored_only, no final URL or substantive text. No first-party scanner excerpt is available."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_feed_metadata",
+            "url": "https://rss.silver.sigmaray.com/?feed_id=29",
+            "title": "Economist RSS mirror: A French dessert is a study of innovation—done the European way",
+            "evidence_used": false
+          },
+          {
+            "kind": "secondary_corroboration",
+            "url": "https://contextus.hu/cafe-gourmand-francia-desszert-innovacio/4/",
+            "title": "Contextus attributed coverage of café gourmand",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Identity is confirmed by matching RSS entry headline, publisher, timestamp, canonical URL and explicitly attributed secondary coverage. Challenge A investigated three distinct alternatives: newspaper database/library/PressReader discovery, publisher weekly edition/column issue listing and audio/transcript format. Challenge B investigated translated French/syndicated versions and the official publisher social short-link redirect; no original text was acquired. Secondary reports and digests are not matching primary text; identity is established but evidence remains insufficient for an admission judgement. No paywall or access restrictions bypassed."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "C",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Matching article identity confirmed, but no substantive primary source text recovered after multiple lawful retrieval strategies. Attributed secondary report is insufficient to certify admission; retain for subsequent recovery."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    }
+  ]
+}
