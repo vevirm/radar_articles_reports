@@ -1,0 +1,373 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261222T093506Z-46d8345c90cb",
+  "results": [
+    {
+      "record_key": "historical:id:9217b881f0330342",
+      "source_hash": "135d4370",
+      "identity_hash": "410cc1ea0d2d8247",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "limited",
+            "note": "Opened https://doi.org/10.1007/978-94-017-9553-1_74-1; it resolved to Springer’s 17 April 2018 reference entry, but subscription access restricts the main text. Read the attached matching publisher preview and bibliography."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI 10.1007/978-94-017-9553-1_74-1 matches Springer and University of Twente's institutional bibliographic record; Crossref endpoint https://api.crossref.org/works/10.1007/978-94-017-9553-1_74-1 was inaccessible."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "limited",
+            "note": "Searched \"Public Funding of Higher Education, Europe\" \"Jongbloed\" full text; located the institutional record and citations but no accessible full copy."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "limited",
+            "note": "Searched \"Public Funding of Higher Education, Europe\" Jongbloed 2020 10.1007 and title with \"2354\"; references identify a later 2020 edition but do not reproduce the original."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Opened https://research.utwente.nl/en/publications/public-funding-of-higher-education-europe/ and https://www.researchgate.net/publication/373642200_Public_Funding_of_Higher_Education_Europe; Twente provides citation only, ResearchGate requires requesting the chapter from the author. The 2020 edition https://link.springer.com/rwe/10.1007/978-94-017-8905-9_74 is also subscription-only."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Searched DOI plus open access full chapter PDF, title with research grants, filetype:pdf, CORE/OpenAccess.nl/BASE, Semantic Scholar/OpenAlex and author manuscript. Found citations, related research and variants, not a lawful substantive copy of this entry. Also checked author ResearchGate profile, 2020 variant DOI, citations to both editions, and publisher alternative referenceworkentry URL (unavailable)."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_preview",
+            "url": "https://link.springer.com/rwe/10.1007/978-94-017-9553-1_74-1",
+            "title": "Public Funding of Higher Education, Europe",
+            "evidence_used": false
+          },
+          {
+            "kind": "institutional_bibliographic_record",
+            "url": "https://research.utwente.nl/en/publications/public-funding-of-higher-education-europe/",
+            "title": "Public Funding of Higher Education, Europe",
+            "evidence_used": false
+          },
+          {
+            "kind": "author_profile_record",
+            "url": "https://www.researchgate.net/publication/373642200_Public_Funding_of_Higher_Education_Europe",
+            "title": "Public Funding of Higher Education, Europe",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Publisher and author institution confirm author Ben Jongbloed, 2018, Springer encyclopedia, DOI and publication day. Two edition records were checked rather than substituted; publisher preview ends mid-introduction, and no open full text was recovered. Searches for author manuscript, institutional repositories, indexed PDFs, OA aggregators, citation graph and alternate official edition failed to expose substantive main text. No programme identifier or translated title is applicable; the bibliographic identity is certain. No correction is asserted on a coordination-only defer."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity is confirmed, but the publicly accessible definition and truncated introduction do not establish the entry's substantive findings about European research funding or other R&I mechanisms. The referenced literature is not a substitute for the chapter."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5",
+      "source_hash": "0b42b6c7",
+      "identity_hash": "7be83a0362519df1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5; Google News RSS redirect was inaccessible."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline search recovered the canonical Economist Europe URL, mirrored first-party social post, BizToc listing and an openly surfaced matching longer text at https://georgev.eu/a-french-dessert-is-a-study-of-innovation/."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Tried https://www.economist.com/europe/2026/12/17/a-french-dessert-is-a-study-of-innovation-done-the-european-way and Economist RSS directly; both inaccessible. Opened the mirror of the outlet's own 18 December post https://teapawt.org/TheEconomist/status/2134020894443921784, explicitly linking the same article and identifying café gourmand."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "issuer_social_post_mirror",
+            "url": "https://teapawt.org/TheEconomist/status/2134020894443921784",
+            "title": "A French dessert is a study of innovation—done the European way",
+            "evidence_used": true
+          },
+          {
+            "kind": "matching_article_text_republication",
+            "url": "https://georgev.eu/a-french-dessert-is-a-study-of-innovation/",
+            "title": "A French dessert is a study of innovation—done the European way",
+            "evidence_used": true
+          },
+          {
+            "kind": "identity_crosscheck",
+            "url": "https://biztoc.com/x/38d897dada850dac",
+            "title": "A French dessert is a study of innovation—done the European way",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The original headline, outlet, date and canonical URL are confirmed by the RSS mirror and BizToc. The public first-party post reproduction and matching extended article text both establish that this is a culinary/hospitality column; the latter has a different repost heading/byline/date, so it is used only to corroborate scope, not as authoritative bibliographic data or as evidence for commercial statistics. No authentication bypass or full publisher access claimed."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_RI_DEVELOPMENT",
+        "reason": "The verified column is about a long-established restaurant dessert and hospitality economics. C's dateable substantive R&I action and evidenced EU R&I connection both fail; its innovation metaphor and isolated technology comparisons are not evidence of research or technology capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "A French café dessert as culinary innovation",
+      "reader_what": "The commentary discusses combining coffee and small desserts in French restaurants.",
+      "reader_why": "",
+      "reader_more": "It describes a restaurant practice and its appeal to diners and hospitality businesses. Its contrast with technological progress is rhetorical, not evidence of a change to European R&I.",
+      "deep_analysis": {
+        "work_kind": "Opinion column",
+        "research_question": "How can restaurant innovation preserve a familiar dining experience?",
+        "main_finding": "The column presents café gourmand as a practical hospitality innovation.",
+        "method_or_basis": "Outlet's own public description and matching article text reproduced elsewhere.",
+        "qualification": "A commentary on an established food practice; no measured R&I effect.",
+        "radar_relevance": "No substantive dateable development in research, technology, industrial capability or innovation policy is evidenced.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1093/grurint/ikag121",
+      "source_hash": "b009d15e",
+      "identity_hash": "e2eb9b33cedf39f3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://doi.org/10.1093/grurint/ikag121; DOI gateway inaccessible."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title with Gabriel-Pizarro located Oxford Academic publisher page https://academic.oup.com/grurint/advance-article-abstract/doi/10.1093/grurint/ikag121/9260699; opened and read entire substantive author abstract, matching DOI, author, date and legal analysis."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Opened publisher full-text URL https://academic.oup.com/grurint/advance-article/doi/10.1093/grurint/ikag121/9260699; redirected to the abstract. Title PDF and SSRN/repository searches did not locate accessible full article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Searched Directive (EU) 2026/799 Art 30 intellectual property licence agreements termination insolvency official EU and opened EUR-Lex PDF, page 30, Article 30(4); confirms the article's central legal point."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_substantive_author_abstract",
+            "url": "https://academic.oup.com/grurint/advance-article-abstract/doi/10.1093/grurint/ikag121/9260699",
+            "title": "Mind the European Innovation Gap: Preserving Access to Knowledge in Insolvency",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_legal_document",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026L0799#page=30",
+            "title": "Directive (EU) 2026/799 harmonising certain aspects of insolvency law",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Verified publisher's substantive author-written abstract provides the issue, argument, legal instrument, limitation and recommendation, directly corroborated with the official text of Art 30(4). Publisher full text access is restricted; no full article claimed."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 3 and Route 2: the analysis concerns an EU legal mechanism governing cross-border access to patented knowledge and investment incentives in cumulative innovation, with concrete examination of Directive 2026/799 Article 30(4). The primary legal text confirms the optional nature of licensee protection."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Patent licence protection in European insolvency law",
+      "reader_what": "The article argues EU insolvency rules leave patent licensees unevenly protected if licensors fail.",
+      "reader_why": "Continuity of licensed knowledge can affect research investment where development depends on third-party technology.",
+      "reader_more": "The author examines patent licence termination and the limits of contractual arrangements across national insolvency regimes. Article 30(4) of Directive 2026/799 permits, rather than requires, member states to prohibit termination without the licensee's agreement. The author advocates mandatory minimum protection to reduce the uncertainty.",
+      "deep_analysis": {
+        "work_kind": "Legal policy analysis",
+        "research_question": "How can insolvency law preserve licensees' access to patented knowledge?",
+        "main_finding": "Optional licensee protections under Article 30(4) leave a harmonisation gap.",
+        "method_or_basis": "Legal examination of patent-licence termination and EU insolvency reform; checked against Directive 2026/799 itself.",
+        "qualification": "The work presents a legal argument, not an observed causal impact; the publisher's substantive abstract and the directive were accessible, but the article's full text was not.",
+        "radar_relevance": "Central European R&I governance mechanism for licensing and technology access across borders; route 2/3.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.knowledge_transfer",
+          "secondary_objects": [
+            "research.system_governance"
+          ],
+          "actor": {
+            "name": "Guillem Gabriel-Pizarro",
+            "class": "other"
+          },
+          "mechanism": "conditions",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-18",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The work presents a legal argument, not an observed causal impact; the publisher's substantive abstract and the directive were accessible, but the article's full text was not.",
+          "text": "The article identifies optional national protection against patent licence termination in insolvency as a continuing gap in the EU legal framework for access to licensed knowledge.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/18681026261504469",
+      "source_hash": "af7c0e16",
+      "identity_hash": "ebf84f9418254087",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://doi.org/10.1177/18681026261504469; unavailable. Sage DOI article, full and PDF endpoints also unavailable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title and “18681026261504469” Yang Ting AI governance recovered the full author abstract at https://synapsesocial.com/papers/6b27700b0ce49cfa5a399d3b; read it in the opened page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Sage OnlineFirst listing https://journals.sagepub.com/toc/ccaa/0/0 and journal home https://journals.sagepub.com/home/ccaa in search index confirm title, first publication date 18 Dec 2026, two authors and open-access research-article status. Underlying live page was inaccessible or stale; alternate PDF, author repository and DOI searches did not recover full text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_abstract_reproduced",
+            "url": "https://synapsesocial.com/papers/6b27700b0ce49cfa5a399d3b",
+            "title": "Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025)",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_publisher_listing",
+            "url": "https://journals.sagepub.com/toc/ccaa/0/0",
+            "title": "Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025)",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Publisher listing confirms work/title/date and displays the authors as Yang Li and Ting Long; indexed metadata elsewhere reverses their name order. No speculative authors correction. The full author abstract reproduced by the bibliographic platform specifies two formal legal instruments, theoretical basis, comparative findings and qualification. Full text not claimed; direct article and PDF routes unavailable."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1: a direct comparative analysis of the EU AI Act and China's generative AI measures links competing digital governance narratives to the institutional design and international diffusion of AI regulation. This is substantive strategic technology governance rather than incidental EU comparison."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "China and EU competing narratives of AI governance",
+      "reader_what": "The study compares how China and the EU embed different political priorities in AI governance.",
+      "reader_why": "Differences in regulatory approaches shape divergent pathways for international dissemination of governance models.",
+      "reader_more": "Using strategic narrative theory, the authors compare China's generative AI measures and the EU AI Act, drawing also on policy materials. China's framework emphasizes sovereignty, state security and development, while the EU emphasizes rights, accountability and proportionate risk. The study describes selective adaptation and coexistence rather than convergence.",
+      "deep_analysis": {
+        "work_kind": "Comparative policy study",
+        "research_question": "How are competing Chinese and European AI governance narratives translated into formal institutions?",
+        "main_finding": "The analysis identifies different regulatory priorities and diffusion pathways, with selective borrowing rather than full convergence.",
+        "method_or_basis": "Strategic Narrative Theory; comparative examination of China's Interim Measures for Generative AI Services and EU AI Act plus official policy and diffusion material, as described in the published author abstract.",
+        "qualification": "The evidence is the author's substantive abstract corroborated against the journal's official listing; the complete article was not accessible. The comparative interpretation is not a measured effect on research capacity.",
+        "radar_relevance": "Direct EU-China strategic comparison of AI governance and rule-setting; route 1.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "ai.governance",
+          "secondary_objects": [
+            "digital.sovereignty"
+          ],
+          "actor": {
+            "name": "Yang Li and Ting Long (study authors)",
+            "class": "other"
+          },
+          "mechanism": "governs",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-18",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The evidence is the author's substantive abstract corroborated against the journal's official listing; the complete article was not accessible. The comparative interpretation is not a measured effect on research capacity.",
+          "text": "A comparative study of Chinese and EU AI governance identifies divergent institutional priorities and selective borrowing rather than full convergence.",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}
