@@ -1,49 +1,49 @@
 {
   "profile": "radar-active-corpus-rebuild-v1",
-  "completed_at": "2026-12-20T10:14:59Z",
+  "completed_at": "2026-12-22T10:17:50Z",
   "raw_counts": {
-    "strand_a": 1049,
-    "strand_b": 255,
-    "strand_c": 892,
+    "strand_a": 1057,
+    "strand_b": 257,
+    "strand_c": 890,
     "frontier_evidence": 0
   },
   "active_counts": {
-    "strand_a": 655,
-    "strand_b": 187,
-    "strand_c": 490,
+    "strand_a": 657,
+    "strand_b": 189,
+    "strand_c": 492,
     "frontier_evidence": 0
   },
   "decision_counts": {
-    "provisional": 6,
+    "provisional": 8,
     "keep": 1306,
-    "review": 49,
-    "drop": 729,
-    "drop_unverifiable": 64,
+    "review": 53,
+    "drop": 733,
+    "drop_unverifiable": 65,
     "duplicate": 6,
-    "needs_manual_verification": 36
+    "needs_manual_verification": 33
   },
   "deep_scan_v2": {
-    "total_records": 2156,
-    "v2_verified": 2114,
-    "v2_pending": 42
+    "total_records": 2162,
+    "v2_verified": 2122,
+    "v2_pending": 40
   },
   "historical_deep_scan_v2": {
-    "total_records": 2116,
-    "v2_verified": 2071,
-    "v2_pending": 45,
-    "active_a_context": 1095
+    "total_records": 2119,
+    "v2_verified": 2073,
+    "v2_pending": 46,
+    "active_a_context": 1097
   },
   "downstream_diagnostics": {
     "derived_objects_checked": 68,
-    "unchanged": 56,
-    "rebuilt": 10,
+    "unchanged": 44,
+    "rebuilt": 23,
     "materially_rewritten": 0,
-    "newly_inferred": 1,
+    "newly_inferred": 0,
     "retired": 1,
-    "stale_evidence_references_before": 3,
-    "stale_evidence_references_removed": 3,
+    "stale_evidence_references_before": 15,
+    "stale_evidence_references_removed": 15,
     "orphan_references_remaining": 0,
-    "active_evidence_reference_occurrences_checked": 809,
+    "active_evidence_reference_occurrences_checked": 807,
     "shock_support_chains_changed_after_a_removal": 0,
     "active_dynamic_shocks": 13,
     "active_high_order_candidates": 43,
