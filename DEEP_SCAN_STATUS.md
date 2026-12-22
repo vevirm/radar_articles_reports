@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4769** (Main **2698** + Historical **2071**)
-- Automatic queue still needing V2 verification: **38** (Main **3** + Historical **35**)
-- Currently assigned to workers: **38** (Main **3** + Historical **35**)
+- Automatic queue still needing V2 verification: **75** (Main **37** + Historical **38**)
+- Currently assigned to workers: **75** (Main **37** + Historical **38**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **60**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,15 +16,25 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261220T101556Z-f699f5e7426f`
-- Assigned unresolved records: **3**
-  1. `link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5` — A French dessert is a study of innovation—done the European way — recovery attempt 3/3
-  2. `link:https://doi.org/10.1093/grurint/ikag121` — Mind the European Innovation Gap: Preserving Access to Knowledge in Insolvency — recovery attempt 2/3
-  3. `link:https://doi.org/10.1177/18681026261504469` — Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025) — recovery attempt 2/3
+- Current package: `worker-a-20261222T093456Z-0d2fce13e56f`
+- Assigned unresolved records: **36**
+  1. `link:https://eic.ec.europa.eu/document/download/b27b4d1b-ed68-4cdc-9629-aa629a8f106d_en?filename=Annex-1-application-form.docx` — Call for expressions of interest for the selection of the President of the European Innovation Council (EIC) Board
+  2. `link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788163/EPRS_BRI(2026)788163_EN.pdf` — Deeper cooperation with like-minded non-European countries | Think Tank | European Parliament
+  3. `link:https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/799357/EPRS_ATA(2026)799357_EN.pdf` — Plenary round-up – December 2026 | Think Tank | European Parliament
+  4. `link:https://www.europarl.europa.eu/RegData/etudes/STUD/2026/788171/EPRS_STU(2026)788171(SUM01)_EN.pdf` — Climate change and cultural heritage: A technological approach to preservation
+  5. `link:https://op.europa.eu/en/publication-detail/-/publication/c038cd00-edfe-11f1-a9c0-01aa75ed71a1/language-en` — Exploring the futures of Europe’s research and technology infrastructures : trends, scenarios, and policy options
+  6. `link:https://era.gv.at/news-items/commission-publishes-strategic-foresight-report-2026/` — Commission publishes Strategic Foresight Report 2026
+  7. `link:https://www.interface-eu.org/publications/platform-sustainable-cybersecurity-cooperation-western-balkans` — A Platform for Sustainable Cybersecurity Cooperation in the Western Balkans
+  8. `link:https://cordis.europa.eu/article/id/468995-cordis-in-2026-looking-back-on-a-great-year-in-european-research-and-innovation` — CORDIS in 2026: looking back on a great year in European research and innovation
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261220T095238Z-856c5f0c123c`
-- Assigned unresolved records: **0**
+- Current package: `worker-b-20261222T093506Z-46d8345c90cb`
+- Assigned unresolved records: **4**
+  1. `historical:id:9217b881f0330342` — Public Funding of Higher Education, Europe
+  2. `link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5` — A French dessert is a study of innovation—done the European way — recovery attempt 3/3
+  3. `link:https://doi.org/10.1093/grurint/ikag121` — Mind the European Innovation Gap: Preserving Access to Knowledge in Insolvency — recovery attempt 2/3
+  4. `link:https://doi.org/10.1177/18681026261504469` — Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025) — recovery attempt 2/3
 
 ### Worker SINGLE
 - Current package: `20261003T075602Z-f1fd44dd82c0`
