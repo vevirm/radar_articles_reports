@@ -43,14 +43,60 @@ CELLAR_TITLE_TERMS = [
     "strategic autonomy",
 ]
 
-SEARCH_QUERIES = [
-    "European Union strategic foresight global influence systemic leverage future scenarios",
-    "Europe research innovation capability science technology industrial competitiveness",
-    "European economic security strategic dependencies technology sovereignty critical supply chains",
-    "EU international research technology industrial innovation partnerships global positioning",
-    "geopolitical futures critical technologies global order strategic autonomy Europe implications",
-    "European strategic assets international partnerships long term outlook institutional research",
+SEARCH_TOPICS = [
+    "strategic foresight future scenarios",
+    "global positioning geopolitical influence",
+    "European research and innovation capability",
+    "science technology capacity research ecosystems",
+    "industrial competitiveness productivity",
+    "economic security strategic dependencies",
+    "technology sovereignty critical supply chains",
+    "critical and emerging technologies",
+    "standards power international rule setting",
+    "international research innovation partnerships",
+    "science diplomacy technology partnerships",
+    "research security and open strategic autonomy",
+    "industrial strategy strategic autonomy",
+    "global technological change European implications",
+    "long term strategic outlook Europe",
+    "strategic raw materials supply chain resilience",
+    "digital sovereignty artificial intelligence semiconductors quantum",
+    "European industrial base strategic technologies",
 ]
+QUERY_TEMPLATES = [
+    "European Union {topic}",
+    "Europe {topic} global comparison",
+    "EU {topic} strategic assessment",
+    "European {topic} policy research report",
+    "{topic} implications for European competitiveness",
+]
+# 18 substantive themes x 5 formulations = 90 distinct search routes.
+SEARCH_QUERIES = list(dict.fromkeys(
+    template.format(topic=topic)
+    for topic in SEARCH_TOPICS
+    for template in QUERY_TEMPLATES
+))
+
+# Separate title-led searches against the official Publications Office catalogue.
+CELLAR_QUERY_GROUPS = [
+    ["strategic foresight", "future scenarios", "horizon scanning", "long-term outlook"],
+    ["global influence", "global positioning", "systemic leverage", "geopolitical order"],
+    ["research and innovation", "research ecosystem", "research capability", "science and technology"],
+    ["industrial competitiveness", "industrial base", "productivity", "industrial strategy"],
+    ["economic security", "strategic dependencies", "technology sovereignty", "de-risking"],
+    ["critical technologies", "critical supply chains", "supply chain resilience", "standards power"],
+    ["international research cooperation", "science diplomacy", "technology partnerships", "innovation partnerships"],
+    ["strategic autonomy", "long-term strategy", "technology assessment", "strategic outlook"],
+]
+
+# Discovery runtime is spent on distinct queries and paginated provider results.
+# The request interval is a polite global throttle, not an idle runtime filler.
+DEFAULT_MIN_RUNTIME_SECONDS = 20 * 60
+DEFAULT_MAX_RUNTIME_SECONDS = 25 * 60
+DEFAULT_PAGE_SIZE = 20
+DEFAULT_MAX_PAGES_PER_QUERY = 8
+DEFAULT_REQUEST_INTERVAL_SECONDS = 0.8
+MAX_RETAINED_CANDIDATES = 10000
 
 DIMENSIONS: dict[str, list[str]] = {
     "strategic_foresight": [
@@ -113,14 +159,31 @@ def now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
+class RequestPacer:
+    """Keep a minimum interval between outbound requests across all providers."""
+    def __init__(self, interval_seconds: float) -> None:
+        self.interval_seconds = max(0.0, float(interval_seconds))
+        self.last_request_started = 0.0
+        self.requests_made = 0
+
+    def wait(self) -> None:
+        now = time.monotonic()
+        if self.last_request_started:
+            delay = self.interval_seconds - (now - self.last_request_started)
+            if delay > 0:
+                time.sleep(delay)
+        self.last_request_started = time.monotonic()
+        self.requests_made += 1
+
+
 def session() -> requests.Session:
     s = requests.Session()
-    retry = Retry(total=4, backoff_factor=1.0, status_forcelist=[429, 500, 502, 503, 504],
-                  allowed_methods=["GET"])
+    retry = Retry(total=2, backoff_factor=1.0, status_forcelist=[429, 500, 502, 503, 504],
+                  allowed_methods=["GET", "POST"])
     s.mount("https://", HTTPAdapter(max_retries=retry))
-    s.headers.update({"User-Agent": "EU-Strategic-Publications-Scanner/1.0 (metadata discovery; contact: scanner@example.invalid)"})
+    contact = os.getenv("CROSSREF_MAILTO") or os.getenv("OPENALEX_MAILTO") or "repository contact not configured"
+    s.headers.update({"User-Agent": f"EU-Strategic-Publications-Scanner/2.0 (metadata discovery; contact: {contact})"})
     return s
-
 
 def clean_text(value: Any) -> str:
     if not value:
@@ -219,37 +282,47 @@ def score_candidate(title: str, abstract: str, publisher: str, pub_type: str) ->
     return score, matched_dimensions, reasons, decision + "||" + rationale
 
 
-def fetch_openalex(s: requests.Session, query: str) -> list[dict[str, Any]]:
+def fetch_openalex_page(
+    s: requests.Session, query: str, cursor: str, page_size: int, pacer: RequestPacer,
+) -> tuple[list[dict[str, Any]], str | None]:
     params = {
         "search": query,
-        "per-page": 50,
+        "per-page": page_size,
+        "cursor": cursor,
         "select": "id,doi,title,publication_year,publication_date,type,authorships,primary_location,biblio,abstract_inverted_index,ids",
     }
-    mailto = os.getenv("CROSSREF_MAILTO") or os.getenv("OPENALEX_MAILTO")
+    mailto = os.getenv("OPENALEX_MAILTO") or os.getenv("CROSSREF_MAILTO")
     if mailto:
         params["mailto"] = mailto
-    response = s.get("https://api.openalex.org/works", params=params, timeout=40)
+    pacer.wait()
+    response = s.get("https://api.openalex.org/works", params=params, timeout=25)
     response.raise_for_status()
-    return response.json().get("results", [])
+    payload = response.json()
+    return payload.get("results", []), (payload.get("meta") or {}).get("next_cursor")
 
 
-def fetch_crossref(s: requests.Session, query: str) -> list[dict[str, Any]]:
+def fetch_crossref_page(
+    s: requests.Session, query: str, cursor: str, page_size: int, pacer: RequestPacer,
+) -> tuple[list[dict[str, Any]], str | None]:
     params = {
         "query.bibliographic": query,
-        "rows": 35,
+        "rows": page_size,
+        "cursor": cursor,
         "select": "DOI,title,author,publisher,URL,published,published-print,published-online,type,subtype,abstract,link,container-title,ISBN",
     }
     mailto = os.getenv("CROSSREF_MAILTO")
     if mailto:
         params["mailto"] = mailto
-    response = s.get("https://api.crossref.org/works", params=params, timeout=40)
+    pacer.wait()
+    response = s.get("https://api.crossref.org/works", params=params, timeout=25)
     response.raise_for_status()
-    return response.json().get("message", {}).get("items", [])
+    message = response.json().get("message", {})
+    return message.get("items", []), message.get("next-cursor")
 
 
-def fetch_cellar(s: requests.Session) -> list[dict[str, Any]]:
-    """Search the Publications Office CELLAR graph for English publication titles."""
-    terms = "|".join(term.replace(" ", r"\s+") for term in CELLAR_TITLE_TERMS)
+def fetch_cellar(s: requests.Session, title_terms: list[str], pacer: RequestPacer) -> list[dict[str, Any]]:
+    'Search one subject group in the Publications Office CELLAR catalogue.'
+    terms = "|".join(re.escape(term).replace(r"\ ", r"\\s+") for term in title_terms)
     query = f'''PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 SELECT DISTINCT ?work ?title ?date WHERE {{
   ?work a cdm:work .
@@ -259,12 +332,13 @@ SELECT DISTINCT ?work ?title ?date WHERE {{
   OPTIONAL {{ ?work cdm:work_date_document ?date . }}
   FILTER (REGEX(LCASE(STR(?title)), "{terms}"))
 }}
-LIMIT 300'''
+LIMIT 250'''
+    pacer.wait()
     response = s.post(
         "https://publications.europa.eu/webapi/rdf/sparql",
         data={"query": query},
         headers={"Accept": "application/sparql-results+json"},
-        timeout=90,
+        timeout=45,
     )
     response.raise_for_status()
     payload = response.json()
@@ -288,7 +362,6 @@ LIMIT 300'''
             "official_catalogue_record": True,
         })
     return out
-
 
 def openalex_candidate(item: dict[str, Any]) -> dict[str, Any]:
     title = clean_text(item.get("title"))
@@ -434,16 +507,91 @@ def append_log(run_id: str, rows: list[dict[str, Any]]) -> None:
             writer.writerow([run_id, now_iso(), row["source"], row["query"], "not date-filtered; relevance-led search", row["status"], row["seen"], row["added"], row["notes"]])
 
 
-def discover() -> None:
+def add_discovered_items(
+    items: list[dict[str, Any]], converter, found: dict[str, dict[str, Any]],
+) -> int:
+    added = 0
+    for item in items:
+        c = normalise_candidate(converter(item))
+        if not c:
+            continue
+        key = dedupe_key(c)
+        if key not in found:
+            found[key] = c
+            added += 1
+        else:
+            current = found[key]
+            # Keep the richest abstract and fill gaps from the second provider.
+            if len(c.get("abstract_or_summary", "")) > len(current.get("abstract_or_summary", "")):
+                current["abstract_or_summary"] = c["abstract_or_summary"]
+                current["publisher"] = current.get("publisher") or c.get("publisher", "")
+                current["publication_date"] = current.get("publication_date") or c.get("publication_date", "")
+                current["publication_type"] = current.get("publication_type") or c.get("publication_type", "")
+                current["official_landing_url"] = current.get("official_landing_url") or c.get("official_landing_url", "")
+                current["full_text_url"] = current.get("full_text_url") or c.get("full_text_url", "")
+                refreshed = normalise_candidate({
+                    "title": current["title"], "publisher": current["publisher"],
+                    "publication_date": current["publication_date"],
+                    "publication_type": current["publication_type"],
+                    "official_landing_url": current["official_landing_url"],
+                    "full_text_url": current["full_text_url"],
+                    "identifier_type": current["identifier_type"],
+                    "identifier": current["identifier"],
+                    "abstract_or_summary": current["abstract_or_summary"],
+                    "discovery_lane": current["discovery_lane"],
+                })
+                if refreshed:
+                    current.update(refreshed)
+    return added
+
+
+def adaptive_queries(found: dict[str, dict[str, Any]], already_used: set[str]) -> list[str]:
+    """Build additional targeted searches from the highest-priority discoveries."""
+    ranked = sorted(found.values(), key=lambda c: (-int(c.get("priority_score", 0)), c.get("candidate_id", "")))
+    generated: list[str] = []
+    for c in ranked[:60]:
+        title = clean_text(c.get("title", ""))[:150]
+        if len(title) < 18:
+            continue
+        publisher = clean_text(c.get("publisher", ""))
+        for suffix in (
+            "European strategic implications",
+            "research innovation policy assessment",
+            "long term scenarios and competitiveness",
+        ):
+            q = f"{title} {suffix}"
+            if q not in already_used:
+                generated.append(q)
+                already_used.add(q)
+        if publisher:
+            q = f"{publisher} strategic foresight research innovation Europe"
+            if q not in already_used:
+                generated.append(q)
+                already_used.add(q)
+    return generated
+
+
+def discover(
+    min_runtime_seconds: int = DEFAULT_MIN_RUNTIME_SECONDS,
+    max_runtime_seconds: int = DEFAULT_MAX_RUNTIME_SECONDS,
+    page_size: int = DEFAULT_PAGE_SIZE,
+    max_pages_per_query: int = DEFAULT_MAX_PAGES_PER_QUERY,
+    request_interval_seconds: float = DEFAULT_REQUEST_INTERVAL_SECONDS,
+) -> None:
+    started = time.monotonic()
+    deadline = started + max_runtime_seconds
     run_id = "EU-DISC-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     s = session()
+    pacer = RequestPacer(request_interval_seconds)
     found: dict[str, dict[str, Any]] = {}
     log_rows: list[dict[str, Any]] = []
     old_doc = read_json(CANDIDATES_PATH, {"candidates": []})
     old_candidates = {c.get("candidate_id"): c for c in old_doc.get("candidates", []) if c.get("candidate_id")}
 
-    # Preserve seed anchors as candidates, but they receive no automatic KEEP status.
-    for raw in load_seed_candidates():
+    # Preserve seed anchors as candidates, but never grant automatic KEEP status.
+    seeds = load_seed_candidates()
+    seed_titles = []
+    for raw in seeds:
         c = normalise_candidate(raw)
         if c:
             c["candidate_id"] = raw.get("identifier") or c["candidate_id"]
@@ -453,70 +601,99 @@ def discover() -> None:
             c["relevance_decision"] = "REVIEW"
             c["relevance_rationale"] = "Seed calibration anchor; verify the official record and assess it by the same substantive rules as all other publications."
             found[c["candidate_id"]] = c
+            if c.get("title"):
+                seed_titles.append(c["title"])
 
-    try:
-        cellar_items = fetch_cellar(s)
-        added = 0
-        for item in cellar_items:
-            c = normalise_candidate(item)
-            if c:
-                c["discovery_lane"] = "eu_institutional_research"
-                key = dedupe_key(c)
-                if key not in found:
-                    found[key] = c
-                    added += 1
-        log_rows.append({"source": "Publications Office CELLAR", "query": "English institutional publication titles across scanner subject terms", "status": "checked", "seen": len(cellar_items), "added": added, "notes": "Official CELLAR title/date metadata only; full text and issuing institution require verification."})
-    except Exception as exc:
-        log_rows.append({"source": "Publications Office CELLAR", "query": "English institutional publication titles across scanner subject terms", "status": "unavailable", "seen": 0, "added": 0, "notes": f"{type(exc).__name__}: {str(exc)[:240]}"})
+    # Search the official EU catalogue by separate subject groups, not one narrow OR query.
+    for index, terms in enumerate(CELLAR_QUERY_GROUPS, 1):
+        if time.monotonic() >= deadline:
+            break
+        label = "CELLAR title search: " + ", ".join(terms[:3])
+        try:
+            items = fetch_cellar(s, terms, pacer)
+            added = add_discovered_items(items, lambda x: x, found)
+            log_rows.append({"source": "Publications Office CELLAR", "query": label, "status": "checked", "seen": len(items), "added": added, "notes": "Official catalogue title/date metadata only; full text and issuing institution require verification."})
+        except Exception as exc:
+            log_rows.append({"source": "Publications Office CELLAR", "query": label, "status": "unavailable", "seen": 0, "added": 0, "notes": f"{type(exc).__name__}: {str(exc)[:240]}"})
 
-    for query in SEARCH_QUERIES:
-        for source_name, fetcher, converter in [
-            ("OpenAlex", fetch_openalex, openalex_candidate),
-            ("Crossref", fetch_crossref, crossref_candidate),
-        ]:
-            try:
-                items = fetcher(s, query)
-                added = 0
-                for item in items:
-                    c = normalise_candidate(converter(item))
-                    if not c:
-                        continue
-                    key = dedupe_key(c)
-                    if key not in found:
-                        found[key] = c
-                        added += 1
-                    else:
-                        # Merge a richer abstract or official source metadata into the first hit.
-                        current = found[key]
-                        if len(c.get("abstract_or_summary", "")) > len(current.get("abstract_or_summary", "")):
-                            current["abstract_or_summary"] = c["abstract_or_summary"]
-                            refreshed = normalise_candidate({
-                                "title": current["title"], "publisher": current["publisher"] or c["publisher"],
-                                "publication_date": current["publication_date"] or c["publication_date"],
-                                "publication_type": current["publication_type"] or c["publication_type"],
-                                "official_landing_url": current["official_landing_url"] or c["official_landing_url"],
-                                "full_text_url": current["full_text_url"] or c["full_text_url"],
-                                "identifier_type": current["identifier_type"], "identifier": current["identifier"],
-                                "abstract_or_summary": current["abstract_or_summary"], "discovery_lane": current["discovery_lane"],
-                            })
-                            if refreshed:
-                                current.update(refreshed)
-                log_rows.append({"source": source_name, "query": query, "status": "checked", "seen": len(items), "added": added, "notes": "Metadata search; no full-text verification performed."})
-            except Exception as exc:  # log partial provider outages and continue
-                log_rows.append({"source": source_name, "query": query, "status": "unavailable", "seen": 0, "added": 0, "notes": f"{type(exc).__name__}: {str(exc)[:240]}"})
-            time.sleep(0.25)
+    query_queue = list(SEARCH_QUERIES)
+    for title in seed_titles:
+        title = clean_text(title)[:150]
+        for suffix in ("related strategic foresight publications", "European research innovation implications"):
+            query_queue.append(f"{title} {suffix}")
+    used_queries = set(query_queue)
+    query_index = 0
+    provider_specs = [
+        ("OpenAlex", fetch_openalex_page, openalex_candidate),
+        ("Crossref", fetch_crossref_page, crossref_candidate),
+    ]
+    adaptive_rounds = 0
+    total_records_seen = 0
 
-    merged: dict[str, dict[str, Any]] = {}
+    # Run a broad paginated search matrix. Each query is searched in both scholarly
+    # metadata providers; each provider is followed through multiple cursor pages.
+    while time.monotonic() < deadline:
+        if query_index >= len(query_queue):
+            elapsed = time.monotonic() - started
+            if elapsed >= min_runtime_seconds or adaptive_rounds >= 3:
+                break
+            extra = adaptive_queries(found, used_queries)
+            if not extra:
+                break
+            query_queue.extend(extra)
+            adaptive_rounds += 1
+
+        query = query_queue[query_index]
+        query_index += 1
+        for source_name, fetcher, converter in provider_specs:
+            if time.monotonic() >= deadline:
+                break
+            cursor = "*"
+            source_seen = 0
+            source_added = 0
+            pages = 0
+            status = "checked"
+            notes = "Paginated metadata search; full-text verification not performed."
+            for page_no in range(max_pages_per_query):
+                if time.monotonic() >= deadline:
+                    notes = f"Stopped at runtime limit after {pages} page(s)."
+                    break
+                try:
+                    items, next_cursor = fetcher(s, query, cursor, page_size, pacer)
+                    pages += 1
+                    source_seen += len(items)
+                    added = add_discovered_items(items, converter, found)
+                    source_added += added
+                    total_records_seen += len(items)
+                    if len(items) < page_size or not next_cursor or next_cursor == cursor:
+                        break
+                    cursor = next_cursor
+                except Exception as exc:
+                    status = "unavailable"
+                    notes = f"{type(exc).__name__}: {str(exc)[:240]}"
+                    break
+            log_rows.append({
+                "source": source_name,
+                "query": query,
+                "status": status,
+                "seen": source_seen,
+                "added": source_added,
+                "notes": f"{notes} Pages: {pages}.",
+            })
+
+    # Preserve older discoveries even if a provider does not return them on this run.
+    # Refresh the records found today, but never discard manual progress or reviewer notes.
+    merged: dict[str, dict[str, Any]] = dict(old_candidates)
     for c in found.values():
         cid = c["candidate_id"]
         old = old_candidates.get(cid, {})
-        # Preserve manual progress and reviewer notes while refreshing metadata/ranking.
         for field in ["deep_scan_status", "deep_scan_batch", "manual_relevance_decision", "reviewer_notes"]:
             if old.get(field) not in (None, ""):
                 c[field] = old[field]
         merged[cid] = c
 
     candidates = sorted(merged.values(), key=lambda c: (-int(c.get("priority_score", 0)), c.get("candidate_id", "")))
+    candidates = candidates[:MAX_RETAINED_CANDIDATES]
     for rank, c in enumerate(candidates, 1):
         c["priority_rank"] = rank
         c["priority_method"] = "substantive scope + analytical evidence + source quality; publication date excluded"
@@ -526,12 +703,26 @@ def discover() -> None:
         "scope_id": "eu-strategic-foresight-global-influence-ri-capability",
         "run_id": run_id,
         "ranked_by": "strategic importance estimate, not recency",
+        "discovery_runtime_seconds": round(time.monotonic() - started, 1),
+        "provider_requests": pacer.requests_made,
+        "metadata_records_seen": total_records_seen,
+        "search_routes_attempted": query_index,
         "candidates": candidates,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     append_log(run_id, log_rows)
-    print(f"Discovery complete: {len(candidates)} candidates retained; {sum(x['status']=='checked' for x in log_rows)} provider-query checks succeeded.")
+    elapsed = time.monotonic() - started
+    checked = sum(x["status"] == "checked" for x in log_rows)
+    print(
+        f"Discovery complete: {len(candidates)} candidates retained; "
+        f"{total_records_seen} metadata records seen; {checked} provider/source checks succeeded; "
+        f"{pacer.requests_made} requests; {query_index} search routes; runtime {elapsed/60:.1f} minutes."
+    )
     print("Priority scores do not use publication date. Full-text verification remains manual.")
-
+    if elapsed < min_runtime_seconds:
+        print(
+            f"WARNING: Search routes were exhausted after {elapsed/60:.1f} minutes, "
+            f"below the {min_runtime_seconds/60:.0f}-minute target; no artificial idle time was added."
+        )
 
 def completed_ids() -> set[str]:
     doc = read_json(RESULTS_PATH, {"results": []})
@@ -635,12 +826,24 @@ def prepare_deep_scan(batch_size: int) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("discover", help="Run metadata discovery and importance ranking")
+    d = sub.add_parser("discover", help="Run paginated metadata discovery and importance ranking")
+    d.add_argument("--min-runtime-seconds", type=int, default=DEFAULT_MIN_RUNTIME_SECONDS)
+    d.add_argument("--max-runtime-seconds", type=int, default=DEFAULT_MAX_RUNTIME_SECONDS)
+    d.add_argument("--page-size", type=int, default=DEFAULT_PAGE_SIZE)
+    d.add_argument("--max-pages-per-query", type=int, default=DEFAULT_MAX_PAGES_PER_QUERY)
+    d.add_argument("--request-interval-seconds", type=float, default=DEFAULT_REQUEST_INTERVAL_SECONDS)
     p = sub.add_parser("prepare-deep-scan", help="Prepare the next manual Deep Scan batch")
     p.add_argument("--batch-size", type=int, default=30)
     args = parser.parse_args()
     if args.command == "discover":
-        discover()
+        if args.min_runtime_seconds < 0 or args.max_runtime_seconds <= 0 or args.min_runtime_seconds > args.max_runtime_seconds:
+            parser.error("runtime must satisfy 0 <= min-runtime-seconds <= max-runtime-seconds")
+        if not 1 <= args.page_size <= 100:
+            parser.error("page-size must be between 1 and 100")
+        if not 1 <= args.max_pages_per_query <= 20:
+            parser.error("max-pages-per-query must be between 1 and 20")
+        discover(args.min_runtime_seconds, args.max_runtime_seconds, args.page_size,
+                 args.max_pages_per_query, args.request_interval_seconds)
     else:
         prepare_deep_scan(args.batch_size)
 
