@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4804** (Main **2731** + Historical **2073**)
-- Automatic queue still needing V2 verification: **40** (Main **4** + Historical **36**)
-- Currently assigned to workers: **40** (Main **4** + Historical **36**)
+- Automatic queue still needing V2 verification: **62** (Main **21** + Historical **41**)
+- Currently assigned to workers: **62** (Main **21** + Historical **41**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **60**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,13 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261222T101905Z-31a204364586`
-- Assigned unresolved records: **5**
-  1. `link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788163/EPRS_BRI(2026)788163_EN.pdf` — Deeper cooperation with like-minded non-European countries | Think Tank | European Parliament — recovery attempt 2/3
-  2. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpTREN1ZFlJSjhjS0sxT0U0UHBtSEo0ZmdVMl9pb2liTWJYV1haMFBOVTQwbUVqd2pwcjFvRVY2Z2l0bkJyV3ZPVU5kUXNad2RpcWwyNXV2QlVkck1WTUtHS1BtQmlQWmVkaTNFNEZtVXg4VmstYldSS0hmcjR6aVpYTXQ?oc=5` — Europe warned of threat to tax revenues from AI revolution — recovery attempt 2/3
-  3. `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5` — Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals — recovery attempt 2/3
-  4. `link:https://news.google.com/rss/articles/CBMirgFBVV95cUxOOF9yVFV3TjAtVHdyQmdJWEx0YnhCYUwxUjJFc1FYVlBlOXBDOGlCM0VoNjB3T0p6WGRUeDNWVTFDMUtTaHl5SGpTdWJZbDBNN2Q5cVN1WndrdnZMaDdpUEhIU284RTBWVDBmRVhJaUUtZXBvUTBRSHdVdHlNT2h4bnBhUnVYOG80bXBfb2hLQnh2N2NEazM2WDhQX0locVItbm0yOEVGcXBnMkZHM0E?oc=5` — Data Corner: Research vs innovation in Horizon Europe — recovery attempt 2/3
-  5. `historical:id:9217b881f0330342` — Public Funding of Higher Education, Europe — recovery attempt 2/3
+- Current package: `worker-a-20261223T090005Z-a4a786920991`
+- Assigned unresolved records: **27**
+  1. `link:https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en` — EU-Ukraine Export and Defence Industrial Cooperation Knowledge Hub
+  2. `link:https://doi.org/10.1038/s44321-026-00562-x` — Building a sustainable translational ecosystem for genome editing therapies: a perspective from the European COST Action GenE-HumDi
+  3. `link:https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-asiconnect-project_en` — Final evaluation of the Asi@Connect project
+  4. `link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdKUzBVS0FVeFNLaVhhZEhjNnBLenNiNzJrTkdnY3pDenFieTZDSUlEeUJnUFZFOFRSZUFSTnUwcVhGazFZQkNFR19sc3I1M01BTnVxWHdfc05MaC0tZ3BJZmI3MzFQbjVUaWxuTjBtNnEweWFaT21LRVVmaTZTV0VmLUh6clkwcEhYenVhRTBiaUtDZndjWEVvb1BXNkYzd2VxMlZIdWw?oc=5` — New European weather satellite Metop-SGB1 'sees through clouds'
+  5. `link:https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5` — Italy regulator probes Google and Microsoft over AI and Xbox gaming
+  6. `link:https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5` — Physical AI manufacturing: EU has world-class know-how, but risks falling behind - EU Science Hub
+  7. `link:https://news.google.com/rss/articles/CBMiswFBVV95cUxOWU42SzBPcUtqcklpQm1tSjBKUkpmcl9QSUo0MG1NNm0wY0haazBMVnUybWZkRW9GZUwyVE1kZlVoM2J5OHBOdEMzTTFfWVIwdE5VaDNRZkx0aGhybnJteUUxU2VrWEcxUVVGaEFRT25wNUFQZ3NWczliSlZETmd5eXNvM3JZbERBQ21Qd0plZDQ2dXRYV3RmM0FyZHJrRzg1OE5qZHhUZS1EMEs3Z2dIOC1uNA?oc=5` — Kurzfassung: Women and AI in European workplaces
+  8. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1FpY0Q0VFFlc0c3TXJLQmZDa0xadGZiakY1WXdjdG1CVFUwLU85Qzd4VGRjZFhGQXVXa0Fmbm8xV21fLVh0TC1qZVlwbUZIUGg0a2hPZ2tYeGx4X3dhckxacENOSWw0b0hrWTZ5bTcwT2JtdHlWQ3phM09CbVg2UGVKRExEdGVkalppclpUNkRKZGdpN2xWd29TLVQ2aE9SLWg2djM4bExUVWNVX21RTlBFa0w?oc=5` — Policy recommendations: Women and AI in European workplaces
+  - … plus 19 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
