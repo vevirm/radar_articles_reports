@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-12-22T10:06:13Z",
+  "generated_at": "2026-12-23T17:47:18Z",
   "records": {
     "link:https://doi.org/10.1057/s41599-026-08819-z": {
       "profile": "deep-reader-v2-authoritative",
@@ -399210,8 +399210,2016 @@
         }
       ],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "979d5be8",
+      "identity_hash": "8bcbd268f0ce1eba",
+      "reader_title": "EU–Ukraine defence industrial cooperation hub launches",
+      "reader_what": "The Commission launched a hub connecting EU and Ukrainian industry with programmes, procurement and regulatory information.",
+      "reader_why": "Shared discovery of funding and partners supports cross-border defence innovation cooperation.",
+      "reader_more": "The platform brings together funding and regulatory guidance and industrial partnership opportunities. The launch followed signature of the bilateral defence industrial partnership. It does not show resulting innovation outcomes.",
+      "deep_analysis": {
+        "work_kind": "official launch announcement",
+        "research_question": "",
+        "main_finding": "An operational information hub was launched to facilitate EU–Ukraine defence industrial cooperation.",
+        "method_or_basis": "Commission portal and dated launch announcement.",
+        "qualification": "Launch is verified; downstream cooperation or capacity gains are not measured.",
+        "radar_relevance": "C: a new institutional mechanism connecting defence R&D and industrial partners.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en: matching source read"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "EU-Ukraine Export and Defence Industrial Cooperation Knowledge Hub launch November 2026: Commission launch notice dated 17 December recovered"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_web_page",
+            "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en",
+            "title": "EU-Ukraine Export and Defence Industrial Cooperation Knowledge Hub",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en?prefLang=it",
+            "title": "EU–Ukraine Export and Defence Cooperation Knowledge Hub",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official page and contemporaneous DG DEFIS notice establish both identity and date."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "Not an analytical paper. The Commission explicitly announced launch of the hub after the partnership signature on 17 December 2026; it supports practical defence-industrial and innovation cooperation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:09Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "research.collaboration",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "launches",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Launch is verified; downstream cooperation or capacity gains are not measured.",
+          "text": "The Commission launched a platform connecting EU and Ukrainian defence industry with programmes, partners and regulatory guidance.",
+          "confidence": "high",
+          "record_key": "link:https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:8bcbd268f0ce1eba:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1038/s44321-026-00562-x": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "a4188d5e",
+      "identity_hash": "d0a4ddf238a1cec3",
+      "reader_title": "Europe’s genome-editing translation bottlenecks",
+      "reader_what": "GenE-HumDi researchers propose shared standards, infrastructure and skills to move genome editing therapies from labs into clinical practice.",
+      "reader_why": "Fragmented safety assessment and manufacturing can slow technology transfer and regulatory evaluation.",
+      "reader_more": "The authors draw on a COST network of more than 550 participants. They recommend common safety frameworks, shared manufacturing facilities and multidisciplinary training. They describe a roadmap rather than evaluated clinical or economic effects.",
+      "deep_analysis": {
+        "work_kind": "network perspective",
+        "research_question": "",
+        "main_finding": "European genome editing expertise is fragmented and needs coordinated translational capacity.",
+        "method_or_basis": "Network experience and reviews, with a five-priority roadmap.",
+        "qualification": "The perspective offers expert recommendations, not controlled evidence of their effects.",
+        "radar_relevance": "A routes 2 and 3: strategic biotech translation and European research-system mechanisms.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1038/s44321-026-00562-x: not accessible via web open"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "10.1038/s44321-026-00562-x located via title/DOI search at Springer Nature; publisher full text read"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://link.springer.com/article/10.1038/s44321-026-00562-x",
+            "title": "Building a sustainable translational ecosystem for genome editing therapies: a perspective from the European COST Action GenE-HumDi",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher matches package PDF title, date, journal and authors; sections on standards, infrastructure and training reviewed."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 2 and 3: a European network perspective identifies structural translational bottlenecks in frontier biotechnology, including research infrastructure, regulation and workforce."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:10Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "research.knowledge_transfer",
+          "secondary_objects": [],
+          "actor": {
+            "name": "GenE-HumDi COST Action authors",
+            "class": "university_group"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-21",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The perspective offers expert recommendations, not controlled evidence of their effects.",
+          "text": "The authors advocate shared translational infrastructure, standards and workforce development for European genome editing therapies.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1038/s44321-026-00562-x",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:d0a4ddf238a1cec3:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-asiconnect-project_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "00d5258e",
+      "identity_hash": "60bfbaf176f7a22a",
+      "reader_title": "Asi@Connect evaluation identifies priorities for research networking",
+      "reader_what": "The evaluation recommends continued network support, stronger governance, financial sustainability and more research collaborations.",
+      "reader_why": "GÉANT connectivity provides a concrete bridge between Asian and European research networks.",
+      "reader_more": "The EU-commissioned 2024 evaluation examined the regional research and education networking programme. Its recommendation headings call for better needs analysis, management, capacity building and research collaboration. The excerpt lacks the detailed results; numerical impact claims are not verified.",
+      "deep_analysis": {
+        "work_kind": "commissioned programme evaluation",
+        "research_question": "",
+        "main_finding": "Recommendations address governance, inclusive connectivity and research collaboration.",
+        "method_or_basis": "Report title pages, table of contents and explicit recommendation headings; Commission contract register and EEAS project context.",
+        "qualification": "Only the report excerpt and recommendation headings were accessible; effects and funding outcomes remain unverified.",
+        "radar_relevance": "A route 3: governance and connectivity of EU-supported international research networks.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-asiconnect-project_en: not accessible via web open"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Package Commission PDF https://international-partnerships.ec.europa.eu/document/download/0d4974b5-9ebd-4583-8dca-f7be3f7edb7a_en?filename=th-thailand-300106043-final-report_en.pdf inspected (title, team, contract and recommendation headings); official Commission specific contract list confirms 300106043; EEAS confirms GÉANT linkage."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Exact title search did not surface a live evaluation page; direct PDF web open unavailable"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_official_pdf_excerpt",
+            "url": "https://international-partnerships.ec.europa.eu/document/download/0d4974b5-9ebd-4583-8dca-f7be3f7edb7a_en?filename=th-thailand-300106043-final-report_en.pdf",
+            "title": "Final Evaluation of Asi@Connect (376-562)",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_project_context",
+            "url": "https://www.eeas.europa.eu/node/20489_en",
+            "title": "Asi@Connect project launched to bridge digital divide in Asia-Pacific",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching first-party PDF excerpt, including recommendations, independently identified by Commission contract list. No full findings asserted."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 3: evaluation of EU-funded interregional research networking directly addresses governance, infrastructure sustainability and collaboration; review because retrieved report excerpt is incomplete."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "research.collaboration",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Ecorys evaluation team",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-11-18",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Only the report excerpt and recommendation headings were accessible; effects and funding outcomes remain unverified.",
+          "text": "The Asi@Connect evaluation recommends further research collaborations and sustainable research network support.",
+          "confidence": "medium",
+          "record_key": "link:https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-asiconnect-project_en",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:60bfbaf176f7a22a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdKUzBVS0FVeFNLaVhhZEhjNnBLenNiNzJrTkdnY3pDenFieTZDSUlEeUJnUFZFOFRSZUFSTnUwcVhGazFZQkNFR19sc3I1M01BTnVxWHdfc05MaC0tZ3BJZmI3MzFQbjVUaWxuTjBtNnEweWFaT21LRVVmaTZTV0VmLUh6clkwcEhYenVhRTBiaUtDZndjWEVvb1BXNkYzd2VxMlZIdWw?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "2e6f25a3",
+      "identity_hash": "442beb8503a8f09e",
+      "reader_title": "Metop-SGB1 launch report contradicted by operator",
+      "reader_what": "The satellite remained unlaunched after a ground-support technical issue interrupted the planned mission.",
+      "reader_more": "The weather satellite is intended to improve atmospheric observations and climate research. Arianespace reported a mission interruption, and CNES recorded postponement to January. The reported delivered launch is not verified.",
+      "deep_analysis": {
+        "work_kind": "news report",
+        "research_question": "",
+        "main_finding": "Claimed launch contradicted by primary operator.",
+        "method_or_basis": "Euronews article, Arianespace update and CNES report.",
+        "qualification": "Planned capability is not in service as claimed.",
+        "radar_relevance": "C gate: verified dateable development as claimed fails; postponement is a separate event.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdKUzBVS0FVeFNLaVhhZEhjNnBLenNiNzJrTkdnY3pDenFieTZDSUlEeUJnUFZFOFRSZUFSTnUwcVhGazFZQkNFR19sc3I1M01BTnVxWHdfc05MaC0tZ3BJZmI3MzFQbjVUaWxuTjBtNnEweWFaT21LRVVmaTZTV0VmLUh6clkwcEhYenVhRTBiaUtDZndjWEVvb1BXNkYzd2VxMlZIdWw?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Metop SGB1 sees through clouds Euronews December 22 2026 weather satellite: matching Euronews article read"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Arianespace launch update and CNES event page contradict launch claim"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/12/22/europe-launches-metop-sgb1-weather-satellite-that-sees-through-clouds",
+            "title": "Europe launches Metop-SGB1 weather satellite that sees through clouds",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://newsroom.arianespace.com/launch-va272-launch-update/?lang=eng",
+            "title": "Launch VA272: Launch Update",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://cnes.fr/en/node/2993",
+            "title": "VA272: lancement d’Ariane 6 avec le satellite européen Metop-SGB1",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article exists but authoritative operator updates show no launch."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_VERIFIED_CHANGE",
+        "reason": "C dateable event gate fails: Euronews reports a launch, but Arianespace and CNES state the launch was interrupted and postponed. Planned research capability is not delivered."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "4384820a",
+      "identity_hash": "8de465bae80d43a8",
+      "reader_title": "Italy investigates digital subscriptions",
+      "reader_what": "Italy opened consumer-law investigations into unilateral subscription changes and AI usage-limit transparency.",
+      "reader_more": "The Google inquiry concerns consumer information and changes to subscription limits. Microsoft is investigated over gaming subscription restrictions. Neither is a finding of infringement or a research-system change.",
+      "deep_analysis": {
+        "work_kind": "regulatory news",
+        "research_question": "",
+        "main_finding": "Consumer protection investigations, not strategic technology capacity policy.",
+        "method_or_basis": "Regulator notice and Reuters report.",
+        "qualification": "Investigations are pending; no infringement conclusion.",
+        "radar_relevance": "C event exists but the R&I bridge is not established.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Italy regulator probes Google and Microsoft Xbox Reuters: matching Reuters syndication recovered"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "AGCM PS13224-PS13238 press release confirms consumer-law probes"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "Reuters_syndication",
+            "url": "https://live.euronext.com/en/financial-news/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming",
+            "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238",
+            "title": "Subscriptions and digital services: Italian Competition Authority launches two investigations into Google and Microsoft",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Verified Reuters report against regulator announcement."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_INSUFFICIENT_EU_RI_LINK",
+        "reason": "C has a dateable Italian investigation, but the official notice concerns consumer subscription terms and information, not R&I access, research governance or strategic capability."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "5707e2de",
+      "identity_hash": "9e0cc85c0f836f83",
+      "reader_title": "EU physical AI strengths face investment gap",
+      "reader_what": "Europe’s robotics and advanced manufacturing base is strong, but US R&D investment is growing faster and Chinese adoption leads.",
+      "reader_why": "Capital and deployment gaps may limit European scale-up of existing technological capabilities.",
+      "reader_more": "JRC mapped over 36,000 firms and linked them with its corporate R&D scoreboard. Advanced manufacturing firms engaged in AI and robotics account for a large fraction of EU scoreboard R&D. The analysis identifies financing and scaling constraints.",
+      "deep_analysis": {
+        "work_kind": "comparative policy brief",
+        "research_question": "",
+        "main_finding": "EU industrial strengths coexist with widening investment gap and weaker scaling finance.",
+        "method_or_basis": "DGTES 2009–2025 mapping matched to 2026 R&D Scoreboard; patent and VC comparisons.",
+        "qualification": "Scoreboard R&D belongs to firms active in these areas, not necessarily spending on AI or robotics themselves.",
+        "radar_relevance": "A routes 1 and 2: evidence on EU strategic technology position and R&D investment.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Physical AI manufacturing EU has world-class know-how risks falling behind EU Science Hub: JRC matching announcement read"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "JRC149777 policy brief recovered; methods, R&D and venture investment sections read"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en?prefLang=ro",
+            "title": "Physical AI manufacturing: EU has world-class know-how, but risks falling behind",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC149777/JRC149777_01.pdf#page=1",
+            "title": "AI and robotics in advanced manufacturing: Mapping EU firms in the global network",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Announcement reports underlying analytical brief, not an adopted policy."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Routes 1 and 2: substantive JRC policy brief surveys global advanced manufacturing R&D, patenting and finance, with direct EU strategic technology comparison."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-21",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Scoreboard R&D belongs to firms active in these areas, not necessarily spending on AI or robotics themselves.",
+          "text": "The JRC finds established European advanced manufacturing capabilities but slower R&D investment growth than US firms.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:9e0cc85c0f836f83:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiswFBVV95cUxOWU42SzBPcUtqcklpQm1tSjBKUkpmcl9QSUo0MG1NNm0wY0haazBMVnUybWZkRW9GZUwyVE1kZlVoM2J5OHBOdEMzTTFfWVIwdE5VaDNRZkx0aGhybnJteUUxU2VrWEcxUVVGaEFRT25wNUFQZ3NWczliSlZETmd5eXNvM3JZbERBQ21Qd0plZDQ2dXRYV3RmM0FyZHJrRzg1OE5qZHhUZS1EMEs3Z2dIOC1uNA?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "0b64c7fc",
+      "identity_hash": "559d2bcda977a29b",
+      "reader_title": "OECD examines gender differences in workplace AI use",
+      "reader_what": "A German abstract summarises occupational exposure and case studies of seven German firms.",
+      "reader_more": "Overall occupational exposure differs little by sex, but patterns vary across abilities and occupations. Case studies identify uneven licence availability and training constraints. This is labour-market analysis, not a new R&I policy action.",
+      "deep_analysis": {
+        "work_kind": "translated report abstract",
+        "research_question": "",
+        "main_finding": "AI use gaps can reflect workplace design.",
+        "method_or_basis": "OECD paper DOI 10.1787/bebbf316-en; occupation analysis and seven German firm case studies.",
+        "qualification": "The source is one component of an OECD report, not a standalone work or adoption decision.",
+        "radar_relevance": "C no new event; A routes 1–3 fail central R&I scope.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWU42SzBPcUtqcklpQm1tSjBKUkpmcl9QSUo0MG1NNm0wY0haazBMVnUybWZkRW9GZUwyVE1kZlVoM2J5OHBOdEMzTTFfWVIwdE5VaDNRZkx0aGhybnJteUUxU2VrWEcxUVVGaEFRT25wNUFQZ3NWczliSlZETmd5eXNvM3JZbERBQ21Qd0plZDQ2dXRYV3RmM0FyZHJrRzg1OE5qZHhUZS1EMEs3Z2dIOC1uNA?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Kurzfassung: Women and AI in European workplaces: matching publisher/issuing body source recovered and read: https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report/component-3.html"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report/component-3.html",
+            "title": "Kurzfassung: Women and AI in European workplaces",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report.html",
+            "title": "Women and AI in European workplaces",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; The source is one component of an OECD report, not a standalone work or adoption decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_CHANGE",
+        "reason": "The item is a German-language abstract of OECD policy paper 70, not a discrete development. A routes 1–3 checked: the underlying analysis concerns general workplace AI exposure and employment, not research-system mechanisms or strategic AI technology production."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1FpY0Q0VFFlc0c3TXJLQmZDa0xadGZiakY1WXdjdG1CVFUwLU85Qzd4VGRjZFhGQXVXa0Fmbm8xV21fLVh0TC1qZVlwbUZIUGg0a2hPZ2tYeGx4X3dhckxacENOSWw0b0hrWTZ5bTcwT2JtdHlWQ3phM09CbVg2UGVKRExEdGVkalppclpUNkRKZGdpN2xWd29TLVQ2aE9SLWg2djM4bExUVWNVX21RTlBFa0w?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "77a6c66c",
+      "identity_hash": "470e4aa458e73285",
+      "reader_title": "OECD proposes workplace AI access and training measures",
+      "reader_what": "Recommendations address equal access to tools, tailored training and gender-disaggregated monitoring.",
+      "reader_more": "The chapter proposes changes to organisational access and skills policies. Its recommendations draw on occupational analysis and German case studies. No policy adoption or R&I-system intervention is established.",
+      "deep_analysis": {
+        "work_kind": "report recommendations",
+        "research_question": "",
+        "main_finding": "OECD recommends addressing organisational barriers to AI use.",
+        "method_or_basis": "Report section 5 and underlying empirical paper.",
+        "qualification": "Recommendations are not adopted measures; the section is part of the same report as job 7.",
+        "radar_relevance": "C no verified policy action; A no central R&I mechanism.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1FpY0Q0VFFlc0c3TXJLQmZDa0xadGZiakY1WXdjdG1CVFUwLU85Qzd4VGRjZFhGQXVXa0Fmbm8xV21fLVh0TC1qZVlwbUZIUGg0a2hPZ2tYeGx4X3dhckxacENOSWw0b0hrWTZ5bTcwT2JtdHlWQ3phM09CbVg2UGVKRExEdGVkalppclpUNkRKZGdpN2xWd29TLVQ2aE9SLWg2djM4bExUVWNVX21RTlBFa0w?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Policy recommendations: Women and AI in European workplaces: matching publisher/issuing body source recovered and read: https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report/component-12.html"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report/component-12.html",
+            "title": "Policy recommendations: Women and AI in European workplaces",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report.html",
+            "title": "Women and AI in European workplaces",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; Recommendations are not adopted measures; the section is part of the same report as job 7."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_CHANGE",
+        "reason": "A recommendations chapter of the identical OECD work (DOI 10.1787/bebbf316-en), not a newly adopted measure. A routes 1–3 fail because recommendations relate to general workplace tool access and training, not R&I-specific workforce, governance or technology capability."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMifkFVX3lxTE9KYTlHNXNnWDJ0dklKUXBrUHJsWjJHVHJTcmEyMUdhdTRhZjZuak0ydE14TE43REc1R0l4UklMVmNZc05TWFJJTWxmN2Vvb0JtSnpkRGdnVF9PbUxTQkc5Yllwd0xqT1E0b3FQbDctN21yb3BMMzZ3Mm1IenRUZw?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "13401938",
+      "identity_hash": "159992247f719b57",
+      "reader_title": "Cross-border cooperation in public services",
+      "reader_what": "REGI study examines whether shared services and permanent cross-border bodies generate economies of scale.",
+      "reader_more": "Survey and case studies suggest access gains but cannot reliably quantify net savings. The study considers Interreg and coordination rules. Its substantive object is public service provision rather than research capability or collaboration.",
+      "deep_analysis": {
+        "work_kind": "commissioned evaluation",
+        "research_question": "",
+        "main_finding": "Cross-border bodies may improve public service continuity and access; net savings remain uncertain.",
+        "method_or_basis": "REGI commissioned executive summary: literature, EU-wide EGTC survey and three case studies.",
+        "qualification": "The direct At a Glance page was blocked; official committee publication page links exact At a Glance identifier CASP_ATA(2026)776039 and supplies substantive findings.",
+        "radar_relevance": "A routes 1–3: territorial public services, not strategic technology or R&I system.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KYTlHNXNnWDJ0dklKUXBrUHJsWjJHVHJTcmEyMUdhdTRhZjZuak0ydE14TE43REc1R0l4UklMVmNZc05TWFJJTWxmN2Vvb0JtSnpkRGdnVF9PbUxTQkc5Yllwd0xqT1E0b3FQbDctN21yb3BMMzZ3Mm1IenRUZw?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Research for REGI Committee - Economies of Scale in Cross-Border Cooperation - With a focus on European Groupings of Territorial Cooperation (EGTCs) - At a glance | Think Tank | Parlamentul European: matching publisher/issuing body source recovered and read: https://research4committees.blog/2026/12/17/publication-economies-of-scale-in-cross-border-cooperation-with-a-focus-on-european-groupings-of-territorial-cooperation-egtcs/"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://research4committees.blog/2026/12/17/publication-economies-of-scale-in-cross-border-cooperation-with-a-focus-on-european-groupings-of-territorial-cooperation-egtcs/",
+            "title": "Economies of Scale in Cross-Border Cooperation – With a focus on European Groupings of Territorial Cooperation (EGTCs)",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; The direct At a Glance page was blocked; official committee publication page links exact At a Glance identifier CASP_ATA(2026)776039 and supplies substantive findings."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUTSIDE_RI_SCOPE",
+        "reason": "A routes 1–3 tested: commissioned study measures cross-border public service efficiencies and legal cooperation, not European research and innovation. No current C action is reported."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:11Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://cordis.europa.eu/article/id/468874-enhancing-the-resilience-of-our-critical-infrastructure": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "6bd9024b",
+      "identity_hash": "f9c9bdea4d1de28d",
+      "reader_title": "EU research delivers tools for infrastructure resilience",
+      "reader_what": "CORDIS published results from eight EU-funded projects addressing infrastructure resilience through technology, knowledge and collaboration.",
+      "reader_why": "Research outputs support operators’ ability to assess and respond to disruptions.",
+      "reader_more": "The pack documents digital modelling, risk assessment, monitoring and knowledge-sharing outputs. It reports funding across Horizon programmes and links individual project results. It does not evaluate overall resilience gains.",
+      "deep_analysis": {
+        "work_kind": "official results portfolio",
+        "research_question": "",
+        "main_finding": "Eight projects delivered research and innovation outputs relevant to essential infrastructure security.",
+        "method_or_basis": "CORDIS results pack and descriptions of eight named completed projects.",
+        "qualification": "This is a results-pack release, not evidence that all tools were newly deployed or that resilience improved in practice.",
+        "radar_relevance": "C: a dated research-evidence release on strategic EU infrastructure.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://cordis.europa.eu/article/id/468874-enhancing-the-resilience-of-our-critical-infrastructure: matching source read"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_text",
+            "url": "https://cordis.europa.eu/article/id/468874-enhancing-the-resilience-of-our-critical-infrastructure",
+            "title": "Enhancing the resilience of our critical infrastructure",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CORDIS full results pack page, DOI 10.2830/7537732 and project results links inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "Dated release of an EU research results portfolio documenting outputs from eight innovation projects on strategic infrastructure resilience; not merely programme listing."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:12Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "critical_infrastructure.resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission CORDIS",
+            "class": "eu_body"
+          },
+          "mechanism": "supports",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a results-pack release, not evidence that all tools were newly deployed or that resilience improved in practice.",
+          "text": "CORDIS documented eight EU-funded projects delivering tools and knowledge for critical infrastructure resilience.",
+          "confidence": "high",
+          "record_key": "link:https://cordis.europa.eu/article/id/468874-enhancing-the-resilience-of-our-critical-infrastructure",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:f9c9bdea4d1de28d:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiigFBVV95cUxQaHdsbmJMckJ2MmgzNHFrSExWZHFhVlB1VS04Ul96blpma0tpeWVOdXRjS2YzNFFBQ2N3Um5OU0tkbWdRdnNOYW5RVTZnSE5aaVp4MGtNN2JiWFdnQ1EzQ2xaX3N1TUlIbFV6c2lUZ2p5US1QOHJ2RVhMRkNHaVRyLWl3NllsRDVwYlE?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "cada877f",
+      "identity_hash": "9e470986dabdaf13",
+      "reader_title": "EU rare-disease research information page",
+      "reader_what": "The Commission describes existing rare-disease research partnerships, funding and resources.",
+      "reader_more": "The page describes ERDERA and other existing research networks. It includes a separately linked 9 December announcement about advanced therapies. The page itself is a static overview, not the underlying news announcement.",
+      "deep_analysis": {
+        "work_kind": "institutional information page",
+        "research_question": "",
+        "main_finding": "Programme and resource information.",
+        "method_or_basis": "Commission DG R&I topic page.",
+        "qualification": "The displayed December date belongs to a separately linked news item, not the topic page itself.",
+        "radar_relevance": "C dateable event gate fails; A no substantive study.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaHdsbmJMckJ2MmgzNHFrSExWZHFhVlB1VS04Ul96blpma0tpeWVOdXRjS2YzNFFBQ2N3Um5OU0tkbWdRdnNOYW5RVTZnSE5aaVp4MGtNN2JiWFdnQ1EzQ2xaX3N1TUlIbFV6c2lUZ2p5US1QOHJ2RVhMRkNHaVRyLWl3NllsRDVwYlE?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "EU Research and innovation on rare diseases: matching publisher/issuing body source recovered and read: https://research-and-innovation.ec.europa.eu/research-area/health/rare-diseases_en?prefLang=it"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://research-and-innovation.ec.europa.eu/research-area/health/rare-diseases_en?prefLang=it",
+            "title": "EU Research and innovation on rare diseases",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; The displayed December date belongs to a separately linked news item, not the topic page itself."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_STATIC_INFORMATION_PAGE",
+        "reason": "Matching official topic page inventories previous rare-disease programmes and links to new announcements. The page itself is not a dated new action or analytical study; A routes 1–3 fail evidence-product requirement."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:12Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "a703214f",
+      "identity_hash": "7c4b1feb66a7c27d",
+      "reader_title": "Italian AI gigafactory bid faces financing uncertainty",
+      "reader_what": "Reuters reports that potential Italian consortium members are reluctant to commit capital without clearer returns.",
+      "reader_why": "Uncertain private co-financing could affect the planned distribution of advanced European computing facilities.",
+      "reader_more": "EuroHPC has an open call for gigafactory consortia. Reuters reports concerns about capital requirements and demand, based on three sources familiar with discussions. No company or government confirmation of a cancelled bid exists.",
+      "deep_analysis": {
+        "work_kind": "reported development",
+        "research_question": "",
+        "main_finding": "Italian participation in a proposed flagship AI facility is uncertain.",
+        "method_or_basis": "Reuters original report, dated 22 December; EuroHPC call EUROHPC-2026-CEI-AIGF-01.",
+        "qualification": "Anonymous-source reporting; bid outcome, final investment and operation remain unconfirmed.",
+        "radar_relevance": "C: concrete linkage to EU AI compute capacity and co-financing.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say: matching publisher/issuing body source recovered and read: https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/",
+            "title": "Italy’s bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en?prefLang=pl",
+            "title": "Call for tenders for AI Gigafactory Consortia",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; Anonymous-source reporting; bid outcome, final investment and operation remain unconfirmed."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "Reuters reports consortium participants questioning the viability of a proposed Italian host facility. EU tender independently establishes programme connection, but anonymous sources and unconfirmed bid make this a conditional signal."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:13Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "compute.gigafactory_cofinancing",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Potential Italian AI gigafactory consortium",
+            "class": "company"
+          },
+          "mechanism": "conditions",
+          "direction": "becomes_conditional",
+          "status": "in_negotiation",
+          "status_date": "2026-12-22",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "IT"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Anonymous-source reporting; bid outcome, final investment and operation remain unconfirmed.",
+          "text": "Reuters reports that potential Italian consortium participants are reluctant to commit investment without clearer returns.",
+          "confidence": "medium",
+          "attributes": {
+            "reasoning_role": "context",
+            "context_weight": 0.3
+          },
+          "record_key": "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:7c4b1feb66a7c27d:1"
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVhweHhxSVFZbEpHR25FOVFuUzVXc2dfdlhsMWJULUxjSGdOSkFhVkhBb0ZPN0Jtam4zNmpobXRlSmp5OUFUUjktUzV5bEJEVDNpekJvSXZCaFgwVldJOEtEUWxyWno4WmgwU1g5X0hwN0ExSjNfaUZMWmZQQnNLaE9STEQtQ3RTSHN1SWJEUEc1UjE5Y3VULVFBQ0VvRXZkLUVhWktVbC16QWxKRzhZeThzTEE?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "13e17913",
+      "identity_hash": "7c450fb26547cbe7",
+      "reader_title": "Greek demographic pressures threaten labour supply",
+      "reader_what": "A Bank of Greece report projects a substantial fall in working-age population by 2050.",
+      "reader_more": "The article addresses population ageing, vacancies and labour participation. Shortages are especially relevant to tourism and construction. It does not establish a research workforce or strategic technology change.",
+      "deep_analysis": {
+        "work_kind": "economic news",
+        "research_question": "",
+        "main_finding": "Demographic projections warn of labour pressure.",
+        "method_or_basis": "Euronews analysis of Bank of Greece interim monetary policy report.",
+        "qualification": "Projected population is not observed future population.",
+        "radar_relevance": "No evidenced central R&I connection.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVhweHhxSVFZbEpHR25FOVFuUzVXc2dfdlhsMWJULUxjSGdOSkFhVkhBb0ZPN0Jtam4zNmpobXRlSmp5OUFUUjktUzV5bEJEVDNpekJvSXZCaFgwVldJOEtEUWxyWno4WmgwU1g5X0hwN0ExSjNfaUZMWmZQQnNLaE9STEQtQ3RTSHN1SWJEUEc1UjE5Y3VULVFBQ0VvRXZkLUVhWktVbC16QWxKRzhZeThzTEE?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Ageing population and shrinking workforce pose threat to Greek economy: matching publisher/issuing body source recovered and read: https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
+            "title": "Ageing population and shrinking workforce pose growing threat to Greek economy",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://www.bankofgreece.gr/en/news-and-media/press-office/news-list/news?announcement=9adb2854-60fd-4e66-a832-700fd751e450",
+            "title": "Bank of Greece Interim Report on Monetary Policy 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; Projected population is not observed future population."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_INSUFFICIENT_EU_RI_LINK",
+        "reason": "C: a new central bank report exists but the article addresses general demography, labour participation, pensions and shortages, not research workforce or strategic technology. A routes 1–3 also lack a central R&I subject."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:13Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVV4d2NfelY0SWlTaXRlYzgteTgxaFVVRXBCTjh2V0tSMVctZHZxUGhFSnNXSTZnUzF6dXJQcUtDb29XUlJLUFRYOEtJQWR3R0FjRmFybTFkQkNMUlJKbUo3QTVFdmw1V053d1FLV0Y2TGdaU0s2MnI5LVk0WGxJZDc1Q2I?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "362f83ed",
+      "identity_hash": "8a061bb88868117a",
+      "reader_title": "SAP enters talks to acquire French AI firm Pigment",
+      "reader_what": "SAP and Pigment announced exclusive acquisition discussions, potentially keeping an EU-backed AI scale-up within European ownership.",
+      "reader_why": "The proposed transaction links European scale-up funding to industrial consolidation in AI software.",
+      "reader_more": "Pigment builds an AI-native enterprise planning platform. The Financial Times reports that it would be the Scaleup Europe Fund’s first exit. SAP and Pigment confirm negotiations, not a completed deal or its reported price.",
+      "deep_analysis": {
+        "work_kind": "corporate transaction announcement",
+        "research_question": "",
+        "main_finding": "Exclusive negotiations toward SAP acquisition of Pigment.",
+        "method_or_basis": "FT article plus joint company announcement of 22 December.",
+        "qualification": "Subject to consultation and approvals; financial terms were not disclosed by the parties.",
+        "radar_relevance": "C: European AI capability and scale-up capital event.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVV4d2NfelY0SWlTaXRlYzgteTgxaFVVRXBCTjh2V0tSMVctZHZxUGhFSnNXSTZnUzF6dXJQcUtDb29XUlJLUFRYOEtJQWR3R0FjRmFybTFkQkNMUlJKbUo3QTVFdmw1V053d1FLV0Y2TGdaU0s2MnI5LVk0WGxJZDc1Q2I?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "SAP targets French AI start-up in biggest deal for 8 years: matching publisher/issuing body source recovered and read: https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186",
+            "title": "SAP targets French AI start-up in biggest deal for 8 years",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+            "title": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; Subject to consultation and approvals; financial terms were not disclosed by the parties."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "A proposed cross-border acquisition of European AI scale-up Pigment by SAP is directly relevant to EU-funded scale-up finance and retention of AI technology capability. Exclusive negotiations verified by both companies."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:13Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "innovation.deep_tech_startups",
+          "secondary_objects": [],
+          "actor": {
+            "name": "SAP SE and Pigment",
+            "class": "company"
+          },
+          "mechanism": "integrates",
+          "direction": "becomes_conditional",
+          "status": "in_negotiation",
+          "status_date": "2026-12-22",
+          "scope": {
+            "level": "company_in_eu",
+            "countries": [
+              "DE",
+              "FR"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Subject to consultation and approvals; financial terms were not disclosed by the parties.",
+          "text": "SAP and Pigment announced exclusive negotiations for SAP to acquire the French AI-native enterprise planning company.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVV4d2NfelY0SWlTaXRlYzgteTgxaFVVRXBCTjh2V0tSMVctZHZxUGhFSnNXSTZnUzF6dXJQcUtDb29XUlJLUFRYOEtJQWR3R0FjRmFybTFkQkNMUlJKbUo3QTVFdmw1V053d1FLV0Y2TGdaU0s2MnI5LVk0WGxJZDc1Q2I?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:8a061bb88868117a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "5f56e78c",
+      "identity_hash": "40c8d9b322c65774",
+      "reader_title": "German minister discusses industrial competitiveness",
+      "reader_what": "The economy minister advocates private investment, industrial AI, regulatory restraint and strategic technology priorities.",
+      "reader_more": "The interview describes views on investment, start-ups, AI and nuclear energy. The minister calls for the EU budget to prioritise strategic technologies. No distinct new research or innovation instrument is announced.",
+      "deep_analysis": {
+        "work_kind": "ministerial interview",
+        "research_question": "",
+        "main_finding": "General strategic policy positions, not a dateable new R&I measure.",
+        "method_or_basis": "Euronews interview transcript dated 22 December.",
+        "qualification": "Policy advocacy is not evidence of adoption or effects.",
+        "radar_relevance": "C event gate fails; A lacks a substantive analytical evidence product.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister: matching source read"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+            "title": "Germany a bit out of training but no case for restructuring, says economy minister",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Direct full interview checked; minister discusses AI, capital, fiscal budget and industrial strengths."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_CHANGE",
+        "reason": "C: substantive discussion of strategic R&I policy, but this interview restates government positions and general funding/industrial priorities, without a specific new adopted or announced R&I action. A routes 1–3: interview, not evidence-led study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:13Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmJ3ZkQ5UnVieWMwb3dsdjNScTR5cWdIZDROZExXMmw0V1YxSEQxbWtLOWlIWkUtNWphWTBSaV9MOTl1cWhIUGNMaVU4aVVLUExQZGVLSHd1VndxWHgtTnA4aXo2VTZ3d2JUa0pzOUFrb3FteTgzU2JlVHJCbnZFYk1Hb0tJTFhkMjdlSEVKbTNSREdqOVotUmJxbW00RHZmYXhxVGhuU0Q1d3NkQXIwSmFJMC1ack1GNW56VklGdWJkMU93MkozSVFRbXRzdjluUTdLS0NDZGR6UQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "1623002f",
+      "identity_hash": "6bd0471eb68ec9cc",
+      "reader_title": "Parliament adopts robotics research-to-deployment resolution",
+      "reader_what": "Parliament adopted a resolution calling for European robotics commercialisation and easier access to existing innovation infrastructure.",
+      "reader_why": "Shared testing and funding access could help bridge research and industrial deployment.",
+      "reader_more": "The agenda described a proposal to support robotics and embodied AI. The Legislative Observatory confirms that Parliament adopted the resolution on 17 December. It calls for coordinated support, not a directly binding new funding programme.",
+      "deep_analysis": {
+        "work_kind": "parliamentary resolution",
+        "research_question": "",
+        "main_finding": "Parliament calls for robotics and embodied AI deployment, testing access and coordinated programmes.",
+        "method_or_basis": "Official legislative procedure 2026/2911(RSP), agenda syndication and adopted-text excerpts.",
+        "qualification": "Resolution is nonbinding; funding and implementation remain prospective.",
+        "radar_relevance": "C: dated parliamentary action directly linked to strategic technology R&I.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmJ3ZkQ5UnVieWMwb3dsdjNScTR5cWdIZDROZExXMmw0V1YxSEQxbWtLOWlIWkUtNWphWTBSaV9MOTl1cWhIUGNMaVU4aVVLUExQZGVLSHd1VndxWHgtTnA4aXo2VTZ3d2JUa0pzOUFrb3FteTgzU2JlVHJCbnZFYk1Hb0tJTFhkMjdlSEVKbTNSREdqOVotUmJxbW00RHZmYXhxVGhuU0Q1d3NkQXIwSmFJMC1ack1GNW56VklGdWJkMU93MkozSVFRbXRzdjluUTdLS0NDZGR6UQ?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Robotics deployment to boost EU competitiveness and strategic autonomy | 14-12-2026 | News: matching publisher/issuing body source recovered and read: https://news21.cz/en/article/robotics-2026-12-14-top-3/"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://news21.cz/en/article/robotics-2026-12-14-top-3/",
+            "title": "The European Parliament will vote on a resolution to boost robotics in the EU",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://oeil.europarl.europa.eu/oeil/de/procedure-file?reference=2026%2F2911%28RSP%29",
+            "title": "Resolution on robotics in Europe: from research and innovation to industrial deployment",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://prometheus.eu/en/votes?date=2026-12-17",
+            "title": "European Parliament votes 17 December 2026: Robotics in Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; Resolution is nonbinding; funding and implementation remain prospective."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "Official Legislative Observatory records decision T10-0450/2026 on 17 December, and adopted text calls for deployment and research-to-market robotics support. The agenda corresponds to an actual adopted resolution."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:14Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "research.knowledge_transfer",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliament",
+            "class": "eu_body"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Resolution is nonbinding; funding and implementation remain prospective.",
+          "text": "Parliament adopted a resolution calling for coordination of existing research, funding and testing infrastructures for robotics deployment.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQmJ3ZkQ5UnVieWMwb3dsdjNScTR5cWdIZDROZExXMmw0V1YxSEQxbWtLOWlIWkUtNWphWTBSaV9MOTl1cWhIUGNMaVU4aVVLUExQZGVLSHd1VndxWHgtTnA4aXo2VTZ3d2JUa0pzOUFrb3FteTgzU2JlVHJCbnZFYk1Hb0tJTFhkMjdlSEVKbTNSREdqOVotUmJxbW00RHZmYXhxVGhuU0Q1d3NkQXIwSmFJMC1ack1GNW56VklGdWJkMU93MkozSVFRbXRzdjluUTdLS0NDZGR6UQ?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:6bd0471eb68ec9cc:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihgFBVV95cUxQU1NteEFLWkhlWjhTajVqdFdNaXM2TXF4TDd5OTE3X0E5UDlVdV9HWmpLTkwwR3RFVHlRNVFEc2VzNUNNQl9JOGZfMmRaZnRlMVJYWmlLQlJCVHdvd3NzTmVXbXluanJhcHpmQ2hnSWJLU0staDRVUUxRdXFyTnRtMWFEMEwwUQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "fcdaffbd",
+      "identity_hash": "bd0891ebdf117940",
+      "reader_title": "Commission quantum flagship programme overview",
+      "reader_what": "The page describes the ongoing EU quantum technologies research flagship and its related initiatives.",
+      "reader_more": "The framework supports quantum research and industrialisation. Page last updated 24 November; news links include a separate Quantum Act proposal. A website update is not a substantive change itself.",
+      "deep_analysis": {
+        "work_kind": "programme information",
+        "research_question": "",
+        "main_finding": "Descriptive programme overview.",
+        "method_or_basis": "DG CONNECT policy page and separate quantum overview.",
+        "qualification": "No dated substantive new flagship action is established.",
+        "radar_relevance": "C event gate fails; A evidence-product gate fails.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU1NteEFLWkhlWjhTajVqdFdNaXM2TXF4TDd5OTE3X0E5UDlVdV9HWmpLTkwwR3RFVHlRNVFEc2VzNUNNQl9JOGZfMmRaZnRlMVJYWmlLQlJCVHdvd3NzTmVXbXluanJhcHpmQ2hnSWJLU0staDRVUUxRdXFyTnRtMWFEMEwwUQ?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Quantum Technologies Flagship - Shaping Europe’s digital future: matching publisher/issuing body source recovered and read: https://digital-strategy.ec.europa.eu/en/policies/quantum-technologies-flagship"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://digital-strategy.ec.europa.eu/en/policies/quantum-technologies-flagship",
+            "title": "Quantum Technologies Flagship",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; No dated substantive new flagship action is established."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_STATIC_INFORMATION_PAGE",
+        "reason": "C: overview of ongoing Quantum Technologies Flagship launched in 2018; 24 November denotes update, not new launch. Separately linked Quantum Act proposal is another record. A routes 1–3: descriptive programme page, not evidence product."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:14Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:7af3ffd3ddfa47c5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "250a06b2",
+      "identity_hash": "0baeae0b6564f4f5",
+      "reader_title": "COST highlights inclusion indicators",
+      "reader_what": "COST reports participation indicators for early-career researchers, women in leadership and less research-intensive countries.",
+      "reader_more": "The short page refers readers to an external interview with COST’s Head of Policy. It gives descriptive programme figures but no evidence-led analysis of effects. It is not a substantive historical study.",
+      "deep_analysis": {
+        "work_kind": "programme publicity",
+        "research_question": "",
+        "main_finding": "COST presents selected participation indicators.",
+        "method_or_basis": "COST news note dated 2 May 2024.",
+        "qualification": "No methods, baseline or causal evidence are furnished on the recovered page.",
+        "radar_relevance": "A routes 2 and 3 relevant subject but insufficient evidence-product quality.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.cost.eu/how-to-design-inclusive-research-funding-schemes/: COST news page dated 02/05/2024 read; linked Science Business full article unavailable"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_text",
+            "url": "https://www.cost.eu/how-to-design-inclusive-research-funding-schemes/",
+            "title": "How to design inclusive research funding schemes",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official page contains three participation statistics, but no denominator, methodology, comparison or design analysis."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_INSUFFICIENT_EVIDENCE_PRODUCT",
+        "reason": "Route 1 lacks strategic evidence; Routes 2 and 3 relevant to research participation but this is a short promotional notice linking an interview, not a substantive evaluation of funding scheme design or inclusion effects."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:14Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:43c48fd60422fb43": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "861c6054",
+      "identity_hash": "59307dbd0b13bce2",
+      "reader_title": "COST’s Horizon Europe funding partnership",
+      "reader_what": "COST signed a seven-year framework partnership with the Commission, sustaining research networks and widening commitments.",
+      "reader_why": "The agreement embeds collaborative network funding and participation commitments for less research-intensive countries.",
+      "reader_more": "The 2021 agreement continued COST under Horizon Europe. It provides the contractual framework for specific grants and includes commitments to participation in widening countries. The first grant was worth €153 million.",
+      "deep_analysis": {
+        "work_kind": "historical funding-governance announcement",
+        "research_question": "",
+        "main_finding": "The signed framework underpins multiannual COST research networking with widening commitments.",
+        "method_or_basis": "First-party COST communication republished by Science Business; official Horizon work programme and CORDIS grant.",
+        "qualification": "Evidence establishes funding governance and commitments, not measured effects on research performance.",
+        "radar_relevance": "A route 2: historical institutional funding and participation mechanism.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.cost.eu/europes-most-empowering-research-programme-and-the-european-commission-sign-the-cost-horizon-europe-framework-partnership-agreement/: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "COST December 2021 newsletter lists exact title and syndication; Science Business republished communication explicitly identifies original COST 14 December page: https://sciencebusiness.net/network-updates/european-commission-signs-cost-partnership-agreement-under-horizon-europe"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "CORDIS grant 101052416 and work programme confirm framework and widening mechanism"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_republished_announcement",
+            "url": "https://sciencebusiness.net/network-updates/european-commission-signs-cost-partnership-agreement-under-horizon-europe",
+            "title": "European Commission signs COST partnership agreement under Horizon Europe",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://cordis.europa.eu/project/id/101052416",
+            "title": "COST SGA1-HE official grant record",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2021-2022/wp-11-widening-participation-and-strengthening-the-european-research-area_horizon-2021-2022_en.pdf#page=152",
+            "title": "Horizon Europe 2021–2022 work programme",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Package PDF was unrelated 2017 strategy; recovered exact republished COST communication with first-publication backlink."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 2: substantive historical EU research funding governance evidence, signed FPA and widening commitments independently supported by Horizon work programme and grant record."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:15Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "COST Association and European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2021-11-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Evidence establishes funding governance and commitments, not measured effects on research performance.",
+          "text": "COST and the Commission signed a framework partnership to continue research networking under Horizon Europe.",
+          "confidence": "high",
+          "record_key": "historical:id:43c48fd60422fb43",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:59307dbd0b13bce2:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:346f24a7ae724bf9": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "4c9b0265",
+      "identity_hash": "9124350cbf93cb68",
+      "reader_title": "What shaped consortium success in Horizon 2020?",
+      "reader_what": "Experienced coordinators and reputed research partners were associated with stronger proposal success, alongside geographic and institutional composition.",
+      "reader_why": "Consortium characteristics can influence access to collaborative European research funding.",
+      "reader_more": "The paper analyses 7,208 proposals to the Societal Challenges pillar during 2014–2016, including rejected applications. More experienced and reputable consortia and those with greater Western European participation tended to perform better. The analysis is observational.",
+      "deep_analysis": {
+        "work_kind": "empirical funding study",
+        "research_question": "",
+        "main_finding": "Consortium experience, reputation and regional composition were associated with evaluation success.",
+        "method_or_basis": "Regression of eCORDA application status and scores for 7,208 collaborative proposals.",
+        "qualification": "Associations are not causal; findings concern a restricted sample from the Societal Challenges pillar.",
+        "radar_relevance": "A routes 2 and 3: historical evidence on EU funding distribution and research collaboration.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1162/qss_a_00067: not accessible via web open"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI 10.1162/qss_a_00067 verified in matching Bonn-hosted Quantitative Science Studies article"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Proposal success in Horizon 2020 Wanzenbock Lata Ince: Bonn full paper recovered; sample, conclusions and regression discussion read"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://www.uni-bonn.de/de/forschung-lehre/angebote-fuer-forschende-und-lehrende/forschungsfoerderung/eu-projektbuero/proposal-success-h2020.pdf#page=1",
+            "title": "Proposal success in Horizon 2020: A study of the influence of consortium characteristics",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching PDF with exact DOI and authors."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Routes 2 and 3: empirical analysis of consortium characteristics and funding access using funded and rejected Horizon 2020 applications."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:15Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "horizon.success_rate",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Wanzenböck, Lata and Ince",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2020-05-28",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Associations are not causal; findings concern a restricted sample from the Societal Challenges pillar.",
+          "text": "Horizon 2020 consortium success was associated with coordinator experience, partner reputation and regional composition.",
+          "confidence": "high",
+          "record_key": "historical:id:346f24a7ae724bf9",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:9124350cbf93cb68:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:54ddb001bdfa078d": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "bd3c88e2",
+      "identity_hash": "e5f9b2e25ff10608",
+      "reader_title": "European defence technology cooperation in 2020",
+      "reader_what": "The authors describe European Defence Agency coordination and argue for stronger joint defence research and industrial integration.",
+      "reader_why": "Historical coordination constraints help contextualise later European defence R&D initiatives.",
+      "reader_more": "The paper discusses common capability priorities and European Defence Agency coordination. It describes fragmented national strategies and nonbinding European guidance. The authors propose stronger joint research funding; they do not measure results of those proposals.",
+      "deep_analysis": {
+        "work_kind": "descriptive policy review",
+        "research_question": "",
+        "main_finding": "The authors emphasise coordination challenges and recommend stronger pan-European defence R&D.",
+        "method_or_basis": "Narrative review of military technology trends and European cooperation initiatives; package pages 1–5.",
+        "qualification": "Descriptive and normative discussion without systematic outcome measurement; evidence should be treated cautiously.",
+        "radar_relevance": "A routes 1 and 2: historical strategic technology coordination.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.18769/ijasos.616019: not accessible via web open"
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "10.18769/ijasos.616019 matched author university bibliography, journal issue TOC and package PDF title/author/page 137"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Author institutional bibliography at https://trakia-uni.bg/en/about-us/faculties/faculty-of-agriculture/departments-faculty-of-agriculture/department-of-agricultural-engineering/dots-d-r-inzh-teodora-ivanova-petrova/ confirms DOI and journal; package matching primary paper excerpt read"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W3002583282.pdf",
+            "title": "ANALYSIS ON THE LEADING TRENDS AND CAPABILITIES OF UAV‘S AND THEIR APPLICATION IN THE EUROPEAN COOPERATION PROJECTS",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Article identity independently matched journal TOC and author university record."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 1 and 2: historical European defence technology cooperation and institutional coordination are discussed; review because the paper is descriptive and its policy evidence is not systematically evaluated."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:16Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "defence.innovation_funding",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Teodora Petrova and Zhivo Petrov",
+            "class": "university_group"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2020-04-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Descriptive and normative discussion without systematic outcome measurement; evidence should be treated cautiously.",
+          "text": "The authors advocate increased joint European defence research funding and improved industrial coordination.",
+          "confidence": "medium",
+          "record_key": "historical:id:54ddb001bdfa078d",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:e5f9b2e25ff10608:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788163/EPRS_BRI(2026)788163_EN.pdf": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "17b91b38",
+      "identity_hash": "ecb9b777196264fa",
+      "reader_title": "Deeper EU research cooperation with trusted partners",
+      "reader_what": "EPRS identifies potential gains from reciprocal research partnerships, technology cooperation and talent circulation with trusted non-European countries.",
+      "reader_why": "Joint research and interoperable technology infrastructure could strengthen capabilities and diversify dependencies.",
+      "reader_more": "The briefing examines five policy areas including technological sovereignty and research. It identifies opportunities for collaborative technology testing and research links, while noting that some actions require bilateral agreements. It explicitly calls for fuller analysis to confirm added value.",
+      "deep_analysis": {
+        "work_kind": "parliamentary policy briefing",
+        "research_question": "",
+        "main_finding": "Closer trusted partnerships may enhance EU technology and research capability; legal and reciprocal arrangements matter.",
+        "method_or_basis": "EPRS documentary policy analysis across five areas.",
+        "qualification": "Potential added value, not measured impacts or an adopted agreement; the briefing calls for more detailed research.",
+        "radar_relevance": "A routes 1 and 2: strategic R&I cooperation and technological dependency.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788163/EPRS_BRI(2026)788163_EN.pdf: not accessible via web open"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Direct EP PDF and research.europarl.europa.eu equivalent not accessible"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Korean National Assembly Library PLAN0000070070 identifies exact EPRS title/date; PE 788.163 and technical title search recovered publicly readable matching 21-page document copy; cover and policy sections checked"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "public_document_copy",
+            "url": "https://www.scribd.com/document/1109243321/EPRS-BRI-2026-788163-EN-pdf",
+            "title": "Deeper cooperation with like-minded non-European countries, PE 788.163",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching public document copy includes EPRS title page, named authors, document number and substantive discussion, corroborated by parliamentary-library catalogue."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Routes 1 and 2: EPRS briefing identifies potential mechanisms for international technology, research and skills cooperation with like-minded non-European countries."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:17Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "research.collaboration",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliamentary Research Service",
+            "class": "eu_body"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Potential added value, not measured impacts or an adopted agreement; the briefing calls for more detailed research.",
+          "text": "EPRS identifies reciprocal research networks and talent circulation as opportunities for deeper partnerships with like-minded non-European countries.",
+          "confidence": "high",
+          "record_key": "link:https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/788163/EPRS_BRI(2026)788163_EN.pdf",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:ecb9b777196264fa:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpTREN1ZFlJSjhjS0sxT0U0UHBtSEo0ZmdVMl9pb2liTWJYV1haMFBOVTQwbUVqd2pwcjFvRVY2Z2l0bkJyV3ZPVU5kUXNad2RpcWwyNXV2QlVkck1WTUtHS1BtQmlQWmVkaTNFNEZtVXg4VmstYldSS0hmcjR6aVpYTXQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "329736f8",
+      "identity_hash": "56f2677283118e84",
+      "reader_title": "Experts warn of AI-related fiscal risks",
+      "reader_what": "Tax experts warn that automation and foreign technology profits could erode Europe’s future labour-tax base.",
+      "reader_more": "The article surveys possible tax responses. It mentions Europe’s limited AI industry and compute capacity but does not document a new research policy or technology intervention. The parliamentary study referred to is still being prepared.",
+      "deep_analysis": {
+        "work_kind": "expert-commentary news analysis",
+        "research_question": "",
+        "main_finding": "Potential fiscal pressure from widespread AI adoption.",
+        "method_or_basis": "Financial Times interview reporting on expert views and related tax research.",
+        "qualification": "Prospective fiscal risks, not measured outcomes or an adopted tax instrument.",
+        "radar_relevance": "C lacks verified R&I change; A lacks a substantive research-system study.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkpTREN1ZFlJSjhjS0sxT0U0UHBtSEo0ZmdVMl9pb2liTWJYV1haMFBOVTQwbUVqd2pwcjFvRVY2Z2l0bkJyV3ZPVU5kUXNad2RpcWwyNXV2QlVkck1WTUtHS1BtQmlQWmVkaTNFNEZtVXg4VmstYldSS0hmcjR6aVpYTXQ?oc=5: not accessible via web open"
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Europe warned of threat to tax revenues from AI revolution: matching publisher/issuing body source recovered and read: https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_official_full_text",
+            "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8",
+            "title": "Europe warned of threat to tax revenues from AI revolution",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source content and publication identity checked; Prospective fiscal risks, not measured outcomes or an adopted tax instrument."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_CHANGE",
+        "reason": "C dateable action fails: FT reports expert warnings about potential future fiscal exposure rather than any actual tax policy change or completed study. A routes 1–3 fail evidence-product requirement; R&I capacity is context rather than the analytical subject."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:17Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMirgFBVV95cUxOOF9yVFV3TjAtVHdyQmdJWEx0YnhCYUwxUjJFc1FYVlBlOXBDOGlCM0VoNjB3T0p6WGRUeDNWVTFDMUtTaHl5SGpTdWJZbDBNN2Q5cVN1WndrdnZMaDdpUEhIU284RTBWVDBmRVhJaUUtZXBvUTBRSHdVdHlNT2h4bnBhUnVYOG80bXBfb2hLQnh2N2NEazM2WDhQX0locVItbm0yOEVGcXBnMkZHM0E?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "e14a7f49",
+      "identity_hash": "9006eede2275d70d",
+      "reader_title": "Horizon Europe grant mix shifts towards innovation",
+      "reader_what": "Innovation actions increased from 25% to 38% of selected Horizon Europe Pillar 2 grants between 2021 and 2025.",
+      "reader_why": "The changing composition of awarded projects indicates a greater share of innovation-oriented activity in this grant cohort.",
+      "reader_more": "The analysis compares collaborative Pillar 2 grants after excluding co-funded, procurement and Joint Undertaking calls. Innovation actions rose from 25% to 38%; research and innovation actions declined from 74% to 62%. The 2025 grant statistics were near complete.",
+      "deep_analysis": {
+        "work_kind": "publisher data analysis",
+        "research_question": "",
+        "main_finding": "Innovation actions represent a growing share of the selected grant cohort.",
+        "method_or_basis": "Science|Business analysis comparing grant counts between 2021 and 2025 with stated call exclusions.",
+        "qualification": "Shares refer to counts of selected grants, not funding amounts; 2025 statistics were near complete and the extraction was not independently replicated.",
+        "radar_relevance": "A routes 2 and 3: EU research and innovation funding composition.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOF9yVFV3TjAtVHdyQmdJWEx0YnhCYUwxUjJFc1FYVlBlOXBDOGlCM0VoNjB3T0p6WGRUeDNWVTFDMUtTaHl5SGpTdWJZbDBNN2Q5cVN1WndrdnZMaDdpUEhIU284RTBWVDBmRVhJaUUtZXBvUTBRSHdVdHlNT2h4bnBhUnVYOG80bXBfb2hLQnh2N2NEazM2WDhQX0locVItbm0yOEVGcXBnMkZHM0E?oc=5: not accessible via web open"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Dated Science|Business news/data analysis; no DOI identified."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title query with 38% recovered publisher article excerpt identifying analysis, cohort exclusions, dates and percentages."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Direct Science|Business article open inaccessible; substantive publisher excerpt available via indexed retrieval."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Exact article title, Goda Naujokaitytė, December 22 2026 and 38% search retrieved matching publisher article text with byline, date and quantitative paragraphs."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "Queries for exact title plus author/newsletter/repost/PDF/dashboard and exact percentage outside sciencebusiness.net did not recover another edition. Direct canonical HTML, ?amp and /amp all inaccessible; publisher news index confirms article identity but is not evidence."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_substantive_excerpt",
+            "url": "https://sciencebusiness.net/news/r-d-funding/horizon-europe/data-corner-research-vs-innovation-horizon-europe",
+            "title": "Data Corner: Research vs innovation in Horizon Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Indexed publisher retrieval returned contiguous original article paragraphs giving the quantitative result and explicit cohort filters; treated as a substantive matching primary excerpt, not as headline or scanner prose. Direct full article and independent dashboard extraction could not be recovered."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Routes 2 and 3: substantive original publisher analysis quantifies changing grant composition in Horizon Europe; review because the methodological details and underlying dashboard extraction could not be independently inspected."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-23T17:47:18Z",
+      "deep_scan_package_id": "worker-a-20261223T090005Z-a4a786920991",
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Science|Business",
+            "class": "other"
+          },
+          "mechanism": "measures",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-22",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Shares refer to counts of selected grants, not funding amounts; 2025 statistics were near complete and the extraction was not independently replicated.",
+          "text": "The measured share of collaborative innovation actions rose from 25% to 38% of selected Pillar 2 grants between 2021 and 2025.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMirgFBVV95cUxOOF9yVFV3TjAtVHdyQmdJWEx0YnhCYUwxUjJFc1FYVlBlOXBDOGlCM0VoNjB3T0p6WGRUeDNWVTFDMUtTaHl5SGpTdWJZbDBNN2Q5cVN1WndrdnZMaDdpUEhIU284RTBWVDBmRVhJaUUtZXBvUTBRSHdVdHlNT2h4bnBhUnVYOG80bXBfb2hLQnh2N2NEazM2WDhQX0locVItbm0yOEVGcXBnMkZHM0E?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:9006eede2275d70d:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-12-22T10:06:13Z"
+  "claims_updated_at": "2026-12-23T17:47:18Z"
 }

@@ -6,9 +6,9 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4804** (Main **2731** + Historical **2073**)
-- Automatic queue still needing V2 verification: **62** (Main **21** + Historical **41**)
-- Currently assigned to workers: **62** (Main **21** + Historical **41**)
+- Authoritative V2 verified: **4828** (Main **2751** + Historical **2077**)
+- Automatic queue still needing V2 verification: **38** (Main **1** + Historical **37**)
+- Currently assigned to workers: **38** (Main **1** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **60**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,17 +16,11 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261223T090005Z-a4a786920991`
-- Assigned unresolved records: **27**
-  1. `link:https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en` — EU-Ukraine Export and Defence Industrial Cooperation Knowledge Hub
-  2. `link:https://doi.org/10.1038/s44321-026-00562-x` — Building a sustainable translational ecosystem for genome editing therapies: a perspective from the European COST Action GenE-HumDi
-  3. `link:https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-asiconnect-project_en` — Final evaluation of the Asi@Connect project
-  4. `link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXdKUzBVS0FVeFNLaVhhZEhjNnBLenNiNzJrTkdnY3pDenFieTZDSUlEeUJnUFZFOFRSZUFSTnUwcVhGazFZQkNFR19sc3I1M01BTnVxWHdfc05MaC0tZ3BJZmI3MzFQbjVUaWxuTjBtNnEweWFaT21LRVVmaTZTV0VmLUh6clkwcEhYenVhRTBiaUtDZndjWEVvb1BXNkYzd2VxMlZIdWw?oc=5` — New European weather satellite Metop-SGB1 'sees through clouds'
-  5. `link:https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5` — Italy regulator probes Google and Microsoft over AI and Xbox gaming
-  6. `link:https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5` — Physical AI manufacturing: EU has world-class know-how, but risks falling behind - EU Science Hub
-  7. `link:https://news.google.com/rss/articles/CBMiswFBVV95cUxOWU42SzBPcUtqcklpQm1tSjBKUkpmcl9QSUo0MG1NNm0wY0haazBMVnUybWZkRW9GZUwyVE1kZlVoM2J5OHBOdEMzTTFfWVIwdE5VaDNRZkx0aGhybnJteUUxU2VrWEcxUVVGaEFRT25wNUFQZ3NWczliSlZETmd5eXNvM3JZbERBQ21Qd0plZDQ2dXRYV3RmM0FyZHJrRzg1OE5qZHhUZS1EMEs3Z2dIOC1uNA?oc=5` — Kurzfassung: Women and AI in European workplaces
-  8. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1FpY0Q0VFFlc0c3TXJLQmZDa0xadGZiakY1WXdjdG1CVFUwLU85Qzd4VGRjZFhGQXVXa0Fmbm8xV21fLVh0TC1qZVlwbUZIUGg0a2hPZ2tYeGx4X3dhckxacENOSWw0b0hrWTZ5bTcwT2JtdHlWQ3phM09CbVg2UGVKRExEdGVkalppclpUNkRKZGdpN2xWd29TLVQ2aE9SLWg2djM4bExUVWNVX21RTlBFa0w?oc=5` — Policy recommendations: Women and AI in European workplaces
-  - … plus 19 more in the package manifest
+- Current package: `worker-a-20261223T180244Z-a8fc7d40b316`
+- Assigned unresolved records: **3**
+  1. `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5` — Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals — recovery attempt 3/3
+  2. `historical:id:0329ee3943ef57dc` — Anticipating and Managing Change in Large Organization Strategic Environment: Using Foresight and Organizational Policy to Enable Futures Literate Decision-Making — recovery attempt 2/3
+  3. `historical:id:9217b881f0330342` — Public Funding of Higher Education, Europe — recovery attempt 3/3
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
