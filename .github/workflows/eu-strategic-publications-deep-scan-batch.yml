@@ -1,0 +1,108 @@
+name: EU Strategic Publications — Prepare Manual Deep Scan Batch
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: 'Number of highest-priority unscanned candidates (maximum 30)'
+        required: true
+        type: number
+        default: 30
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eu-strategic-publications-deep-scan-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install scanner dependency
+        run: python -m pip install 'requests>=2.32,<3'
+
+      - name: Prepare the next manual Deep Scan batch
+        run: >-
+          python scripts/eu_strategic_publications_scanner.py prepare-deep-scan
+          --batch-size '${{ inputs.batch_size }}'
+
+      - name: Build downloadable Deep Scan package
+        env:
+          RUNNER_TEMP: ${{ runner.temp }}
+        run: |
+          python - <<'PY'
+          import json, os, zipfile
+          from pathlib import Path
+
+          root = Path('EU_Strategic_Publications_Scanner')
+          manifest_path = root / 'INBOX/SELECTED_FOR_DEEP_SCAN/DEEP_SCAN_MANIFEST.json'
+          queue_path = root / 'INBOX/SELECTED_FOR_DEEP_SCAN/NEXT_BATCH.md'
+          candidates_path = root / 'INBOX/DISCOVERED/CANDIDATES.json'
+          results_template_path = root / 'INBOX/RESULTS/DEEP_SCAN_RESULTS_TEMPLATE.json'
+          instructions_path = root / 'INSTRUCTIONS.md'
+
+          manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+          candidate_doc = json.loads(candidates_path.read_text(encoding='utf-8'))
+          selected_ids = {job['candidate_id'] for job in manifest.get('jobs', [])}
+          selected = [c for c in candidate_doc.get('candidates', []) if c.get('candidate_id') in selected_ids]
+          if len(selected) != len(selected_ids):
+              raise SystemExit(f"Package integrity check failed: manifest has {len(selected_ids)} IDs but only {len(selected)} candidate records were found.")
+
+          package_path = Path(os.environ['RUNNER_TEMP']) / 'eu-strategic-publications-deep-scan.zip'
+          with zipfile.ZipFile(package_path, 'w', compression=zipfile.ZIP_DEFLATED) as z:
+              z.write(manifest_path, 'DEEP_SCAN_MANIFEST.json')
+              z.write(queue_path, 'NEXT_BATCH.md')
+              z.writestr('CANDIDATES_FOR_REVIEW.json', json.dumps({
+                  'scanner_id': manifest.get('scanner_id'),
+                  'scope_id': manifest.get('scope_id'),
+                  'run_id': manifest.get('run_id'),
+                  'selection_method': manifest.get('selection_method'),
+                  'candidates': selected,
+              }, ensure_ascii=False, indent=2) + '\n')
+              if results_template_path.exists():
+                  z.write(results_template_path, 'DEEP_SCAN_RESULTS_TEMPLATE.json')
+              if instructions_path.exists():
+                  z.write(instructions_path, 'INSTRUCTIONS.md')
+          print(f'Created {package_path} with {len(selected)} selected candidate records.')
+          PY
+
+      - name: Upload downloadable Deep Scan package
+        uses: actions/upload-artifact@v4
+        with:
+          name: eu-strategic-publications-deep-scan-${{ github.run_number }}
+          path: ${{ runner.temp }}/eu-strategic-publications-deep-scan.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Commit Deep Scan queue and archive only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- \
+            'EU_Strategic_Publications_Scanner/INBOX/DISCOVERED/CANDIDATES.json' \
+            'EU_Strategic_Publications_Scanner/INBOX/SELECTED_FOR_DEEP_SCAN' \
+            'EU_Strategic_Publications_Scanner/ARCHIVE/DEEP_SCAN_BATCHES'
+          if git diff --cached --quiet; then
+            echo 'No Deep Scan batch changes to commit.'
+            exit 0
+          fi
+          git commit -m 'Prepare next EU strategic publications Deep Scan batch'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
