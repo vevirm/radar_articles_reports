@@ -12,10 +12,9 @@ on:
 permissions:
   contents: read
 
-# Shared with the import workflow so a batch cannot be prepared while results
-# are being imported (or vice versa).
+# Must match the main scanner and the result-import workflow.
 concurrency:
-  group: eu-strategic-publications-deep-scan-${{ github.ref }}
+  group: eu-strategic-publications-writers-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -25,9 +24,10 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Check out repository
+      - name: Check out the latest branch state
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: Set up Python
@@ -38,7 +38,10 @@ jobs:
       - name: Install scanner dependency
         run: python -m pip install 'requests>=2.32,<3'
 
-      - name: Prepare the next manual Deep Scan batch and results template
+      - name: Run scanner and Deep Scan importer tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Prepare the next manual Deep Scan batch and matching results template
         run: >-
           python scripts/eu_strategic_publications_scanner.py prepare-deep-scan
           --batch-size '${{ inputs.batch_size }}'
@@ -83,7 +86,7 @@ jobs:
               z.write(results_template_path, 'DEEP_SCAN_RESULTS_TEMPLATE.json')
               if instructions_path.exists():
                   z.write(instructions_path, 'INSTRUCTIONS.md')
-          print(f'Created {package_path} with {len(selected)} selected candidate records and a matching results template.')
+          print(f'Created {package_path} with {len(selected)} selected candidates and a matching results template.')
           PY
 
       - name: Upload downloadable Deep Scan package

@@ -2,26 +2,27 @@ name: EU Strategic Publications Scanner
 
 on:
   schedule:
-    # Daily metadata discovery. GitHub Actions schedules use UTC.
     - cron: '15 5 * * *'
   push:
     branches:
       - main
-    # Watch inputs and code only. Scanner output commits must not retrigger discovery.
     paths:
       - 'EU_Strategic_Publications_Scanner/CONFIG/**'
       - 'EU_Strategic_Publications_Scanner/INBOX/SEEDS/**'
       - 'EU_Strategic_Publications_Scanner/INSTRUCTIONS.md'
       - 'EU_Strategic_Publications_Scanner/WORKFLOWS/**'
       - 'scripts/eu_strategic_publications_scanner.py'
+      - 'tests/**'
       - '.github/workflows/eu-strategic-publications-scanner.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
 
+# All workflows that write scanner state use this exact lock. This prevents
+# discovery, batch preparation and result import from committing concurrently.
 concurrency:
-  group: eu-strategic-publications-${{ github.ref }}
+  group: eu-strategic-publications-writers-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -33,9 +34,10 @@ jobs:
     env:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
-      - name: Check out repository
+      - name: Check out the latest branch state
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
 
       - name: Set up Python
@@ -45,6 +47,9 @@ jobs:
 
       - name: Install scanner dependency
         run: python -m pip install 'requests>=2.32,<3'
+
+      - name: Run scanner and Deep Scan importer tests
+        run: python -m unittest discover -s tests -v
 
       - name: Daily / push discovery — 20 to 25 minutes
         env:
