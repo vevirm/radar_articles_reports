@@ -690,20 +690,36 @@ def discover(
         ("Crossref", fetch_crossref_page, crossref_candidate),
     ]
     adaptive_rounds = 0
+    refresh_rounds = 0
     total_records_seen = 0
 
     # Run a broad paginated search matrix. Each query is searched in both scholarly
     # metadata providers; each provider is followed through multiple cursor pages.
+    # If the search matrix is exhausted before the configured minimum, repeat the
+    # source queries as a fresh metadata refresh sweep. This keeps the requested
+    # 20-minute floor meaningful without adding artificial sleep/idle time.
     while time.monotonic() < deadline:
         if query_index >= len(query_queue):
             elapsed = time.monotonic() - started
-            if elapsed >= min_runtime_seconds or adaptive_rounds >= 3:
+            if elapsed >= min_runtime_seconds:
                 break
-            extra = adaptive_queries(found, used_queries)
-            if not extra:
-                break
-            query_queue.extend(extra)
-            adaptive_rounds += 1
+            extra = adaptive_queries(found, used_queries) if adaptive_rounds < 3 else []
+            if extra:
+                query_queue.extend(extra)
+                adaptive_rounds += 1
+            else:
+                refresh_rounds += 1
+                query_queue = list(SEARCH_QUERIES)
+                query_index = 0
+                adaptive_rounds = 3
+                log_rows.append({
+                    "source": "Discovery refresh",
+                    "query": f"Repeat metadata sweep {refresh_rounds}",
+                    "status": "checked",
+                    "seen": 0,
+                    "added": 0,
+                    "notes": "The distinct query matrix was exhausted before the minimum runtime; refreshing provider results until the configured floor or hard deadline.",
+                })
 
         query = query_queue[query_index]
         query_index += 1
@@ -760,7 +776,7 @@ def discover(
         c["priority_rank"] = rank
         c["priority_method"] = "substantive scope + analytical evidence + source quality; publication date excluded"
     CANDIDATES_PATH.parent.mkdir(parents=True, exist_ok=True)
-    CANDIDATES_PATH.write_text(json.dumps({
+    atomic_write_json(CANDIDATES_PATH, {
         "scanner_id": "eu-strategic-publications-scanner",
         "scope_id": "eu-strategic-foresight-global-influence-ri-capability",
         "run_id": run_id,
@@ -770,7 +786,7 @@ def discover(
         "metadata_records_seen": total_records_seen,
         "search_routes_attempted": query_index,
         "candidates": candidates,
-    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    })
     append_log(run_id, log_rows)
     elapsed = time.monotonic() - started
     checked = sum(x["status"] == "checked" for x in log_rows)
@@ -978,9 +994,13 @@ def completed_ids() -> set[str]:
 def import_deep_scan_results() -> None:
     """Import one completed batch submission, update candidates and archive the upload."""
     pending_files = sorted(RESULTS_INBOX_DIR.glob("*.json")) if RESULTS_INBOX_DIR.exists() else []
+    if not pending_files:
+        # A successful import removes the incoming JSON. GitHub may trigger this
+        # workflow again for that deletion, and a manual dispatch may be empty.
+        # Treat both as a successful no-op rather than a red workflow run.
+        print(f"No incoming results JSON in {RESULTS_INBOX_DIR.as_posix()}; nothing to import.")
+        return
     if len(pending_files) != 1:
-        if not pending_files:
-            raise SystemExit(f"No results JSON found. Upload one completed file to {RESULTS_INBOX_DIR.as_posix()}/.")
         raise SystemExit(f"Found {len(pending_files)} incoming JSON files. Import one active batch at a time; leave only one file in {RESULTS_INBOX_DIR.as_posix()}/.")
 
     incoming_path = pending_files[0]
@@ -1163,7 +1183,7 @@ def prepare_deep_scan(batch_size: int) -> None:
                   f"- Why prioritised: {'; '.join(c.get('priority_reasons', [])) or 'Scope match requires review'}", ""]
 
     # Persist updated candidate status/ranks.
-    CANDIDATES_PATH.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    atomic_write_json(CANDIDATES_PATH, doc)
     MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
     manifest = {
         "scanner_id": "eu-strategic-publications-scanner",
