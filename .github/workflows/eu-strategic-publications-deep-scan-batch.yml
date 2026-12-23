@@ -95,14 +95,23 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
           git add -A -- \
             'EU_Strategic_Publications_Scanner/INBOX/DISCOVERED/CANDIDATES.json' \
-            'EU_Strategic_Publications_Scanner/INBOX/SELECTED_FOR_DEEP_SCAN' \
-            'EU_Strategic_Publications_Scanner/ARCHIVE/DEEP_SCAN_BATCHES'
+            'EU_Strategic_Publications_Scanner/INBOX/SELECTED_FOR_DEEP_SCAN'
+
+          archive_dir='EU_Strategic_Publications_Scanner/ARCHIVE/DEEP_SCAN_BATCHES'
+          if [[ -n "$(git status --porcelain -- "$archive_dir")" ]]; then
+            git add -A -- "$archive_dir"
+          else
+            echo 'No archive changes; skipping optional archive path.'
+          fi
+
           if git diff --cached --quiet; then
             echo 'No Deep Scan batch changes to commit.'
             exit 0
           fi
+
           git commit -m 'Prepare next EU strategic publications Deep Scan batch'
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
