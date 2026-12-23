@@ -1,0 +1,88 @@
+name: EU Strategic Publications Scanner
+
+on:
+  schedule:
+    # Daily metadata discovery. GitHub Actions uses UTC.
+    - cron: '15 5 * * *'
+  push:
+    branches:
+      - '**'
+    paths:
+      - 'EU_Strategic_Publications_Scanner/**'
+      - 'scripts/eu_strategic_publications_scanner.py'
+      - '.github/workflows/eu-strategic-publications-scanner.yml'
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'Discover/rank candidates, or prepare the next manual Deep Scan batch'
+        required: true
+        type: choice
+        options:
+          - discover
+          - prepare_deep_scan
+        default: discover
+      batch_size:
+        description: 'Number of top-priority candidates for manual Deep Scan (maximum 30)'
+        required: true
+        type: number
+        default: 30
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eu-strategic-publications-scanner
+  cancel-in-progress: false
+
+jobs:
+  scanner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install scanner dependency
+        run: python -m pip install 'requests>=2.32,<3'
+
+      - name: Test priority ranking
+        run: python -m unittest discover -s tests -p 'test_eu_strategic_publications_scanner.py' -v
+
+      - name: Daily / push discovery and strategic-importance ranking
+        if: github.event_name != 'workflow_dispatch' || inputs.task == 'discover'
+        env:
+          CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+        run: python scripts/eu_strategic_publications_scanner.py discover
+
+      - name: Prepare next manual Deep Scan batch (up to 30)
+        if: github.event_name == 'workflow_dispatch' && inputs.task == 'prepare_deep_scan'
+        run: python scripts/eu_strategic_publications_scanner.py prepare-deep-scan --batch-size '${{ inputs.batch_size }}'
+
+      - name: Commit scanner outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mkdir -p 'EU_Strategic_Publications_Scanner/ARCHIVE/DEEP_SCAN_BATCHES'
+          git add -A -- \
+            'EU_Strategic_Publications_Scanner/INBOX/DISCOVERED' \
+            'EU_Strategic_Publications_Scanner/INBOX/DISCOVERY_LOG.csv' \
+            'EU_Strategic_Publications_Scanner/INBOX/SELECTED_FOR_DEEP_SCAN' \
+            'EU_Strategic_Publications_Scanner/INBOX/RESULTS' \
+            'EU_Strategic_Publications_Scanner/ARCHIVE/DEEP_SCAN_BATCHES'
+          if git diff --cached --quiet; then
+            echo 'No scanner output changes to commit.'
+            exit 0
+          fi
+          git commit -m 'Run EU strategic publications scanner'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
