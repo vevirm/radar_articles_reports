@@ -15,7 +15,9 @@ import json
 import os
 import re
 import shutil
+import signal
 import sys
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -96,7 +98,11 @@ DEFAULT_MAX_RUNTIME_SECONDS = 25 * 60
 DEFAULT_PAGE_SIZE = 20
 DEFAULT_MAX_PAGES_PER_QUERY = 8
 DEFAULT_REQUEST_INTERVAL_SECONDS = 0.8
+# Hard wall-clock cap for each outbound HTTP call. This prevents a slow or
+# trickling response from keeping discovery alive beyond its overall deadline.
+MAX_REQUEST_WALL_SECONDS = 18
 MAX_RETAINED_CANDIDATES = 10000
+DISCOVERY_DEADLINE: float | None = None
 
 DIMENSIONS: dict[str, list[str]] = {
     "strategic_foresight": [
@@ -159,6 +165,10 @@ def now_iso() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
+class RequestDeadlineExceeded(TimeoutError):
+    """Raised when one HTTP call exceeds its strict wall-clock allowance."""
+
+
 class RequestPacer:
     """Keep a minimum interval between outbound requests across all providers."""
     def __init__(self, interval_seconds: float) -> None:
@@ -176,10 +186,54 @@ class RequestPacer:
         self.requests_made += 1
 
 
+class request_wall_clock_limit:
+    """Interrupt a single HTTP call after a true wall-clock limit on Linux runners.
+
+    requests' timeout is an inactivity timeout, not a total-duration timeout.
+    GitHub's Ubuntu runner supports ITIMER_REAL, which gives this scanner a hard
+    per-request ceiling so the outer 25-minute discovery deadline is respected.
+    """
+    def __init__(self, seconds: int) -> None:
+        self.seconds = max(1, int(seconds))
+        self.previous_handler = None
+        self.previous_timer = None
+        self.enabled = False
+
+    def __enter__(self):
+        if hasattr(signal, "setitimer") and threading.current_thread() is threading.main_thread():
+            self.previous_handler = signal.getsignal(signal.SIGALRM)
+            self.previous_timer = signal.getitimer(signal.ITIMER_REAL)
+            limit = float(self.seconds)
+            if DISCOVERY_DEADLINE is not None:
+                remaining = DISCOVERY_DEADLINE - time.monotonic()
+                if remaining <= 0:
+                    raise RequestDeadlineExceeded("Overall discovery deadline reached")
+                limit = min(limit, remaining)
+
+            def _raise_timeout(_signum, _frame):
+                raise RequestDeadlineExceeded(
+                    f"HTTP request exceeded its {limit:.1f}-second wall-clock allowance"
+                )
+
+            signal.signal(signal.SIGALRM, _raise_timeout)
+            signal.setitimer(signal.ITIMER_REAL, limit)
+            self.enabled = True
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        if self.enabled:
+            signal.setitimer(signal.ITIMER_REAL, 0)
+            signal.signal(signal.SIGALRM, self.previous_handler)
+            if self.previous_timer and self.previous_timer[0] > 0:
+                signal.setitimer(signal.ITIMER_REAL, *self.previous_timer)
+        return False
+
+
 def session() -> requests.Session:
     s = requests.Session()
-    retry = Retry(total=2, backoff_factor=1.0, status_forcelist=[429, 500, 502, 503, 504],
-                  allowed_methods=["GET", "POST"])
+    # No hidden multi-attempt retries: each route is retried on the next daily/push run.
+    # This keeps the run deadline predictable and avoids spending minutes on one endpoint.
+    retry = Retry(total=0, connect=0, read=0, status=0, backoff_factor=0)
     s.mount("https://", HTTPAdapter(max_retries=retry))
     contact = os.getenv("CROSSREF_MAILTO") or os.getenv("OPENALEX_MAILTO") or "repository contact not configured"
     s.headers.update({"User-Agent": f"EU-Strategic-Publications-Scanner/2.0 (metadata discovery; contact: {contact})"})
@@ -295,7 +349,8 @@ def fetch_openalex_page(
     if mailto:
         params["mailto"] = mailto
     pacer.wait()
-    response = s.get("https://api.openalex.org/works", params=params, timeout=25)
+    with request_wall_clock_limit(MAX_REQUEST_WALL_SECONDS):
+        response = s.get("https://api.openalex.org/works", params=params, timeout=(5, 12))
     response.raise_for_status()
     payload = response.json()
     return payload.get("results", []), (payload.get("meta") or {}).get("next_cursor")
@@ -314,7 +369,8 @@ def fetch_crossref_page(
     if mailto:
         params["mailto"] = mailto
     pacer.wait()
-    response = s.get("https://api.crossref.org/works", params=params, timeout=25)
+    with request_wall_clock_limit(MAX_REQUEST_WALL_SECONDS):
+        response = s.get("https://api.crossref.org/works", params=params, timeout=(5, 12))
     response.raise_for_status()
     message = response.json().get("message", {})
     return message.get("items", []), message.get("next-cursor")
@@ -334,12 +390,13 @@ SELECT DISTINCT ?work ?title ?date WHERE {{
 }}
 LIMIT 250'''
     pacer.wait()
-    response = s.post(
-        "https://publications.europa.eu/webapi/rdf/sparql",
-        data={"query": query},
-        headers={"Accept": "application/sparql-results+json"},
-        timeout=45,
-    )
+    with request_wall_clock_limit(MAX_REQUEST_WALL_SECONDS):
+        response = s.post(
+            "https://publications.europa.eu/webapi/rdf/sparql",
+            data={"query": query},
+            headers={"Accept": "application/sparql-results+json"},
+            timeout=(5, 12),
+        )
     response.raise_for_status()
     payload = response.json()
     rows = payload.get("results", {}).get("bindings", [])
@@ -578,8 +635,10 @@ def discover(
     max_pages_per_query: int = DEFAULT_MAX_PAGES_PER_QUERY,
     request_interval_seconds: float = DEFAULT_REQUEST_INTERVAL_SECONDS,
 ) -> None:
+    global DISCOVERY_DEADLINE
     started = time.monotonic()
     deadline = started + max_runtime_seconds
+    DISCOVERY_DEADLINE = deadline
     run_id = "EU-DISC-" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     s = session()
     pacer = RequestPacer(request_interval_seconds)
