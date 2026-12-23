@@ -12,6 +12,8 @@ on:
 permissions:
   contents: read
 
+# Shared with the import workflow so a batch cannot be prepared while results
+# are being imported (or vice versa).
 concurrency:
   group: eu-strategic-publications-deep-scan-${{ github.ref }}
   cancel-in-progress: false
@@ -36,7 +38,7 @@ jobs:
       - name: Install scanner dependency
         run: python -m pip install 'requests>=2.32,<3'
 
-      - name: Prepare the next manual Deep Scan batch
+      - name: Prepare the next manual Deep Scan batch and results template
         run: >-
           python scripts/eu_strategic_publications_scanner.py prepare-deep-scan
           --batch-size '${{ inputs.batch_size }}'
@@ -56,6 +58,10 @@ jobs:
           results_template_path = root / 'INBOX/RESULTS/DEEP_SCAN_RESULTS_TEMPLATE.json'
           instructions_path = root / 'INSTRUCTIONS.md'
 
+          for required in (manifest_path, queue_path, candidates_path, results_template_path):
+              if not required.is_file():
+                  raise SystemExit(f'Required Deep Scan package file is missing: {required}')
+
           manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
           candidate_doc = json.loads(candidates_path.read_text(encoding='utf-8'))
           selected_ids = {job['candidate_id'] for job in manifest.get('jobs', [])}
@@ -74,11 +80,10 @@ jobs:
                   'selection_method': manifest.get('selection_method'),
                   'candidates': selected,
               }, ensure_ascii=False, indent=2) + '\n')
-              if results_template_path.exists():
-                  z.write(results_template_path, 'DEEP_SCAN_RESULTS_TEMPLATE.json')
+              z.write(results_template_path, 'DEEP_SCAN_RESULTS_TEMPLATE.json')
               if instructions_path.exists():
                   z.write(instructions_path, 'INSTRUCTIONS.md')
-          print(f'Created {package_path} with {len(selected)} selected candidate records.')
+          print(f'Created {package_path} with {len(selected)} selected candidate records and a matching results template.')
           PY
 
       - name: Upload downloadable Deep Scan package
@@ -89,29 +94,22 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-      - name: Commit Deep Scan queue and archive only
+      - name: Commit batch, queue, and matching results template
         shell: bash
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-
           git add -A -- \
             'EU_Strategic_Publications_Scanner/INBOX/DISCOVERED/CANDIDATES.json' \
-            'EU_Strategic_Publications_Scanner/INBOX/SELECTED_FOR_DEEP_SCAN'
-
+            'EU_Strategic_Publications_Scanner/INBOX/SELECTED_FOR_DEEP_SCAN' \
+            'EU_Strategic_Publications_Scanner/INBOX/RESULTS/DEEP_SCAN_RESULTS_TEMPLATE.json'
           archive_dir='EU_Strategic_Publications_Scanner/ARCHIVE/DEEP_SCAN_BATCHES'
-          if [[ -n "$(git status --porcelain -- "$archive_dir")" ]]; then
-            git add -A -- "$archive_dir"
-          else
-            echo 'No archive changes; skipping optional archive path.'
-          fi
-
+          if [[ -d "$archive_dir" ]]; then git add -A -- "$archive_dir"; fi
           if git diff --cached --quiet; then
             echo 'No Deep Scan batch changes to commit.'
             exit 0
           fi
-
           git commit -m 'Prepare next EU strategic publications Deep Scan batch'
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
