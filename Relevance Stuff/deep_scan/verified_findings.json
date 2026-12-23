@@ -124054,6 +124054,61 @@
       "doi": "10.1080/17583004.2026.2641009",
       "verified_at": "2026-12-22T09:16:15.219878+00:00",
       "verified_package_id": "rfds-9bd1af56d7d0f4948b"
+    },
+    {
+      "candidate_id": "REL-a45c974d1d05fe",
+      "decision": "keep",
+      "source_verification": {
+        "identity_verified": true,
+        "verified_doi": "10.1016/j.aej.2024.12.076",
+        "verified_title": "A novel fixed-time smooth synchronization controller for stabilizing chaotic spacecraft formation",
+        "primary_url": "https://squ.elsevierpure.com/en/publications/a-novel-fixed-time-smooth-synchronization-controller-for-stabiliz/",
+        "source_type": "scholarly_article",
+        "source_integrity": "independent_credible",
+        "propaganda_or_influence_risk": "none_identified",
+        "basis": "The original open-access Elsevier article record (https://www.sciencedirect.com/science/article/pii/S1110016824016739) displays the exact manifest DOI and title. The accessible Sultan Qaboos University research record independently matches the authors Muhammad Shafiq and Israr Ahmad, Alexandria Engineering Journal, April 2025, volume 117, pages 577–592, DOI and title; its complete author abstract and indexed publisher article sections establish the contribution. The journal describes peer review under Alexandria University's Faculty of Engineering; the publisher is Elsevier. A separate 2026 Journal of Vibration and Control article by Jia and Qi, published by Sage, cites the same publication and DOI. It corroborates bibliographic identity, not the controller's performance. ESA's independent mission report establishes real European formation-flying R&D context only. The university record is hosted on Elsevier Pure and repeats the authors' abstract, so it is not an independent experiment or independent publisher. Direct full-text retrieval of the publisher page was unsuccessful; verification rests on the accessible complete abstract and indexed original article metadata and technical passages, not a purported complete reading of the paper. Article-specific funding and competing-interest declarations were not independently inspected. No retraction, propaganda or influence indicators were identified in the checked material.",
+        "independent_corrob_urls": [
+          "https://journals.sagepub.com/doi/abs/10.1177/10775463261428396",
+          "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/missions/proba-3/proba-3-achieves-precise-formation-flying"
+        ]
+      },
+      "aboutness": {
+        "place": "Global / unspecified",
+        "is_substantive": true,
+        "publisher_country_only": false,
+        "basis": "The research object is the control and synchronization of a modeled multi-spacecraft formation, not an institution or country. The published abstract describes a leader and three followers with differing modeled parameters and attitudes. No specific geographical study setting is established or required for this global critical-technology track.",
+        "verified_excerpt": "Paraphrase of the article abstract and technical passages: the authors derive a fixed-time feedback approach and numerically evaluate synchronization of four modeled spacecraft, reporting smoother convergence under their assumed dynamics."
+      },
+      "topic": {
+        "label": "Critical technology: Space and propulsion technologies",
+        "is_relevant": true,
+        "basis": "Formation guidance and control is central to multi-spacecraft mission technology. The article contributes an analytical stability argument and comparative numerical evaluation for a spacecraft coordination controller; it is not a generic discussion of space or a propulsion-system breakthrough."
+      },
+      "futures": {
+        "classification": "mixed",
+        "mechanism": "Methods for verifying and benchmarking onboard spacecraft coordination and formation guidance, navigation and control software, including model-based engineering, simulation and eventual hardware-in-the-loop validation.",
+        "why_could_matter": "If the reported fixed-time control properties survive realistic flight-system constraints, they could inform evaluation of alternative coordination algorithms for distributed space instruments and autonomous multi-satellite missions, where predictable convergence and reduced oscillation are relevant engineering objectives.",
+        "uncertainty": "The reported evidence is analytical and numerical; no in-orbit implementation, hardware demonstration, operational advantage or quantitative EU effect is established. Robustness to sensor noise, disturbances, navigation errors, communication limitations, actuator saturation and onboard resource constraints remains to be tested under mission-representative conditions.",
+        "research_question": "Under representative sensing, communication and actuator constraints, how does this fixed-time formation controller compare with established European guidance and control approaches on convergence time, stability margins, energy use and safety?"
+      },
+      "eu_perspective": {
+        "relevance": "plausible",
+        "implications": "A concrete EU-facing R&I channel is comparative research and qualification of autonomous formation-control software by EU-based space-system developers and research teams. ESA's Proba-3 mission reported successful precision formation flying in May 2025 and identifies contributions from industrial and research teams in Spain and Belgium. That mission provides independently documented context for European formation-control competence and a potential benchmark for subsequent control-method research, including distributed Earth-observation and scientific instruments. If independently validated, the alternative algorithm could expand technical options for European teams designing future multi-satellite missions.",
+        "evidence_limits": "The publication's finding is a modeled control-method contribution and does not establish an EU-specific empirical result. ESA's report is a primary account of a different mission and does not validate this controller or indicate its adoption. ESA is not itself an EU institution; the relevance described here is an analyst interpretation about potential EU-based research and industrial capability, not a documented EU outcome, partnership, policy effect or dependency reduction."
+      },
+      "focus_scope_id": "critical-technologies-regional-priorities-2026-v1",
+      "focus_priority_track": "critical_technology",
+      "focus_quality_revision": "eu-centred-plus-global-technology-v8",
+      "title": "A novel fixed-time smooth synchronization controller for stabilizing chaotic spacecraft formation",
+      "date": "2025-04",
+      "source": "Alexandria Engineering Journal",
+      "focus_region": "Global / unspecified",
+      "focus_group": "Global",
+      "focus_issue": "Critical technology: Space and propulsion technologies",
+      "url": "https://doi.org/10.1016/j.aej.2024.12.076",
+      "doi": "10.1016/j.aej.2024.12.076",
+      "verified_at": "2026-12-23T08:56:38.316098+00:00",
+      "verified_package_id": "rfds-c4b687b2477f4a59cd"
     }
   ]
 }
