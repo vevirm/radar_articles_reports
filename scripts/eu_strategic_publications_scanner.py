@@ -33,6 +33,9 @@ CANDIDATES_PATH = ROOT / "INBOX/DISCOVERED/CANDIDATES.json"
 DISCOVERY_LOG = ROOT / "INBOX/DISCOVERY_LOG.csv"
 MANIFEST_PATH = ROOT / "INBOX/SELECTED_FOR_DEEP_SCAN/DEEP_SCAN_MANIFEST.json"
 RESULTS_PATH = ROOT / "INBOX/RESULTS/DEEP_SCAN_RESULTS.json"
+RESULTS_TEMPLATE_PATH = ROOT / "INBOX/RESULTS/DEEP_SCAN_RESULTS_TEMPLATE.json"
+RESULTS_INBOX_DIR = ROOT / "INBOX/RESULTS/INCOMING"
+RESULTS_ARCHIVE_DIR = ROOT / "ARCHIVE/DEEP_SCAN_RESULTS"
 ARCHIVE_DIR = ROOT / "ARCHIVE/DEEP_SCAN_BATCHES"
 QUEUE_MD = ROOT / "INBOX/SELECTED_FOR_DEEP_SCAN/NEXT_BATCH.md"
 
@@ -783,6 +786,186 @@ def discover(
             f"below the {min_runtime_seconds/60:.0f}-minute target; no artificial idle time was added."
         )
 
+def atomic_write_json(path: Path, payload: Any) -> None:
+    """Write JSON without leaving a partially written authoritative file."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def make_results_template(manifest: dict[str, Any]) -> dict[str, Any]:
+    """Create a strict, one-record-per-candidate manual review template."""
+    results = []
+    for job in manifest.get("jobs", []):
+        results.append({
+            "candidate_id": job.get("candidate_id", ""),
+            "status": "not_started",
+            "decision": "",
+            "decision_reason": "",
+            "source_verification": {
+                "identity_verified": False,
+                "title_verified": False,
+                "publisher_verified": False,
+                "publication_date_verified": False,
+                "identifier_verified": False,
+                "official_source_url": job.get("official_landing_url", ""),
+                "full_text_access": "unavailable",
+                "edition_or_version": "",
+            },
+            "analysis": {
+                "executive_summary": "",
+                "scope_fit": "",
+                "similarity_to_seeds": "",
+                "strategic_relevance": "",
+                "methodology": "",
+                "main_findings": [],
+                "limitations": "",
+                "implications_for_eu": "",
+                "confidence": "low",
+            },
+            "review_notes": "",
+        })
+    return {
+        "schema_version": 1,
+        "scanner_id": manifest.get("scanner_id", "eu-strategic-publications-scanner"),
+        "scope_id": manifest.get("scope_id", "eu-strategic-foresight-global-influence-ri-capability"),
+        "run_id": manifest.get("run_id", ""),
+        "submitted_at": "",
+        "reviewer": "",
+        "results": results,
+    }
+
+
+def _nonempty_text(value: Any, label: str) -> str:
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError(f"{label} must be a non-empty string.")
+    return value.strip()
+
+
+def _is_http_url(value: str) -> bool:
+    from urllib.parse import urlparse
+    parsed = urlparse(value)
+    return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+
+
+def validate_results_payload(payload: Any, manifest: dict[str, Any], candidates_doc: dict[str, Any], ledger: dict[str, Any]) -> list[dict[str, Any]]:
+    """Validate the complete submission before changing any repository data."""
+    if not isinstance(payload, dict):
+        raise ValueError("The submitted JSON root must be an object.")
+    if payload.get("schema_version") != 1:
+        raise ValueError("Unsupported or missing schema_version; expected 1.")
+    if payload.get("scanner_id") != manifest.get("scanner_id"):
+        raise ValueError("scanner_id does not match the active Deep Scan manifest.")
+    if payload.get("scope_id") != manifest.get("scope_id"):
+        raise ValueError("scope_id does not match the active Deep Scan manifest.")
+    run_id = _nonempty_text(payload.get("run_id"), "run_id")
+    if run_id != manifest.get("run_id"):
+        raise ValueError(f"run_id mismatch: submission is {run_id}, active batch is {manifest.get('run_id')}.")
+
+    jobs = manifest.get("jobs", [])
+    expected_ids = [str(job.get("candidate_id", "")) for job in jobs]
+    if not expected_ids or any(not item for item in expected_ids):
+        raise ValueError("The active manifest has no valid candidate IDs.")
+    if len(expected_ids) != len(set(expected_ids)):
+        raise ValueError("The active manifest contains duplicate candidate IDs.")
+
+    submitted = payload.get("results")
+    if not isinstance(submitted, list):
+        raise ValueError("results must be a JSON array.")
+    by_id: dict[str, dict[str, Any]] = {}
+    for item in submitted:
+        if not isinstance(item, dict):
+            raise ValueError("Every results entry must be an object.")
+        candidate_id = _nonempty_text(item.get("candidate_id"), "results[].candidate_id")
+        if candidate_id in by_id:
+            raise ValueError(f"Duplicate result for candidate {candidate_id}.")
+        by_id[candidate_id] = item
+
+    missing = sorted(set(expected_ids) - set(by_id))
+    unexpected = sorted(set(by_id) - set(expected_ids))
+    if missing or unexpected:
+        details = []
+        if missing:
+            details.append("missing candidate IDs: " + ", ".join(missing[:10]))
+        if unexpected:
+            details.append("IDs not in active batch: " + ", ".join(unexpected[:10]))
+        raise ValueError("Submission must contain exactly one result for every active batch item (" + "; ".join(details) + ").")
+
+    candidate_ids = {str(c.get("candidate_id", "")) for c in candidates_doc.get("candidates", [])}
+    absent_candidates = sorted(set(expected_ids) - candidate_ids)
+    if absent_candidates:
+        raise ValueError("Candidate records missing from CANDIDATES.json: " + ", ".join(absent_candidates[:10]))
+
+    existing_results = ledger.get("results", [])
+    if not isinstance(existing_results, list):
+        raise ValueError("The existing results ledger is malformed: results must be an array.")
+    already_done = {str(x.get("candidate_id")) for x in existing_results if isinstance(x, dict) and x.get("candidate_id")}
+    duplicates = sorted(set(expected_ids) & already_done)
+    if duplicates:
+        raise ValueError("These candidates already have imported results; refusing to overwrite the audit trail: " + ", ".join(duplicates[:10]))
+
+    valid_access = {"full_text", "abstract_only", "metadata_only", "unavailable"}
+    valid_decisions = {"KEEP", "REVIEW", "DROP"}
+    valid_confidence = {"high", "medium", "low"}
+    for candidate_id in expected_ids:
+        item = by_id[candidate_id]
+        if item.get("status") != "completed":
+            raise ValueError(f"{candidate_id}: status must be 'completed'. For inaccessible sources, complete the assessment as REVIEW and explain the limitation.")
+        decision = item.get("decision")
+        if decision not in valid_decisions:
+            raise ValueError(f"{candidate_id}: decision must be KEEP, REVIEW or DROP.")
+        reason = _nonempty_text(item.get("decision_reason"), f"{candidate_id}.decision_reason")
+        if decision in {"REVIEW", "DROP"} and not reason:
+            raise ValueError(f"{candidate_id}: REVIEW and DROP require a specific decision_reason.")
+
+        source = item.get("source_verification")
+        if not isinstance(source, dict):
+            raise ValueError(f"{candidate_id}: source_verification must be an object.")
+        for field in ("identity_verified", "title_verified", "publisher_verified", "publication_date_verified", "identifier_verified"):
+            if not isinstance(source.get(field), bool):
+                raise ValueError(f"{candidate_id}: source_verification.{field} must be true or false.")
+        access = source.get("full_text_access")
+        if access not in valid_access:
+            raise ValueError(f"{candidate_id}: full_text_access must be one of {', '.join(sorted(valid_access))}.")
+        official_url = source.get("official_source_url")
+        if not isinstance(official_url, str) or not official_url.strip():
+            job = next(j for j in jobs if j.get("candidate_id") == candidate_id)
+            official_url = job.get("official_landing_url") or job.get("full_text_url") or ""
+            source["official_source_url"] = official_url
+        if not _is_http_url(str(official_url)):
+            raise ValueError(f"{candidate_id}: official_source_url must be a valid HTTP(S) URL (use the candidate's official record if the full text is unavailable).")
+
+        analysis = item.get("analysis")
+        if not isinstance(analysis, dict):
+            raise ValueError(f"{candidate_id}: analysis must be an object.")
+        for field in ("executive_summary", "scope_fit", "similarity_to_seeds", "strategic_relevance", "methodology", "limitations", "implications_for_eu"):
+            _nonempty_text(analysis.get(field), f"{candidate_id}.analysis.{field}")
+        if analysis.get("confidence") not in valid_confidence:
+            raise ValueError(f"{candidate_id}: analysis.confidence must be high, medium or low.")
+        findings = analysis.get("main_findings")
+        if not isinstance(findings, list):
+            raise ValueError(f"{candidate_id}: analysis.main_findings must be an array.")
+        if access == "full_text" and not findings:
+            raise ValueError(f"{candidate_id}: at least one evidence-based main finding is required when full text was accessed.")
+        for index, finding in enumerate(findings, 1):
+            if not isinstance(finding, dict):
+                raise ValueError(f"{candidate_id}: main_findings item {index} must be an object.")
+            for field in ("finding", "evidence", "page_or_section"):
+                _nonempty_text(finding.get(field), f"{candidate_id}.analysis.main_findings[{index}].{field}")
+
+        if decision == "KEEP":
+            required_identity = all(source.get(field) is True for field in ("identity_verified", "title_verified", "publisher_verified", "publication_date_verified"))
+            if not required_identity or access != "full_text" or not findings:
+                raise ValueError(f"{candidate_id}: KEEP requires verified identity/title/publisher/date, full-text access and at least one page/section-supported finding.")
+
+        # Normalise the source record after validation; this is also what is stored in the ledger.
+        item["decision_reason"] = reason
+        item["source_verification"] = source
+
+    return [by_id[candidate_id] for candidate_id in expected_ids]
+
+
 def completed_ids() -> set[str]:
     doc = read_json(RESULTS_PATH, {"results": []})
     ids = set()
@@ -791,6 +974,120 @@ def completed_ids() -> set[str]:
             ids.add(item["candidate_id"])
     return ids
 
+
+def import_deep_scan_results() -> None:
+    """Import one completed batch submission, update candidates and archive the upload."""
+    pending_files = sorted(RESULTS_INBOX_DIR.glob("*.json")) if RESULTS_INBOX_DIR.exists() else []
+    if len(pending_files) != 1:
+        if not pending_files:
+            raise SystemExit(f"No results JSON found. Upload one completed file to {RESULTS_INBOX_DIR.as_posix()}/.")
+        raise SystemExit(f"Found {len(pending_files)} incoming JSON files. Import one active batch at a time; leave only one file in {RESULTS_INBOX_DIR.as_posix()}/.")
+
+    incoming_path = pending_files[0]
+    try:
+        payload = json.loads(incoming_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Cannot read incoming results JSON {incoming_path.name}: {exc}") from exc
+
+    manifest = read_json(MANIFEST_PATH, None)
+    if not isinstance(manifest, dict) or not manifest.get("jobs"):
+        raise SystemExit("No active Deep Scan manifest found. Prepare a batch before importing results.")
+    candidates_doc = read_json(CANDIDATES_PATH, None)
+    if not isinstance(candidates_doc, dict) or not isinstance(candidates_doc.get("candidates"), list):
+        raise SystemExit("CANDIDATES.json is missing or malformed.")
+    if RESULTS_PATH.exists():
+        try:
+            ledger = json.loads(RESULTS_PATH.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise SystemExit(f"The existing results ledger cannot be read; refusing to overwrite it: {exc}") from exc
+    else:
+        ledger = {
+            "schema_version": 1,
+            "scanner_id": manifest.get("scanner_id"),
+            "scope_id": manifest.get("scope_id"),
+            "results": [],
+            "batches": [],
+        }
+    if not isinstance(ledger, dict):
+        raise SystemExit("The existing results ledger is malformed; refusing to overwrite it.")
+    # Migrate the original minimal {"results": [...]} ledger format in place,
+    # while refusing any explicit scanner/scope mismatch.
+    if ledger.get("scanner_id") not in (None, manifest.get("scanner_id")) or ledger.get("scope_id") not in (None, manifest.get("scope_id")):
+        raise SystemExit("The existing results ledger belongs to a different scanner/scope; refusing to overwrite it.")
+    if not isinstance(ledger.get("results", []), list) or not isinstance(ledger.get("batches", []), list):
+        raise SystemExit("The existing results ledger has malformed results/batches arrays; refusing to overwrite it.")
+    ledger.setdefault("scanner_id", manifest.get("scanner_id"))
+    ledger.setdefault("scope_id", manifest.get("scope_id"))
+
+    try:
+        validated_results = validate_results_payload(payload, manifest, candidates_doc, ledger)
+    except ValueError as exc:
+        raise SystemExit(f"Deep Scan results validation failed: {exc}") from exc
+
+    imported_at = now_iso()
+    run_id = str(manifest["run_id"])
+    reviewer = str(payload.get("reviewer", "")).strip()
+    submitted_at = str(payload.get("submitted_at", "")).strip()
+    candidate_by_id = {str(c.get("candidate_id")): c for c in candidates_doc["candidates"]}
+    imported_records = []
+    for item in validated_results:
+        record = dict(item)
+        record.update({
+            "run_id": run_id,
+            "reviewer": reviewer,
+            "submitted_at": submitted_at,
+            "imported_at": imported_at,
+        })
+        imported_records.append(record)
+        candidate = candidate_by_id[str(item["candidate_id"])]
+        candidate["deep_scan_status"] = "completed"
+        candidate["deep_scan_batch"] = run_id
+        candidate["deep_scan_decision"] = item["decision"]
+        candidate["deep_scan_decision_reason"] = item["decision_reason"]
+        candidate["deep_scan_completed_at"] = imported_at
+        candidate["deep_scan_access_status"] = item["source_verification"]["full_text_access"]
+        candidate["deep_scan_source_url"] = item["source_verification"]["official_source_url"]
+        candidate["deep_scan_summary"] = item["analysis"]["executive_summary"]
+        candidate["deep_scan_confidence"] = item["analysis"]["confidence"]
+
+    ledger.setdefault("schema_version", 1)
+    ledger.setdefault("results", [])
+    ledger.setdefault("batches", [])
+    ledger["results"].extend(imported_records)
+    ledger["batches"].append({
+        "run_id": run_id,
+        "imported_at": imported_at,
+        "submitted_at": submitted_at,
+        "reviewer": reviewer,
+        "source_file": incoming_path.name,
+        "result_count": len(imported_records),
+    })
+
+    for job in manifest.get("jobs", []):
+        result = next(item for item in validated_results if item["candidate_id"] == job["candidate_id"])
+        job["deep_scan_status"] = "completed"
+        job["deep_scan_decision"] = result["decision"]
+    manifest["results_imported_at"] = imported_at
+    manifest["results_import_file"] = incoming_path.name
+
+    RESULTS_ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    safe_run_id = re.sub(r"[^A-Za-z0-9._-]+", "_", run_id)
+    archived_upload = RESULTS_ARCHIVE_DIR / f"DEEP_SCAN_RESULTS_{safe_run_id}.json"
+    if archived_upload.exists():
+        raise SystemExit(f"An archived results submission already exists for {run_id}; refusing to overwrite it.")
+
+    # Validate everything first, then write authoritative records and move the original submission.
+    atomic_write_json(CANDIDATES_PATH, candidates_doc)
+    atomic_write_json(RESULTS_PATH, ledger)
+    atomic_write_json(MANIFEST_PATH, manifest)
+    shutil.move(str(incoming_path), str(archived_upload))
+
+    decisions = {decision: sum(1 for item in validated_results if item["decision"] == decision) for decision in ("KEEP", "REVIEW", "DROP")}
+    print(f"Imported {len(imported_records)} completed Deep Scan results for {run_id}.")
+    print(f"Decisions: KEEP {decisions['KEEP']}, REVIEW {decisions['REVIEW']}, DROP {decisions['DROP']}.")
+    print(f"Updated {CANDIDATES_PATH.as_posix()} and {RESULTS_PATH.as_posix()}.")
+    print(f"Archived the submitted JSON at {archived_upload.as_posix()}.")
+    print("The active batch is complete; prepare the next batch when ready.")
 
 def archive_previous_batch() -> set[str]:
     """Archive the previous manifest only after every item has a result record."""
@@ -868,7 +1165,7 @@ def prepare_deep_scan(batch_size: int) -> None:
     # Persist updated candidate status/ranks.
     CANDIDATES_PATH.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     MANIFEST_PATH.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST_PATH.write_text(json.dumps({
+    manifest = {
         "scanner_id": "eu-strategic-publications-scanner",
         "scope_id": "eu-strategic-foresight-global-influence-ri-capability",
         "run_id": run_id,
@@ -876,7 +1173,9 @@ def prepare_deep_scan(batch_size: int) -> None:
         "batch_size_requested": batch_size,
         "jobs": jobs,
         "_guidance": "Metadata-ranked queue only. Verify each official record and read the original full text during manual Deep Scan.",
-    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    }
+    atomic_write_json(MANIFEST_PATH, manifest)
+    atomic_write_json(RESULTS_TEMPLATE_PATH, make_results_template(manifest))
     QUEUE_MD.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
     print(f"Prepared {len(jobs)} high-priority candidates for manual Deep Scan ({run_id}).")
     print("The next batch will exclude these IDs after results are recorded in INBOX/RESULTS/DEEP_SCAN_RESULTS.json.")
@@ -893,6 +1192,7 @@ def main() -> None:
     d.add_argument("--request-interval-seconds", type=float, default=DEFAULT_REQUEST_INTERVAL_SECONDS)
     p = sub.add_parser("prepare-deep-scan", help="Prepare the next manual Deep Scan batch")
     p.add_argument("--batch-size", type=int, default=30)
+    sub.add_parser("import-deep-scan-results", help="Validate and import one completed manual Deep Scan batch")
     args = parser.parse_args()
     if args.command == "discover":
         if args.min_runtime_seconds < 0 or args.max_runtime_seconds <= 0 or args.min_runtime_seconds > args.max_runtime_seconds:
@@ -903,8 +1203,10 @@ def main() -> None:
             parser.error("max-pages-per-query must be between 1 and 20")
         discover(args.min_runtime_seconds, args.max_runtime_seconds, args.page_size,
                  args.max_pages_per_query, args.request_interval_seconds)
-    else:
+    elif args.command == "prepare-deep-scan":
         prepare_deep_scan(args.batch_size)
+    else:
+        import_deep_scan_results()
 
 
 if __name__ == "__main__":
