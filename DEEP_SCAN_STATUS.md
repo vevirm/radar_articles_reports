@@ -16,7 +16,7 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261223T180244Z-a8fc7d40b316`
+- Current package: `worker-a-20261223T181918Z-a8fc7d40b316`
 - Assigned unresolved records: **3**
   1. `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5` — Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals — recovery attempt 3/3
   2. `historical:id:0329ee3943ef57dc` — Anticipating and Managing Change in Large Organization Strategic Environment: Using Foresight and Organizational Policy to Enable Futures Literate Decision-Making — recovery attempt 2/3
