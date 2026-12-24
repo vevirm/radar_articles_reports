@@ -2,6 +2,8 @@ import importlib.util
 import json
 import tempfile
 import unittest
+import zipfile
+import shutil
 from pathlib import Path
 from unittest import mock
 
@@ -49,14 +51,13 @@ class DeepScanImportTests(unittest.TestCase):
             SCANNER,
             ROOT=self.root,
             CANDIDATES_PATH=self.candidates_path,
-            MANIFEST_PATH=self.manifest_path,
             RESULTS_PATH=self.results_path,
-            RESULTS_TEMPLATE_PATH=self.template_path,
             RESULTS_INBOX_DIR=self.inbox_dir,
             RESULTS_ARCHIVE_DIR=self.results_archive,
-            ARCHIVE_DIR=self.archive_dir,
-            QUEUE_MD=self.queue_path,
         )
+        source = Path(__file__).resolve().parents[1] / "EU_Strategic_Publications_Scanner"
+        shutil.copytree(source / "CONFIG", self.root / "CONFIG")
+        shutil.copy(source / "DEEP_SCAN_INSTRUCTIONS.md", self.root)
         self.patches.start()
         self.addCleanup(self.patches.stop)
 
@@ -125,80 +126,51 @@ class DeepScanImportTests(unittest.TestCase):
         self.assertFalse(self.results_path.exists())
         self.assertEqual(list(self.inbox_dir.glob("*.json")), [])
 
-    def test_import_updates_candidates_ledger_manifest_and_archives_original(self):
-        submitted = self._submit(self._payload())
-        SCANNER.import_deep_scan_results()
-
-        candidates = json.loads(self.candidates_path.read_text(encoding="utf-8"))
-        by_id = {item["candidate_id"]: item for item in candidates["candidates"]}
-        self.assertEqual(by_id["EU-PUB-001"]["deep_scan_status"], "completed")
-        self.assertEqual(by_id["EU-PUB-001"]["deep_scan_decision"], "KEEP")
-        self.assertEqual(by_id["EU-PUB-002"]["deep_scan_decision"], "REVIEW")
-        self.assertEqual(by_id["EU-PUB-002"]["deep_scan_access_status"], "unavailable")
-
-        ledger = json.loads(self.results_path.read_text(encoding="utf-8"))
-        self.assertEqual(len(ledger["results"]), 2)
-        self.assertEqual(len(ledger["batches"]), 1)
-        manifest = json.loads(self.manifest_path.read_text(encoding="utf-8"))
-        self.assertTrue(all(job["deep_scan_status"] == "completed" for job in manifest["jobs"]))
-        self.assertFalse(submitted.exists())
-        archived = list(self.results_archive.glob("DEEP_SCAN_RESULTS_*.json"))
-        self.assertEqual(len(archived), 1)
-        self.assertEqual(SCANNER.completed_ids(), {"EU-PUB-001", "EU-PUB-002"})
-
-    def test_unfilled_template_is_rejected_without_mutating_repository(self):
-        template = SCANNER.make_results_template(self.manifest)
-        self._submit(template)
-        with self.assertRaises(SystemExit) as caught:
-            SCANNER.import_deep_scan_results()
-        self.assertIn("status must be 'completed'", str(caught.exception))
-        candidates = json.loads(self.candidates_path.read_text(encoding="utf-8"))
-        self.assertNotIn("deep_scan_status", candidates["candidates"][0])
-        self.assertFalse(self.results_path.exists())
-
-    def test_missing_or_extra_candidate_ids_are_rejected(self):
+    def test_partial_import_and_next_package(self):
         payload = self._payload()
         payload["results"].pop()
-        self._submit(payload)
-        with self.assertRaises(SystemExit) as caught:
-            SCANNER.import_deep_scan_results()
-        self.assertIn("exactly one result for every active batch item", str(caught.exception))
+        submitted = self._submit(payload)
+        before = self.manifest_path.read_bytes()
+        SCANNER.import_deep_scan_results()
+        self.assertFalse(submitted.exists())
+        self.assertEqual(self.manifest_path.read_bytes(), before)
+        ledger = SCANNER.load_ledger()
+        self.assertEqual(SCANNER.completed_ids(ledger), {"EU-PUB-001"})
+        doc = json.loads(self.candidates_path.read_text())
+        self.assertEqual(doc["candidates"][0]["deep_scan_decision"], "KEEP")
+        for c in doc["candidates"]:
+            c["priority_score"] = 25
+        self.candidates_path.write_text(json.dumps(doc))
+        out = self.root / "package.zip"
+        snapshot = self.candidates_path.read_bytes()
+        SCANNER.prepare_deep_scan(50, out)
+        self.assertEqual(self.candidates_path.read_bytes(), snapshot)
+        with zipfile.ZipFile(out) as z:
+            template = json.loads(z.read("RESULTS_TEMPLATE.json"))
+            self.assertEqual([r["candidate_id"] for r in template["results"]], ["EU-PUB-002"])
+            self.assertIn("INSTRUCTIONS.md", z.namelist())
 
-    def test_keep_without_full_text_and_page_supported_finding_is_rejected(self):
+    def test_zip_and_repeat_import(self):
         payload = self._payload()
-        payload["results"][0]["source_verification"]["full_text_access"] = "metadata_only"
-        payload["results"][0]["analysis"]["main_findings"] = []
-        self._submit(payload)
-        with self.assertRaises(SystemExit) as caught:
+        for _ in range(2):
+            with zipfile.ZipFile(self.inbox_dir / "return.zip", "w") as z:
+                z.writestr("results.json", json.dumps(payload))
             SCANNER.import_deep_scan_results()
-        self.assertIn("KEEP requires verified identity/title/publisher", str(caught.exception))
+        self.assertEqual(len(SCANNER.load_ledger()["results"]), 2)
 
-    def test_wrong_run_id_is_rejected(self):
-        payload = self._payload()
-        payload["run_id"] = "EU-DEEP-WRONG"
-        self._submit(payload)
-        with self.assertRaises(SystemExit) as caught:
-            SCANNER.import_deep_scan_results()
-        self.assertIn("run_id mismatch", str(caught.exception))
-
-    def test_prepare_creates_matching_results_template(self):
-        self.manifest_path.unlink()
-        candidates = json.loads(self.candidates_path.read_text(encoding="utf-8"))
-        for item in candidates["candidates"]:
-            item["priority_score"] = 25
-            item["priority_reasons"] = ["substantive scope match"]
-        self.candidates_path.write_text(json.dumps(candidates), encoding="utf-8")
-
-        SCANNER.prepare_deep_scan(2)
-
-        manifest = json.loads(self.manifest_path.read_text(encoding="utf-8"))
-        template = json.loads(self.template_path.read_text(encoding="utf-8"))
-        self.assertEqual(template["run_id"], manifest["run_id"])
-        self.assertEqual(
-            [item["candidate_id"] for item in template["results"]],
-            [job["candidate_id"] for job in manifest["jobs"]],
-        )
-        self.assertTrue(all(item["status"] == "not_started" for item in template["results"]))
+    def test_reject_invalid_submissions(self):
+        for kind in ("unfilled", "foreign", "unknown", "duplicate", "no_full_text"):
+            with self.subTest(kind=kind):
+                payload = self._payload()
+                if kind == "unfilled": payload["results"][0]["status"] = "not_started"
+                if kind == "foreign": payload["scanner_id"] = "normal"
+                if kind == "unknown": payload["results"][0]["candidate_id"] = "UNKNOWN"
+                if kind == "duplicate": payload["results"].append(payload["results"][0])
+                if kind == "no_full_text": payload["results"][0]["source_verification"]["full_text_access"] = "metadata_only"
+                path = self._submit(payload)
+                with self.assertRaises(ValueError): SCANNER.import_deep_scan_results()
+                self.assertFalse(self.results_path.exists())
+                path.unlink()
 
 
 if __name__ == "__main__":
