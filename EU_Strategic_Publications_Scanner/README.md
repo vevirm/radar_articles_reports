@@ -1,15 +1,9 @@
 # EU Strategic Publications Scanner
+Standalone discovery, prioritisation and manual full-text Deep Scan.
 
-Standalone discovery, prioritisation and manually verified full-text Deep Scan system.
+1. In Actions run **EU Strategic Publications — Prepare Manual Deep Scan Batch** (default 50).
+2. Download its artifact and give the enclosed ZIP to a browsing-capable LLM. Ask it to follow INSTRUCTIONS.md and return import-ready results.
+3. Upload the returned JSON or ZIP to `INBOX/RESULTS/INCOMING/` and commit. Import runs automatically.
+4. Request another package whenever needed. Imported results are excluded from selection. Partial results are supported.
 
-## End-to-end flow
-1. Run `EU Strategic Publications — Prepare Manual Deep Scan Batch` from GitHub Actions.
-2. Download the ZIP artifact and review every candidate against its original publication.
-3. Complete `DEEP_SCAN_RESULTS_TEMPLATE.json` for every candidate.
-4. Commit the completed JSON to `EU_Strategic_Publications_Scanner/INBOX/RESULTS/INCOMING/`.
-5. The `EU Strategic Publications — Import Manual Deep Scan Results` workflow validates the submission, updates candidate statuses, appends the permanent ledger and archives the uploaded file.
-6. Prepare the next batch after the current batch is complete.
-
-See `INSTRUCTIONS.md` for the required evidence standard, result fields and exact upload procedure.
-
-The system does not claim that a batch preparation run has read the source publications. Full-text analysis remains a manual evidence-review step; import and state management are automated.
+Permanent results: `INBOX/RESULTS/DEEP_SCAN_RESULTS.json`. No shared scanner state or active batch. See INSTRUCTIONS.md.
