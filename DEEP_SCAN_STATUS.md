@@ -6,27 +6,21 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4828** (Main **2751** + Historical **2077**)
-- Automatic queue still needing V2 verification: **67** (Main **24** + Historical **43**)
-- Currently assigned to workers: **67** (Main **24** + Historical **43**)
+- Authoritative V2 verified: **4855** (Main **2773** + Historical **2082**)
+- Automatic queue still needing V2 verification: **38** (Main **1** + Historical **37**)
+- Currently assigned to workers: **38** (Main **1** + Historical **37**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **60**
+- Hands-on verification needed: **62**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261225T092219Z-b0ecea137d88`
-- Assigned unresolved records: **32**
-  1. `link:https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCTk54eHRRRDcwUlVuazk0UGRDYS1tNFhib1dJU2RKUWd1V0lnMURDRllRYklONkxoWDlvRjJTQWRjei1QbXNOMWJYTlUwbjBsUWFZdTF3TURBNlhQSnFZ?oc=5` — European research funding under threat as ‘runner up’ schemes face budget cuts
-  2. `link:https://doi.org/10.1177/21522715261518441` — Enhancement of European Defense and Security Capabilities by Agentic Artificial Intelligence and Emotionally Based Strategic Communications
-  3. `link:https://op.europa.eu/en/publication-detail/-/publication/efdd2dcd-fe7e-11f1-b38b-01aa75ed71a1/language-en` — Pathfinder portfolio “Alternative approaches to Quantum Information Processing, Communication, and Sensing (AQIPCS)” : quantum technology information processing scientific cooperation innovation research programme EU research policy scientific progress standardisation intellectual property
-  4. `link:https://www.helmholtz.de/en/research/research-infrastructures/` — Research Infrastructures
-  5. `link:https://doi.org/10.1093/jeclap/lpag064` — Revised technology transfer rules and data licensing
-  6. `link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5` — Europe bets on factory know-how in AI robot race against US, China
-  7. `link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5` — Finland shoots down unmanned object flying in its airspace
-  8. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5` — Finland Shoots Down Suspect Drone or Missile in Its Airspace
-  - … plus 24 more in the package manifest
+- Current package: `worker-a-20261225T100541Z-e1105a7a0194`
+- Assigned unresolved records: **3**
+  1. `link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5` — Finland shoots down unmanned object flying in its airspace — recovery attempt 2/3
+  2. `historical:id:0329ee3943ef57dc` — Anticipating and Managing Change in Large Organization Strategic Environment: Using Foresight and Organizational Policy to Enable Futures Literate Decision-Making — recovery attempt 3/3
+  3. `historical:id:ff64fb2ebb1c4c4a` — Biotechnology Governance and Risk Regulation in the European Union — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
@@ -109,3 +103,5 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://doi.org/10.1016/j.tifs.2026.106290` — **HONEY TRACEABILITY IN THE EUROPEAN UNION: BRIDGING TECHNOLOGICAL CAPABILITY, LEGAL ENFORCEABILITY, AND INSTITUTIONAL IMPLEMENTATION IN DOMESTIC AND IMPORTED SUPPLY CHAINS** — attempts: 3/3 — Trends in Food Science & Technology — 2026-12-01 — The DOI and bibliographic identity are corroborated, but no abstract or article text is available from the publisher or trusted repositories; relevance cannot be assessed from title alone. — https://doi.org/10.1016/j.tifs.2026.106290
 - `link:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5` — **Tax incentives for SMEs to promote innovation and R&D in the EU** — attempts: 3/3 — European Parliament — 2026-12-07T13:08Z — The 7 December 2026 European Parliament briefing is identifiable by title and document number PE 789.734, but the matching briefing text could not be recovered after the hard-final search. A distinct 2025 EP study was not substituted for it. — https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmFxOTd6c1ZNUWJ6blRMX01vS0lSZHplNU91RVVydE1fTER1VEdGUTNBcVNZU0Y2WVVmSGV2V1lwNjRIZ2F5MnV2Uk9ySVEtSGI1QjVHZExkZDl0OUktTmZ6ZmJqY1pxNERRZWZuMDNCSERucHZhRTR3VzZETEdDTm1kdnZmeHEyQTFSdnZweTVaeWNT?oc=5
 - `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — **New far-right state government could shake up German research - Science | AAAS** — attempts: 3/3 — Science — 2026-12-09T20:40Z — Assigned article identity is established; independent primary sources confirm the underlying event but the assigned article remains insufficiently accessible for source-specific substantive assessment. — https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5
+- `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5` — **Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals** — attempts: 3/3 — Bloomberg — 2026-12-18T13:10Z — Identity confirmed by dated listings and publisher social headline; no lawful substantive matching article obtained. — https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5
+- `historical:id:9217b881f0330342` — **Public Funding of Higher Education, Europe** — attempts: 3/3 — Higher Education — 2018-01-01 — Identity confirmed, but preview definition and opening paragraphs do not establish the entry’s substantive research funding findings. — https://doi.org/10.1007/978-94-017-9553-1_74-1
