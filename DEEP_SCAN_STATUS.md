@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4828** (Main **2751** + Historical **2077**)
-- Automatic queue still needing V2 verification: **38** (Main **1** + Historical **37**)
-- Currently assigned to workers: **38** (Main **1** + Historical **37**)
+- Automatic queue still needing V2 verification: **67** (Main **24** + Historical **43**)
+- Currently assigned to workers: **67** (Main **24** + Historical **43**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **60**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,11 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261223T181918Z-a8fc7d40b316`
-- Assigned unresolved records: **3**
-  1. `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5` — Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals — recovery attempt 3/3
-  2. `historical:id:0329ee3943ef57dc` — Anticipating and Managing Change in Large Organization Strategic Environment: Using Foresight and Organizational Policy to Enable Futures Literate Decision-Making — recovery attempt 2/3
-  3. `historical:id:9217b881f0330342` — Public Funding of Higher Education, Europe — recovery attempt 3/3
+- Current package: `worker-a-20261225T092219Z-b0ecea137d88`
+- Assigned unresolved records: **32**
+  1. `link:https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCTk54eHRRRDcwUlVuazk0UGRDYS1tNFhib1dJU2RKUWd1V0lnMURDRllRYklONkxoWDlvRjJTQWRjei1QbXNOMWJYTlUwbjBsUWFZdTF3TURBNlhQSnFZ?oc=5` — European research funding under threat as ‘runner up’ schemes face budget cuts
+  2. `link:https://doi.org/10.1177/21522715261518441` — Enhancement of European Defense and Security Capabilities by Agentic Artificial Intelligence and Emotionally Based Strategic Communications
+  3. `link:https://op.europa.eu/en/publication-detail/-/publication/efdd2dcd-fe7e-11f1-b38b-01aa75ed71a1/language-en` — Pathfinder portfolio “Alternative approaches to Quantum Information Processing, Communication, and Sensing (AQIPCS)” : quantum technology information processing scientific cooperation innovation research programme EU research policy scientific progress standardisation intellectual property
+  4. `link:https://www.helmholtz.de/en/research/research-infrastructures/` — Research Infrastructures
+  5. `link:https://doi.org/10.1093/jeclap/lpag064` — Revised technology transfer rules and data licensing
+  6. `link:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5` — Europe bets on factory know-how in AI robot race against US, China
+  7. `link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5` — Finland shoots down unmanned object flying in its airspace
+  8. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5` — Finland Shoots Down Suspect Drone or Missile in Its Airspace
+  - … plus 24 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
