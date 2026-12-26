@@ -1,0 +1,1020 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261226T084958Z-b5ce97d931dd",
+  "results": [
+    {
+      "record_key": "link:https://eurodoc.net/publications/financial-conditions-and-cost-living",
+      "source_hash": "795f6aec",
+      "identity_hash": "38a00795dfe6eeec",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://eurodoc.net/publications/financial-conditions-and-cost-living — Eurodoc publication page confirms title, date, report and DOI; read official description."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Exact-title repository search located Zenodo 21352599 and author Madeline Jane Quill’s firsthand description of the report’s data and findings; direct Zenodo PDF open failed."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "issuer_summary",
+            "url": "https://eurodoc.net/publications/financial-conditions-and-cost-living",
+            "title": "Eurodoc Report on Financial Conditions and Cost of Living for Doctoral Candidates",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_description",
+            "url": "https://www.linkedin.com/posts/mj-quill_europe-ecr-phd-activity-7477056570996985856-QGQm",
+            "title": "Madeline Jane Quill: description of the adopted Eurodoc report",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_metadata",
+            "url": "https://zenodo.org/records/21352599",
+            "title": "Eurodoc Report on Financial Conditions and Cost of Living for Doctoral Candidates",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Official description and coordinating author’s account agree on comparative financial conditions and insufficient doctoral pay in many cases. The full report PDF was not accessible; no numerical results were inferred."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 3: completed evidence-led report directly examines doctoral research careers and financial conditions across Europe; Route 2 also supports talent/career structure relevance."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Madeline Jane Quill (creator); Eurodoc working group (contributors)"
+        },
+        "unset": [],
+        "reason": "Official Zenodo creator and contributor metadata identify Quill; Eurodoc is the issuing organisation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Doctoral pay and living costs across Europe",
+      "reader_what": "Eurodoc compares doctoral researchers’ income and essential living expenses, identifying financial pressures across national systems.",
+      "reader_why": "Adequate pay and financial security are conditions for accessible, sustainable research careers.",
+      "reader_more": "Eurodoc examines how doctoral remuneration relates to housing and other living costs. Its coordinator reports drawing on national associations, Eurostat and other sources, and finding inadequate pay in many cases. The accessible evidence does not establish a uniform European shortfall.",
+      "deep_analysis": {
+        "work_kind": "Comparative working-group report",
+        "research_question": "How do doctoral candidates’ financial resources compare with living expenses across Europe?",
+        "main_finding": "Financial pressure varies across national contexts; the coordinating author reports that pay is often inadequate for living costs.",
+        "method_or_basis": "Official report summary and author’s description of national association inputs, Eurostat and external sources.",
+        "qualification": "Full report PDF not accessible; no country-specific thresholds, causal estimates or prevalence figures verified.",
+        "radar_relevance": "Direct evidence on European research-career conditions (A Route 3), with talent-system relevance.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "talent.career_structure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Eurodoc",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-07-13",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "Eurodoc identifies affordability and financial security as problems in doctoral research careers across European countries.",
+          "confidence": "medium",
+          "qualification": "Full report PDF not accessible; no country-specific thresholds, causal estimates or prevalence figures verified."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/09697764261511489",
+      "source_hash": "5eb85085",
+      "identity_hash": "d2dda7a6d56f2380",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1177/09697764261511489 — DOI landing page unavailable to browser search; journal issue listing independently identifies the published article."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title plus authors located Sage journal listing and matching DOI abstract (CiteDrive), and Zenodo 22123128 working-paper version."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Compared same four authors, 269 regions, 1996–2020, patent/trademark outcomes and spatial-panel findings with supplied OpenAlex PDF excerpt; working-paper title differs but substantive identity matches."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_listing",
+            "url": "https://journals.sagepub.com/toc/EUR/0/0",
+            "title": "The role of extra-regional related capabilities in green innovation: Comparing technological invention and market activity",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_version",
+            "url": "https://zenodo.org/records/22123128",
+            "title": "From Invention to Commercialisation: The Role of Related Capabilities in Regional Green Innovation and Their Spatial Spillover Effects",
+            "evidence_used": true
+          },
+          {
+            "kind": "package_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W7204565100.pdf",
+            "title": "From Invention to Commercialisation: The Role of Related Capabilities in Regional Green Innovation and Their Spatial Spillover Effects",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Verified publication identity against journal issue listing, DOI abstract and same-author repository version; read package pages 1–6 and 40–41, including robustness evidence. Did not access final published full text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Route 2: empirical Europe-wide regional innovation evidence directly compares technological and market capabilities, including different geographic spillover patterns; Route 3 also applies."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Jianhua Zhang; Milad Abbasiharofteh; Dimitris Ballas; Xiaolong Liu"
+        },
+        "unset": [],
+        "reason": "Repository version names the first author Jianhua Zhang; author list and DOI abstract align."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Regional capabilities and green innovation in Europe",
+      "reader_what": "Related local capabilities correlate with both invention and commercial activity; neighbouring capabilities show more consistent associations with invention.",
+      "reader_why": "Innovation policy should distinguish technological knowledge spillovers from the more locally embedded capabilities needed for market activity.",
+      "reader_more": "The study analyses green patent applications and registered green trademarks in 269 European NUTS-2 regions from 1996 to 2020. Spatial panel estimates show positive local associations in both domains. Cross-regional effects are more robust for technological invention; trademark associations are weaker and sensitive to specification.",
+      "deep_analysis": {
+        "work_kind": "Empirical regional innovation study",
+        "research_question": "How do local and extra-regional related capabilities differ in their association with green technological invention and market activity?",
+        "main_finding": "Positive local associations in both domains; more robust extra-regional technological spillovers than commercialisation spillovers.",
+        "method_or_basis": "Spatial panel models of patents and trademarks, alternative distance specifications and robustness checks.",
+        "qualification": "Associational models and proxy indicators, not causal estimates; the repository preprint differs in title from the published article.",
+        "radar_relevance": "European regional capability and innovation-system evidence, distinguishing invention and commercialisation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.regional_capacity",
+          "secondary_objects": [
+            "innovation.green_technology"
+          ],
+          "actor": {
+            "name": "Zhang and co-authors",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-23",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "Related regional capabilities correlate with green innovation, but cross-regional associations are more robust for technological invention than market activity.",
+          "confidence": "high",
+          "qualification": "Associational models and proxy indicators, not causal estimates; the repository preprint differs in title from the published article."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://eurodoc.net/publications/msca-research-talent",
+      "source_hash": "5dd741a8",
+      "identity_hash": "1bf14cae249095d0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://eurodoc.net/publications/msca-research-talent — Eurodoc confirms statement, date and repository DOI."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Science Europe signatory page links three-page joint statement PDF; inspected actual document and its proposals."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "issuer_statement",
+            "url": "https://eurodoc.net/publications/msca-research-talent",
+            "title": "MSCA: Research Talent is Europe's Strategic Advantage",
+            "evidence_used": true
+          },
+          {
+            "kind": "co_signatory_full_text",
+            "url": "https://www.scienceeurope.org/media/310exdui/msca-statement-june-2026_final.pdf",
+            "title": "MSCA: Research Talent is Europe's Strategic Advantage",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Verified original joint position via Eurodoc and Science Europe. This is advocacy drawing on prior evaluations, not a new independent empirical evaluation or an adopted FP10 measure."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "C",
+        "reason_code": "C_POLICY_ADVOCACY_BORDERLINE",
+        "reason": "The jointly published formal position is a specific intervention in FP10 programme design debates. A Routes 1–3 do not establish an independent completed evidence study; C merits review because policy advocacy is substantive but is not itself a programme change."
+      },
+      "metadata_correction": {
+        "fields": {
+          "type": "joint policy statement",
+          "event_status": "announced"
+        },
+        "unset": [],
+        "reason": "Eurodoc explicitly classifies the item as a statement; Science Europe provides the actual joint statement."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Research organisations urge continued open MSCA funding",
+      "reader_what": "A European R&I coalition calls for preserving bottom-up MSCA funding and expanding investment under the next framework programme.",
+      "reader_why": "The signatories argue that untargeted excellence funding supports talent and unexpected research breakthroughs.",
+      "reader_more": "The statement advocates keeping MSCA open to all fields and situated in Pillar I of the next Horizon Europe programme. It opposes changing the instrument into a response to immediate labour shortages or predetermined thematic priorities. It calls for greater investment; no adoption or impact is established.",
+      "deep_analysis": {
+        "work_kind": "Joint stakeholder policy statement",
+        "research_question": "",
+        "main_finding": "The coalition advocates preserving the existing research-driven design of MSCA while increasing support.",
+        "method_or_basis": "Three-page jointly issued statement referencing existing evaluations and R&I programme experience.",
+        "qualification": "Advocacy by interested organisations during negotiations, not a binding decision, implementation or independent evaluation.",
+        "radar_relevance": "Direct FP10 research funding and talent relevance; borderline C policy-position signal rather than A evidence.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [
+            "talent.career_structure",
+            "research.openness"
+          ],
+          "actor": {
+            "name": "Eurodoc and co-signatory R&I organisations",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-06-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "text": "The coalition advocates preserving bottom-up MSCA access and increasing funding in FP10.",
+          "confidence": "high",
+          "qualification": "Advocacy by interested organisations during negotiations, not a binding decision, implementation or independent evaluation."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mekoxbW1Gbk0yc1FlQTNYekJLdVRMMFVwLXlCSlVlVmp5NURkS2JnVWdKMk9uVWtmMENUbFNtd2M5enR1YTJTTlFmanMzczlWbzJLRHE0ZnpEQ3NpZkRFalpGY3dySkU?oc=5",
+      "source_hash": "0b86d1f6",
+      "identity_hash": "567b0a4f0dbe2d9b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mekoxbW1Gbk0yc1FlQTNYekJLdVRMMFVwLXlCSlVlVmp5NURkS2JnVWdKMk9uVWtmMENUbFNtd2M5enR1YTJTTlFmanMzczlWbzJLRHE0ZnpEQ3NpZkRFalpGY3dySkU?oc=5 — Google News RSS redirect unavailable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline located EPRS briefing EPRS_BRI(2026)797006, dated 29 October 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read EPRS briefing including proposed Article 19a, cross-checked Commission 21 September proposal announcement and Council 9 December negotiating position."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_briefing",
+            "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29797006",
+            "title": "Targeted amendment to simplify the European Maritime, Fisheries and Aquaculture Fund",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_proposal_announcement",
+            "url": "https://oceans-and-fisheries.ec.europa.eu/news/commission-proposes-simplify-fisheries-and-aquaculture-funding-2026-09-21_en?prefLang=cs",
+            "title": "Commission proposes to simplify fisheries and aquaculture funding",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_council_update",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/council-agrees-targeted-changes-to-simplify-fisheries-and-aquaculture-funding-and-support-fleet-modernisation/",
+            "title": "Council agrees targeted changes to simplify fisheries and aquaculture funding and support fleet modernisation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The item is Frederik Scholaert’s EPRS legislation-in-progress briefing, not a completed amendment. The underlying Commission proposal is dated 21 September; the later Council position retains pilot/research provisions."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "A genuine EU legislative proposal expressly adds support for supervised pilot and research projects testing technologies for fisheries energy transition; this is a concrete R&I financing link rather than generic fisheries coverage."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Targeted amendment to simplify the European Maritime, Fisheries and Aquaculture Fund",
+          "authors": "Frederik Scholaert",
+          "type": "EPRS legislative briefing",
+          "event_status": "proposed"
+        },
+        "unset": [],
+        "reason": "The EPRS page identifies the author and briefing type; the Commission proposed the changes rather than implementing them."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU fisheries fund amendment would support technology pilots",
+      "reader_what": "The Commission proposed extending fisheries funding to supervised research and pilots for the sector’s energy transition.",
+      "reader_why": "New eligibility would enable testing energy-transition technologies before wider deployment.",
+      "reader_more": "The proposed Article 19a would support pilots and research under independent scientific or technical supervision, as well as related port and infrastructure investment. The European Parliament briefing describes the proposal and its context. The Council later adopted a negotiating position, not final legislation.",
+      "deep_analysis": {
+        "work_kind": "EU legislation-in-progress briefing",
+        "research_question": "",
+        "main_finding": "Proposed EMFAF changes introduce a dedicated route for research and pilot projects linked to fisheries energy transition.",
+        "method_or_basis": "Official EPRS legislative analysis, Commission proposal announcement and Council negotiating position.",
+        "qualification": "The cited record describes a proposal, not enacted law or demonstrated technology outcomes.",
+        "radar_relevance": "Concrete EU funding route for technological testing, not a generic sector headline.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "funding.route",
+          "secondary_objects": [
+            "innovation.green_technology"
+          ],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-09-21",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "The Commission proposes EMFAF eligibility for supervised research and pilot projects testing fisheries energy-transition technologies.",
+          "confidence": "high",
+          "qualification": "The cited record describes a proposal, not enacted law or demonstrated technology outcomes."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivgJBVV95cUxONmJKNlJKSDN6dmIyMFRTMld6amRUQjFUQmhJTFBFZFRDQnprLWx4aHRha1B2R2dNVDVqdFdzR3JxSkdHeEJ3ZmhUdzBFRVVzY2NUdURtVl80OGt4enliNW5aZXQyNmxpMllZdDZKMVVIaGQydlg5NDgzMHgxZ2I0S1BySi1pdGM1c2h2NEdIU2FxVXJ1djlQOV9fUnplU0hOaFVzOTJyNll6MUlFWkVlbFhweXhnYlJobEV1Z213VG1reWExbzBDN0JVYlpvYmdoeFFZZVJRbjgtYXBTMDBRWGdwU0ZRbmtqUWpwMFZJUDdSN05IdFVlNENHRnNwa3dQQXEwMURDQTRZSFc0S1g2NFhydkJLS2F2dGlRazkyTEtQelRZS3hrQ2tEYUdoc3BicXFhN0EzMlQ3amVvSkE?oc=5",
+      "source_hash": "01ecacb9",
+      "identity_hash": "0f8e488a872d5073",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONmJKNlJKSDN6dmIyMFRTMld6amRUQjFUQmhJTFBFZFRDQnprLWx4aHRha1B2R2dNVDVqdFdzR3JxSkdHeEJ3ZmhUdzBFRVVzY2NUdURtVl80OGt4enliNW5aZXQyNmxpMllZdDZKMVVIaGQydlg5NDgzMHgxZ2I0S1BySi1pdGM1c2h2NEdIU2FxVXJ1djlQOV9fUnplU0hOaFVzOTJyNll6MUlFWkVlbFhweXhnYlJobEV1Z213VG1reWExbzBDN0JVYlpvYmdoeFFZZVJRbjgtYXBTMDBRWGdwU0ZRbmtqUWpwMFZJUDdSN05IdFVlNENHRnNwa3dQQXEwMURDQTRZSFc0S1g2NFhydkJLS2F2dGlRazkyTEtQelRZS3hrQ2tEYUdoc3BicXFhN0EzMlQ3amVvSkE?oc=5 — Google News RSS redirect could not be opened."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact full wording located reproduced EUobserver Friday Five issue (Seismo newsletter feed, 25 December; read all five item headings/descriptions)."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "EUobserver describes Friday Five as editorial selection of five stories, confirming the source genre; its issuer archive issue URL was not retrieved."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "reproduced_newsletter",
+            "url": "https://www.seismo.live/",
+            "title": "EUobserver The Friday Five, 25 December 2026: matching issue",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_description",
+            "url": "https://euobserver.com/222079/whats-new-for-you-at-euobserver-six-newsletters-deeper-investigations-more-ukraine-and-cee-coverage/",
+            "title": "What’s new for you at EUobserver — six newsletters, deeper investigations, more Ukraine and CEE coverage",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Direct newsletter page unavailable; the complete five-item issue list and lead title matched in newsletter reproduction. Publisher independently confirms Friday Five is a curated newsletter. Did not substitute the separate China or AI articles for this issue."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_SUBSTANTIVE_RI_DEVELOPMENT",
+        "reason": "The exact title is a Friday Five newsletter roundup linking five disparate stories; it does not itself establish a dated new R&I policy action, investment, capacity change or EU-China research cooperation development. The scanner inferred a connection from topic mentions."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EUobserver weekly story selection",
+      "reader_what": "A curated newsletter links separate year-end pieces, including China trade policy and AI commentary.",
+      "reader_why": "",
+      "reader_more": "The issue combines five stories across different topics. It does not report a specific new research or innovation development of its own.",
+      "deep_analysis": {
+        "work_kind": "Editorial newsletter roundup",
+        "research_question": "",
+        "main_finding": "The newsletter curates distinct articles rather than establishing a new R&I event.",
+        "method_or_basis": "Matched reproduced newsletter issue and publisher’s explanation of the format.",
+        "qualification": "Original direct issue URL not recovered; reproduced issue is sufficient to determine that the record is a roundup.",
+        "radar_relevance": "Fails Strand C substantive change and evidenced R&I bridge gates.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+      "source_hash": "3ec6b3d6",
+      "identity_hash": "d40b21fc732a2981",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips — Read Euronews article, identified AP reporting and Dutch equipment connection."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Cross-checked original AP report, the AP 22 December account and Reuters syndication describing allied restrictions or unilateral US controls; legal commentary identifies the Export Controls Modernization Act."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "news_article",
+            "url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+            "title": "Trump says he will sign bill curbing China's access to US AI chips",
+            "evidence_used": true
+          },
+          {
+            "kind": "original_wire_report",
+            "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
+            "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
+            "evidence_used": true
+          },
+          {
+            "kind": "wire_context",
+            "url": "https://www.fidelity.com/news/article/company-news/202612220101RTRSNEWSCOMBINED_L1N47W0GM_1",
+            "title": "Reuters reporting on the US chip export-control legislation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read the supplied article and cross-checked AP and Reuters; distinguish Congressional passage from presidential signature or implementation. Reuters describes allied coordination backed by threatened unilateral US restrictions, not a Dutch enacted ban. The president’s intention was expressed 24 December, reported 25 December; the claim uses the former date."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_EU_RI_CHANGE",
+        "reason": "Congressional passage and the US president’s stated intention to sign new chip export controls are verified substantive developments with direct Dutch semiconductor-equipment implications. The law was not yet signed in the reporting."
+      },
+      "metadata_correction": {
+        "fields": {
+          "event_status": "announced"
+        },
+        "unset": [],
+        "reason": "Article expressly reports an intention to sign, not an already signed law."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "US chip bill creates pressure on Dutch equipment exports",
+      "reader_what": "Trump said he would sign legislation tightening advanced-chip controls and pressing allies to restrict semiconductor-equipment exports to China.",
+      "reader_why": "Restrictions on Dutch semiconductor equipment suppliers create a concrete European technology-trade exposure.",
+      "reader_more": "Congress passed the bill, and Trump indicated he would sign it while retaining discretion over eligible chips. The measures include export licensing oversight and mechanisms to press partners such as the Netherlands to tighten equipment restrictions. China warned of retaliation. Signing and implementation were not established in the source.",
+      "deep_analysis": {
+        "work_kind": "Current legislative development",
+        "research_question": "",
+        "main_finding": "US legislation would tighten China-related chip controls and press allied equipment exporters to adopt restrictions.",
+        "method_or_basis": "Euronews reporting based on AP, cross-checked with original AP and Reuters coverage.",
+        "qualification": "At report date Congress had passed the bill but presidential signature and actual effects were not verified.",
+        "radar_relevance": "Direct potential restrictions on Dutch semiconductor manufacturing equipment establish EU strategic technology relevance.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "export_control.regulation",
+          "secondary_objects": [
+            "eu_entities.export_access"
+          ],
+          "actor": {
+            "name": "US President Donald Trump",
+            "class": "third_country"
+          },
+          "mechanism": "restricts",
+          "direction": "becomes_conditional",
+          "status": "intention",
+          "status_date": "2026-12-24",
+          "scope": {
+            "level": "third_country",
+            "countries": [
+              "US"
+            ]
+          },
+          "kind": "action",
+          "text": "The US president announced his intention to sign the congressionally passed export-controls bill that would pressure the Netherlands to restrict advanced semiconductor equipment exports to China.",
+          "confidence": "high",
+          "qualification": "At report date Congress had passed the bill but presidential signature and actual effects were not verified."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "source_hash": "be0160ef",
+      "identity_hash": "343c0ed915d300de",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5 — Google News RSS redirect unavailable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline recovered Reuters original article; inspected article body and byline."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+            "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact Reuters headline and reporting verified; article originally published December 25, with subsequent update; RSS date may be update/discovery. No R&I consequences stated in the actual work."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_EU_RI_LINK",
+        "reason": "The recovered Reuters article verifies a Finnish security incident and diplomatic reactions, but does not establish a new research, innovation, technology procurement or industrial-capacity decision. A general defence risk is not sufficient for the required C bridge."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Essi Lehto; Lily Bayer",
+          "date": "2026-12-25"
+        },
+        "unset": [],
+        "reason": "Reuters original reporting is dated 25 December; the scanner may have captured the updated RSS date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Finland reports suspected airspace violations",
+      "reader_what": "Reuters reports Finland’s assessment of an earlier airspace incident and a further suspected violation.",
+      "reader_why": "",
+      "reader_more": "Finnish authorities were still investigating the incident. European and NATO officials expressed solidarity, but the article reports no corresponding new research or technology development programme.",
+      "deep_analysis": {
+        "work_kind": "Security news article",
+        "research_question": "",
+        "main_finding": "The incident and initial official assessment are genuine; R&I changes are not established.",
+        "method_or_basis": "Original Reuters reporting and attributed official statements.",
+        "qualification": "The object’s identity was assessed as highly likely, not definitively established in the report.",
+        "radar_relevance": "Fails Strand C source-supported R&I connection; generic military and diplomatic news alone is outside scope.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:e97e9781969bb7c2",
+      "source_hash": "46323a7a",
+      "identity_hash": "d0911509fdfc830f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://publications.jrc.ec.europa.eu/repository/handle/JRC147652 — JRC repository redirects to maintenance notice until 3 January."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title + JRC147652 found cached official repository description and metadata."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Found indexed JRC official report PDF with #page=62 URL; opened cached document and read executive summary, financing network results and conclusion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC147652/JRC147652_01.pdf#page=62",
+            "title": "Role of venture financing in the EU aerospace & defence ecosystem",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_repository_metadata",
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC147652?mode=full",
+            "title": "Role of venture financing in the EU aerospace & defence ecosystem",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Verified JRC147652, report title, authors and 2026 issue against official PDF and repository. Repository lists availability 18 December 2026. PDF was recovered via indexed official page URL despite maintenance on ordinary repository route."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Routes 1 and 2: JRC comparative research on aerospace/defence venture finance, innovation ecosystems, capital flows and co-investment directly measures a European strategic industrial and R&I capability state. Route 3 is also supported."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Federico Caviggioli; Péter Fákó; Marianna Valente",
+          "source": "European Commission, Joint Research Centre",
+          "date": "2026-12-18",
+          "type": "JRC working paper"
+        },
+        "unset": [],
+        "reason": "Official PDF confirms author spellings and issuing organisation; official repository reports available date 18 December 2026."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European aerospace venture financing and scale-up patterns",
+      "reader_what": "EU firms represented 18.2% of the sampled aerospace companies, with less disclosed investment than US firms.",
+      "reader_why": "Cross-border financing and specialised co-investors matter for scaling capital-intensive technology firms.",
+      "reader_more": "The JRC maps 4,534 companies with recorded venture capital or private equity financing during 2010–2024. The United States accounted for 42.7%, China for 16.6%, and the EU for 18.2% of sampled firms. EU investment activity increased, while co-investment remained concentrated. Missing deal amounts and descriptive design prevent proof of unmet financing needs.",
+      "deep_analysis": {
+        "work_kind": "JRC comparative empirical working paper",
+        "research_question": "How are aerospace-related firms, venture financing and co-investment networks distributed internationally?",
+        "main_finding": "EU aerospace financing activity grew but remained smaller than in the US; recorded EU investor deals had a relatively lower late-stage share and syndication was concentrated.",
+        "method_or_basis": "PitchBook VC/PE deals 2010–2024, firm tags and headquarters comparisons, geographical capital flows and co-investment analysis; corporate R&D Scoreboard cross-analysis.",
+        "qualification": "Investment amounts missing for 38% of transactions; sample is restricted to recorded financing, defence tag is analytical, and neither unmet financing nor causal effects of fragmentation are established.",
+        "radar_relevance": "Historical structural baseline for EU innovative firms’ financing, growth and strategic aerospace capabilities.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.venture_capital",
+          "secondary_objects": [
+            "innovation.dual_use"
+          ],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-18",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "The selected European aerospace ecosystem had increasing recorded financing activity but smaller disclosed investment and a lower later-stage deal share than the US.",
+          "confidence": "high",
+          "qualification": "Investment amounts missing for 38% of transactions; sample is restricted to recorded financing, defence tag is analytical, and neither unmet financing nor causal effects of fragmentation are established."
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5",
+      "source_hash": "6c2d22e6",
+      "identity_hash": "7cba45adc3cc465e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5 — Google News RSS redirect unavailable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title and Politico title variants appear in contemporaneous media monitoring (EIN Presswire, MarketNews and FollowinTrend); FollowinTrend links the canonical Politico article with title variant, but publisher URL blocked."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened official Finnish Border Guard release reproduced by ePressi covering the precise incident and investigation, and contemporaneous source-attributed same-event reporting; verified the subject of the matched Politico report, not a different news record."
+          },
+          {
+            "step": "publisher",
+            "outcome": "failed",
+            "note": "Tried canonical Politico URL with trailing slash and alternate uncrewed-object title slug; neither yielded an accessible full article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matched_article_link",
+            "url": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace",
+            "title": "Finland shoots down unmanned object flying in its airspace",
+            "evidence_used": false
+          },
+          {
+            "kind": "source_attributed_reporting",
+            "url": "https://followintrend.com/united-kingdom/finnish-air-force-shoots-down-unidentified-object",
+            "title": "Contemporaneous media-monitoring entry linking the Politico report",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_actor_release",
+            "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html",
+            "title": "The Finnish Border Guard is investigating a suspected airspace violation of 23 December 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Politico original full text not accessible. Identified exact news report via linked publisher article and matching title/excerpt variants, then checked the underlying official account of the same event. No R&I development evidenced by the recovered report subject or official release."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_EU_RI_LINK",
+        "reason": "The report concerns a specific security incident and territorial surveillance, not a new R&I programme, investment, capacity-building decision or technology-policy change. Matched Politico title variants and independently verified official event details do not substantiate the scanner’s claimed R&I bridge."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Finland investigates airspace incident",
+      "reader_what": "Politico reports Finland intercepted an unidentified aerial object; authorities began investigating its origin.",
+      "reader_why": "",
+      "reader_more": "The Finnish Border Guard subsequently confirmed an investigation into the suspected territorial violation. The original report concerns a security incident and official response, rather than a research or industrial capability development.",
+      "deep_analysis": {
+        "work_kind": "Security news article",
+        "research_question": "",
+        "main_finding": "A genuine incident and investigation, not substantiated R&I change.",
+        "method_or_basis": "Matched Politico article identity and attributed contemporaneous descriptions plus the underlying Border Guard release.",
+        "qualification": "Original publisher body inaccessible; at time of reporting the object’s nature and origin remained uncertain.",
+        "radar_relevance": "Fails C substantive R&I bridge; no specific new innovation or technology procurement policy is established.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:0329ee3943ef57dc",
+      "source_hash": "bf6350df",
+      "identity_hash": "b27823b7a3415b42",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1007/978-3-319-94923-9_7 — DOI resolver and Springer chapter URL unavailable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title and authors verified in Springer book table of contents (chapter pp. 133–155), RePEc and matching ResearchGate chapter record."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read matching chapter author abstract on ResearchGate and coauthor’s Academia profile, cross-checked Springer book chapter identity; full chapter not accessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "chapter_abstract",
+            "url": "https://www.researchgate.net/publication/329811892_Anticipating_and_Managing_Change_in_Large_Organization_Strategic_Environment_Using_Foresight_and_Organizational_Policy_to_Enable_Futures_Literate_Decision-Making_Case_Studies_for_Managing_Rapid_Change",
+            "title": "Anticipating and Managing Change in Large Organization Strategic Environment: Using Foresight and Organizational Policy to Enable Futures Literate Decision-Making",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_publication_profile",
+            "url": "https://uw.academia.edu/KacperNosarzewski",
+            "title": "Kacper Nosarzewski – author profile with chapter abstract",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_contents",
+            "url": "https://link.springer.com/book/10.1007/978-3-319-94923-9",
+            "title": "Futures Thinking and Organizational Policy",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Chapter identity confirmed by publisher and bibliographic records. Authors’ matching abstract describes the two-case comparison and differences in methodology, results and follow-up; full chapter not retrieved, so specific process factors cannot be asserted."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "B",
+        "reason_code": "B_TRANSFERABLE_METHOD_BORDERLINE",
+        "reason": "The chapter explicitly compares the methodology, outcomes and follow-up of strategic foresight in two organisations pursuing similar goals. This is potentially transferable scrutiny of organisational foresight, not a single domain application, but the strength of the reusable methodological contribution is borderline."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Futures Thinking and Organizational Policy: Case Studies for Managing Rapid Change in Technology, Globalization and Workforce Diversity (Palgrave Macmillan, Springer Nature)",
+          "type": "edited book chapter"
+        },
+        "unset": [],
+        "reason": "Publisher’s table of contents identifies this as pp. 133–155 of a 2019 edited book, not the journal Futures."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Comparing organisational foresight practices",
+      "reader_what": "Two similarly sized Polish organisations used different foresight methods and follow-up activities despite comparable strategic objectives.",
+      "reader_why": "Comparison across different settings can expose limits in translating foresight into organisational decisions.",
+      "reader_more": "The chapter compares a beverage company and an applied-research institution, both using foresight to anticipate technical change and support investment decisions. Their methods, outcomes and follow-up differed considerably. The authors use the contrast to examine what enables organisations to benefit from foresight; detailed findings remain unverified.",
+      "deep_analysis": {
+        "work_kind": "Comparative foresight-method case study",
+        "research_question": "What organisational factors influence the usefulness of internal foresight processes?",
+        "main_finding": "Comparable goals and size did not lead to the same foresight methods, outcomes or follow-up.",
+        "method_or_basis": "Comparison of two large Polish organisations in different sectors, as stated by the authors.",
+        "qualification": "Accessible author abstract only; no specific new framework, transferable success factor or measured effectiveness can be established. Review concerns whether the comparative scrutiny itself meets B.",
+        "radar_relevance": "Historical methods-library candidate on evaluation and institutional use of foresight across organisational settings.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "methods.foresight",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Sacio-Szymańska and Nosarzewski",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2019",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "PL"
+            ]
+          },
+          "kind": "diagnosis",
+          "text": "Two comparable organisations applying strategic foresight exhibited substantial differences in methodology, outcomes and follow-up activities.",
+          "confidence": "medium",
+          "status_date_precision": "year",
+          "attributes": {
+            "world_reasoning": false
+          },
+          "qualification": "Accessible author abstract only; no specific new framework, transferable success factor or measured effectiveness can be established. Review concerns whether the comparative scrutiny itself meets B."
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:ff64fb2ebb1c4c4a",
+      "source_hash": "551375ef",
+      "identity_hash": "6784b92daaeca0aa",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.5040/9798216497660.ch-9 — DOI link unavailable; package Bloomsbury Collections final URL yielded access/error boilerplate and live open failed."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "DOI 10.5040/9798216497660.ch-9 resolver, exact identifier query and Crossref API URL https://api.crossref.org/works/10.5040/9798216497660.ch-9 yielded no accessible chapter text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Quoted exact title located author publication page and publisher book contents; no chapter-specific abstract or text recovered."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched exact title with Patricia Stapleton, 2016, editor Henry F. Carey and Lexington Books; matching author CV and publisher chapter 9 verify identity, not findings."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Opened supplied Bloomsbury Collections route and checked publisher product page/TOC ISBN 9781498547734, Google Books preview wsShDQAAQBAJ (full preview inaccessible), Google Play description, CUNY/WPI institutional repository domain searches and author publications/CV. Publisher confirms chapter but no matching substantive text."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Searched shortened title with archive.org/OpenLibrary/WorldCat, ResearchGate/Academia preprint or manuscript, OpenAlex/Unpaywall DOI, Carey citation/page, ISA Montreal 2011 conference paper and PDF-only exact title. Author CV and ISA programme confirm conference predecessor but no manuscript. Related Stapleton article on GMOs is a distinct work and excluded."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_bibliography",
+            "url": "https://www.patriciastapleton.com/publications/",
+            "title": "Biotechnology Governance and Risk Regulation in the European Union",
+            "evidence_used": false
+          },
+          {
+            "kind": "publisher_book_toc",
+            "url": "https://www.bloomsbury.com/uk/challenges-of-european-governance-in-the-age-of-economic-stagnation-immigration-and-refugees-9781498547734/",
+            "title": "The Challenges of European Governance in the Age of Economic Stagnation, Immigration, and Refugees",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Identity verified by matching author and publisher contents. Prior package excerpt consists solely of access/error text. Publisher/DOI and Crossref checks, author/CV, book preview and alternate editions, institutional repositories, open-access/identifier searches, preprint and citation searches, archive/library routes, and conference predecessor discovery did not deliver this chapter’s content. EU official document registry is inapplicable to a commercial book chapter; no translated edition or acronym indicated. No claim inferred from the distinct From Mad Cows to GMOs article."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity independently confirmed as a 2016 Lexington Books chapter in Henry F. Carey’s edited collection; full chapter and substantive chapter-specific abstract unavailable after recovery routes. No admission judgement is made."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    }
+  ]
+}
