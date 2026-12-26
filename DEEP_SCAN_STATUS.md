@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4855** (Main **2773** + Historical **2082**)
-- Automatic queue still needing V2 verification: **38** (Main **1** + Historical **37**)
-- Currently assigned to workers: **38** (Main **1** + Historical **37**)
+- Automatic queue still needing V2 verification: **46** (Main **8** + Historical **38**)
+- Currently assigned to workers: **46** (Main **8** + Historical **38**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **62**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,11 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261225T100541Z-e1105a7a0194`
-- Assigned unresolved records: **3**
-  1. `link:https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTV6dHFycWhCTmF6cTBKRWZmUXA5amtsQ2tjMk1UQWNVMXNvUmlpU01fWGdsajJYMzhNSkhXV2xSLXdTLXJTTzNTUlBOR1BFS2VaR01OY1VnWUVtTjFaVTI0VnpsdkR4U2xZZkpiNTFoWGwydlVHQVpzeUJXeF9PSzZJR095NEg2d0pBclF4RFlBY2pOeFE?oc=5` — Finland shoots down unmanned object flying in its airspace — recovery attempt 2/3
-  2. `historical:id:0329ee3943ef57dc` — Anticipating and Managing Change in Large Organization Strategic Environment: Using Foresight and Organizational Policy to Enable Futures Literate Decision-Making — recovery attempt 3/3
-  3. `historical:id:ff64fb2ebb1c4c4a` — Biotechnology Governance and Risk Regulation in the European Union — recovery attempt 2/3
+- Current package: `worker-a-20261226T084958Z-b5ce97d931dd`
+- Assigned unresolved records: **11**
+  1. `link:https://eurodoc.net/publications/financial-conditions-and-cost-living` — Eurodoc Report on Financial Conditions and Cost of Living for Doctoral Candidates
+  2. `link:https://doi.org/10.1177/09697764261511489` — The role of extra-regional related capabilities in green innovation: Comparing technological invention and market activity
+  3. `link:https://eurodoc.net/publications/msca-research-talent` — MSCA: Research Talent is Europe's Strategic Advantage
+  4. `link:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mekoxbW1Gbk0yc1FlQTNYekJLdVRMMFVwLXlCSlVlVmp5NURkS2JnVWdKMk9uVWtmMENUbFNtd2M5enR1YTJTTlFmanMzczlWbzJLRHE0ZnpEQ3NpZkRFalpGY3dySkU?oc=5` — Targeted amendment to simplify the European Maritime, Fisheries and Aquaculture Fund - research.europarl.europa.eu
+  5. `link:https://news.google.com/rss/articles/CBMivgJBVV95cUxONmJKNlJKSDN6dmIyMFRTMld6amRUQjFUQmhJTFBFZFRDQnprLWx4aHRha1B2R2dNVDVqdFdzR3JxSkdHeEJ3ZmhUdzBFRVVzY2NUdURtVl80OGt4enliNW5aZXQyNmxpMllZdDZKMVVIaGQydlg5NDgzMHgxZ2I0S1BySi1pdGM1c2h2NEdIU2FxVXJ1djlQOV9fUnplU0hOaFVzOTJyNll6MUlFWkVlbFhweXhnYlJobEV1Z213VG1reWExbzBDN0JVYlpvYmdoeFFZZVJRbjgtYXBTMDBRWGdwU0ZRbmtqUWpwMFZJUDdSN05IdFVlNENHRnNwa3dQQXEwMURDQTRZSFc0S1g2NFhydkJLS2F2dGlRazkyTEtQelRZS3hrQ2tEYUdoc3BicXFhN0EzMlQ3amVvSkE?oc=5` — As Europe looks towards 2027, its anxieties about China and artificial intelligence coexist with much older struggles over violence, responsibility and human dignity
+  6. `link:https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips` — Trump says he will sign bill curbing China's access to US AI chips
+  7. `link:https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5` — Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation
+  8. `historical:id:e97e9781969bb7c2` — Role of venture financing in the EU aerospace & defence ecosystem
+  - … plus 3 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
