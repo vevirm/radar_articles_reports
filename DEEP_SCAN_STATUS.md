@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4865** (Main **2781** + Historical **2084**)
-- Automatic queue still needing V2 verification: **36** (Main **0** + Historical **36**)
-- Currently assigned to workers: **36** (Main **0** + Historical **36**)
+- Automatic queue still needing V2 verification: **55** (Main **15** + Historical **40**)
+- Currently assigned to workers: **55** (Main **15** + Historical **40**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **62**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,9 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261226T095249Z-4e7a2dada3ef`
-- Assigned unresolved records: **1**
-  1. `historical:id:ff64fb2ebb1c4c4a` — Biotechnology Governance and Risk Regulation in the European Union — recovery attempt 3/3
+- Current package: `worker-a-20261228T093622Z-25f1d6f8ce6a`
+- Assigned unresolved records: **20**
+  1. `link:https://doi.org/10.1016/j.stae.2026.100160` — Decarbonization Without Competitiveness? European Research and the Draghi Agenda
+  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=47d0355b-fd34-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — COMMISSION STAFF WORKING DOCUMENT 2026 Strategic Foresight Report Global perspectives - Publications Office of the EU
+  3. `link:https://doi.org/10.1787/6257198f-en` — Quantum science and technology ecosystems
+  4. `link:https://data.consilium.europa.eu/doc/document/ST-15816-2026-INIT/en/pdf` — Changes in comparison to the Commission proposal (doc.
+  5. `link:https://op.europa.eu/en/publication-detail/-/publication/ac36740a-fe7e-11f1-b38b-01aa75ed71a1/language-en` — Can strategic dependencies harm the acceleration towards net-zero transition? : the case of the lithium-ion battery industry
+  6. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxPT19CQlE5b1JfZW5LNlVQdlFWNmZqSElRQzVjekVNRVI5TnF2UklYSXhkbmdqSGtPNzFqTHZYMEE0VTBqWDROMUxSV0Jlc2lyNl8wVkszaFFBdXpvaUs4Y05ma0lUaWxDdUhZTmRGRm95WjRlVXdUOHRVZ2FTeE1HX0VGRUtlNy1vcTNaUFJMX3NQMEowUGVn?oc=5` — Europe lost the AI race - can quantum be its second chance?
+  7. `link:https://www.euronews.com/2026/12/26/meet-the-europeans-who-brought-data-centre-plans-to-a-halt-in-2026` — How ordinary Europeans took on data centres and won in 2026
+  8. `link:https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlZsN2lVbnRuZ2t2ZFU0RHh4am16ZnVpcnBlZFMzSEtBM3JEQVVZblFiNjlBc2pDM3U3WmNkM05jUU9vNkZLaVhsYUJ3QkpjTTdYSmVpVDFqN2p3TlV5NVVtUUVTR0FPQ0k3czNNY2xVYVFQc2N3QUpDdDIyc0lwXzJIZlpyelVpTXNpMXdXMldvV3JEbFMxTUFRLWFnY2t5a3F5TG1hd0NDcUtvWXlqazVEQ0FOa2c?oc=5` — Horizon Europe info days—Cluster 6
+  - … plus 12 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
