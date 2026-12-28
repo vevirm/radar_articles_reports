@@ -2,7 +2,7 @@ name: R&I Radar Scan
 
 on:
   schedule:
-    - cron: '17 0,4,8,12,16,20 * * *'
+    - cron: '17 0 * * *'
   workflow_dispatch:
     inputs:
       rescue_mode:
@@ -49,12 +49,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          # The workflow itself is now scheduled only on the six canonical four-hour
-          # production slots. Manual dispatches also run immediately. Do not
-          # apply the old hourly-workflow 6h age gate here: on a real 4h cron it would
-          # incorrectly skip every other production scan.
+          # Scheduled production runs are once daily. Manual dispatches still run
+          # immediately; no age gate is applied to manually requested scans.
           echo "run=true" >> "$GITHUB_OUTPUT"
-          echo "Reason: canonical four-hour schedule or manual dispatch."
+          echo "Reason: daily schedule or manual dispatch."
 
       - name: Set up Python
         if: steps.due.outputs.run == 'true'
