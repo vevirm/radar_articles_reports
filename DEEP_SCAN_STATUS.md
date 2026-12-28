@@ -6,27 +6,19 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4865** (Main **2781** + Historical **2084**)
-- Automatic queue still needing V2 verification: **55** (Main **15** + Historical **40**)
-- Currently assigned to workers: **55** (Main **15** + Historical **40**)
+- Authoritative V2 verified: **4883** (Main **2795** + Historical **2088**)
+- Automatic queue still needing V2 verification: **36** (Main **1** + Historical **35**)
+- Currently assigned to workers: **36** (Main **1** + Historical **35**)
 - Bounded access-recovery retries still eligible: **0**
-- Hands-on verification needed: **62**
+- Hands-on verification needed: **63**
 - Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261228T093622Z-25f1d6f8ce6a`
-- Assigned unresolved records: **20**
-  1. `link:https://doi.org/10.1016/j.stae.2026.100160` — Decarbonization Without Competitiveness? European Research and the Draghi Agenda
-  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=47d0355b-fd34-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — COMMISSION STAFF WORKING DOCUMENT 2026 Strategic Foresight Report Global perspectives - Publications Office of the EU
-  3. `link:https://doi.org/10.1787/6257198f-en` — Quantum science and technology ecosystems
-  4. `link:https://data.consilium.europa.eu/doc/document/ST-15816-2026-INIT/en/pdf` — Changes in comparison to the Commission proposal (doc.
-  5. `link:https://op.europa.eu/en/publication-detail/-/publication/ac36740a-fe7e-11f1-b38b-01aa75ed71a1/language-en` — Can strategic dependencies harm the acceleration towards net-zero transition? : the case of the lithium-ion battery industry
-  6. `link:https://news.google.com/rss/articles/CBMilwFBVV95cUxPT19CQlE5b1JfZW5LNlVQdlFWNmZqSElRQzVjekVNRVI5TnF2UklYSXhkbmdqSGtPNzFqTHZYMEE0VTBqWDROMUxSV0Jlc2lyNl8wVkszaFFBdXpvaUs4Y05ma0lUaWxDdUhZTmRGRm95WjRlVXdUOHRVZ2FTeE1HX0VGRUtlNy1vcTNaUFJMX3NQMEowUGVn?oc=5` — Europe lost the AI race - can quantum be its second chance?
-  7. `link:https://www.euronews.com/2026/12/26/meet-the-europeans-who-brought-data-centre-plans-to-a-halt-in-2026` — How ordinary Europeans took on data centres and won in 2026
-  8. `link:https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlZsN2lVbnRuZ2t2ZFU0RHh4am16ZnVpcnBlZFMzSEtBM3JEQVVZblFiNjlBc2pDM3U3WmNkM05jUU9vNkZLaVhsYUJ3QkpjTTdYSmVpVDFqN2p3TlV5NVVtUUVTR0FPQ0k3czNNY2xVYVFQc2N3QUpDdDIyc0lwXzJIZlpyelVpTXNpMXdXMldvV3JEbFMxTUFRLWFnY2t5a3F5TG1hd0NDcUtvWXlqazVEQ0FOa2c?oc=5` — Horizon Europe info days—Cluster 6
-  - … plus 12 more in the package manifest
+- Current package: `worker-a-20261228T105422Z-8908cd62e266`
+- Assigned unresolved records: **1**
+  1. `link:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNemFIZm1weVRWbXBVZWdvMU03NGhzOFNtY2M4OGtSZ1paN25YS3M4eTBFcnBhSV9ueG80bjBPVUQ2SDlNbW5nSHEydk56cDJpOV9ZUkZuOWcwZE1HY3JMa3ZjcUM3NHZseGl0ejFkRV92NzZKbXpfNXRub1BHNEVSYUtBcEtkcTlEb1lTckZzVVVPaTd6c2QwWkh0bWl5T0Q0MzZhenFMdzlack1VeF82VlFaX0t4YlNzY2ZOYm5lT1dSV0tVb3V2U1pFX1V4NHI5eXFPQQ?oc=5` — Lead MEP: EU aligning on FP10 and Competitiveness Fund design — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
@@ -111,3 +103,4 @@ These works no longer consume automatic Deep Scan slots. Their identity is belie
 - `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5` — **New far-right state government could shake up German research - Science | AAAS** — attempts: 3/3 — Science — 2026-12-09T20:40Z — Assigned article identity is established; independent primary sources confirm the underlying event but the assigned article remains insufficiently accessible for source-specific substantive assessment. — https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUtvT1JfbzUxcHZvU3RzMXhuRi1mRERWbWlhMXZjZ2l4dnI2OHNRS3lJWlp5RHBfU0pfMl9TZmJqcGJUWXBNSzgxQ0xjZkNPSU1DMFhlaEJycDF1bWVzQjc1dG5qU2lueWZnM21PU19ndGF1ZE5FTW4tNmJTWjFYR1lhcGdUZWdDamFOaXQtQWtVSjc0ZXJpOWR1Mmd0b2c?oc=5
 - `link:https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5` — **Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals** — attempts: 3/3 — Bloomberg — 2026-12-18T13:10Z — Identity confirmed by dated listings and publisher social headline; no lawful substantive matching article obtained. — https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5
 - `historical:id:9217b881f0330342` — **Public Funding of Higher Education, Europe** — attempts: 3/3 — Higher Education — 2018-01-01 — Identity confirmed, but preview definition and opening paragraphs do not establish the entry’s substantive research funding findings. — https://doi.org/10.1007/978-94-017-9553-1_74-1
+- `historical:id:ff64fb2ebb1c4c4a` — **Biotechnology Governance and Risk Regulation in the European Union** — attempts: 3/3 — Governance — 2016-01-01 — Exact chapter identity is confirmed by its author and publisher contents. The chapter text and substantive abstract remain unavailable; related papers cannot substitute for it. — https://doi.org/10.5040/9798216497660.ch-9
