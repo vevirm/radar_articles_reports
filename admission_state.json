@@ -44494,16 +44494,28 @@
       "duplicate_of": ""
     },
     "link:https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Lbm16RmZYUGk3UVk0ZlY3ZlQwZTRWNjlqOENJYVJoVXNINEc5RTY0OTl2YTN2bFVYMWw1ZXlvSjhVWjVjc0Y2NUFvM3ZjTnNlMnFRYmQ1Qi1fMGhzb29J?oc=5": {
-      "decision": "duplicate",
+      "decision": "review",
       "target_strand": "A",
-      "reason_code": "DUPLICATE",
-      "reason": "Identical Nature publication already appears as a canonical possible duplicate under Strand C; exact normalized headline and publisher identity match, so retain only canonical record to avoid duplicate indexing.",
+      "reason_code": "DUPLICATE_CANONICAL_MISSING",
+      "reason": "The previously selected canonical duplicate is no longer in the current raw corpus; manual review is required.",
       "source": "deep_scan_v2",
       "corpus_scope": "main",
       "updated_at": "2026-11-04T07:50:24Z",
       "deep_scan_package_id": "worker-a-20261104T071058Z-6594f231a7b5",
       "verification_note": "Checked article/report identity and relevant passage against publisher/issuer source. These are application totals and expected award probabilities, not evidence that selection is random.",
-      "duplicate_of": "link:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaUtpbXZwMGJ4ajJDaWVPU1dyek5uVVRYamx3TkVYTmpsSzFGRTJBaTJ0LTFpQ1ZqNVVOTXg3Mzk2M0g4S0lWN0RCTUs2Q1Y0QVI1WWZ5c1JyRzZybEw3TjJ3TzV0a2pMSTV2U09xSlRfSndkWmYwM3Q4WURDMGVXbEpZZzZLZF92OXJWTW0tbl9BMnJ6OVNuU1l4Z0hraklIRmRqT016bERvQ2lLeEdsTHEwT3BfZlht?oc=5"
+      "duplicate_of": "",
+      "previous_duplicate_admission": {
+        "decision": "duplicate",
+        "target_strand": "A",
+        "reason_code": "DUPLICATE",
+        "reason": "Identical Nature publication already appears as a canonical possible duplicate under Strand C; exact normalized headline and publisher identity match, so retain only canonical record to avoid duplicate indexing.",
+        "source": "deep_scan_v2",
+        "corpus_scope": "main",
+        "updated_at": "2026-11-04T07:50:24Z",
+        "deep_scan_package_id": "worker-a-20261104T071058Z-6594f231a7b5",
+        "verification_note": "Checked article/report identity and relevant passage against publisher/issuer source. These are application totals and expected award probabilities, not evidence that selection is random.",
+        "duplicate_of": "link:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaUtpbXZwMGJ4ajJDaWVPU1dyek5uVVRYamx3TkVYTmpsSzFGRTJBaTJ0LTFpQ1ZqNVVOTXg3Mzk2M0g4S0lWN0RCTUs2Q1Y0QVI1WWZ5c1JyRzZybEw3TjJ3TzV0a2pMSTV2U09xSlRfSndkWmYwM3Q4WURDMGVXbEpZZzZLZF92OXJWTW0tbl9BMnJ6OVNuU1l4Z0hraklIRmRqT016bERvQ2lLeEdsTHEwT3BfZlht?oc=5"
+      }
     },
     "link:https://doi.org/10.1016/j.iref.2026.105868": {
       "decision": "drop",
