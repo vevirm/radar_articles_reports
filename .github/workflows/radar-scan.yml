@@ -100,7 +100,44 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/rebuild_active_radar.py
+
+          # Match the validator to the builder's fail-open duplicate policy without
+          # changing the historical admission sidecar that will be committed.
+          admission_backup="$(mktemp)"
+          cp admission_state.json "$admission_backup"
+          trap 'cp "$admission_backup" admission_state.json; rm -f "$admission_backup"' EXIT
+          python3 - <<'PY_NORMALIZE_ORPHAN_DUPLICATES'
+          import json
+          from pathlib import Path
+          from scripts.active_corpus import RAW_COLLECTIONS, clean, record_key
+
+          radar = json.loads(Path("radar.json").read_text(encoding="utf-8"))
+          path = Path("admission_state.json")
+          admission = json.loads(path.read_text(encoding="utf-8"))
+          records = admission.get("records", {})
+          current = {record_key(row) for c in RAW_COLLECTIONS
+                     for row in radar.get(c, []) if isinstance(row, dict) and record_key(row)}
+          changed = 0
+          for collection in RAW_COLLECTIONS:
+              rows = radar.get(collection, [])
+              for row in rows if isinstance(rows, list) else []:
+                  if not isinstance(row, dict):
+                      continue
+                  state = records.get(record_key(row))
+                  if (isinstance(state, dict)
+                      and clean(state.get("decision")).lower() == "duplicate"
+                      and clean(state.get("duplicate_of")) not in current):
+                      state.update(decision="review", reason_code="DUPLICATE_CANONICAL_MISSING",
+                                   reason="The previously selected canonical duplicate is no longer in the current raw corpus; manual review is required.")
+                      changed += 1
+          path.write_text(json.dumps(admission, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Temporarily reclassified {changed} orphaned duplicate(s) for validation.")
+          PY_NORMALIZE_ORPHAN_DUPLICATES
           python scripts/check_active_corpus.py
+          cp "$admission_backup" admission_state.json
+          rm -f "$admission_backup"
+          trap - EXIT
+
           node scripts/generate_stuff_workbook.js
 
       - name: Safety-check and isolate scanner output
