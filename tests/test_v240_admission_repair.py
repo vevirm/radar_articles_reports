@@ -102,6 +102,6 @@ class V240AdmissionRepairTests(unittest.TestCase):
         text=(ROOT/'.github/workflows/radar-scan.yml').read_text()
         head=text.split('permissions:',1)[0]
         self.assertNotIn('  push:',head)
-        self.assertIn("cron: '17 0,4,8,12,16,20 * * *'",head)
+        self.assertIn("cron: '17 0 * * *'",head)
 
 if __name__=='__main__': unittest.main()
