@@ -6,9 +6,9 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4883** (Main **2795** + Historical **2088**)
-- Automatic queue still needing V2 verification: **54** (Main **19** + Historical **35**)
-- Currently assigned to workers: **54** (Main **19** + Historical **35**)
+- Authoritative V2 verified: **4902** (Main **2814** + Historical **2088**)
+- Automatic queue still needing V2 verification: **35** (Main **0** + Historical **35**)
+- Currently assigned to workers: **35** (Main **0** + Historical **35**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **63**
 - Automatic queue pending and not yet assigned: **0**
@@ -17,16 +17,7 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 
 ### Worker A
 - Current package: `worker-a-20261230T082944Z-11411bb14213`
-- Assigned unresolved records: **19**
-  1. `link:https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTRVOUhYZ1RjSzd5WUhEOHM4NGt6bE9PY3VJRjdibGk5SF8yOGFHNnhyanBoTDFKYUV6c3F0OXlEemZlTFhURGlLUmpnelJEUGpaelFvdkRqQ0cxbGkwc0MyWURqNHRIaWIxTnNtT0thLTI1V2w1QWR3WUYyMUQzUEVMMlBuUDZQQU5Ia0xhRnpOdEZROHRzSnd3VQ?oc=5` — Putin admits missile in Finnish airspace was Russian
-  2. `link:https://news.google.com/rss/articles/CBMiswFBVV95cUxQekdhVzlOT3puZXdPUzZ5NFF1aENoTS05SVNBMTBVRUE5WnVWTmt0SVhOWmZhY2NPSWRBU2NOVUpGLUZ3a0xiWVhzVWNnY1FGR3NLdnlRMGRuYjE2bkZpb2xfcjhqR21qOWUtZDQ3Vk83ZEF3SnpXbGRQWUNMZjhnZ0E1V3pGd3hOa3NJRE9FX1NhMWY5WVJ3by1OS3p2UXZMR2RvdmRrWmRjTjFfS0k5cFNCUQ?oc=5` — Europe's AI winners: 3 cybersecurity stocks soar by up to 288%
-  3. `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxONnhQcUs4c19IbF83SG9kQVRjb3V3YjVqcHNhYUJKelBydHliNGhSRVpkNVZYUGpnWTBQbV9xMDcxd2pxSjRncHNDU1BVUFZYVzFmN0xjMlYyNTliSkVramRLcDhubFhzTEMzVGZHbjdzaloyeExYMzlIM0RNaXJIQmVnSE9vSmNzenZPRFdHOHVxb3M2elVtcWpoMGJYdHRGenYyVG10NUVYd3RQYWF1eEVNUVV2UQ?oc=5` — [What might 2027 bring?] AI fears may push EU regulators to hit harder against Big Tech
-  4. `link:https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5` — France’s Mistral AI Suffered Cyberattack in November, AFP Says
-  5. `link:https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ld3EzWHBfd281S3NaZEo3SExEcnlKQjBzRnlMZEJ0UzhLMjBuYko0ai0zTmpUUWx1WGZMZHhVQXV1bTREQXIzLVN3dDVfSHFXNTR6amYyVWRJaGZtX0ZF?oc=5` — Skillful 20-year predictions of the European summer climate | npj Climate and Atmospheric Science
-  6. `link:https://news.google.com/rss/articles/CBMibEFVX3lxTE0tNVZHWk1qdm1DcXRQYlJteVAwT2xwR3ZTekdVOHBGSzFhV0FJZERqMWM2X0oxQXFHeXc0OHYwQndCRXdOYXI2N1JVbXktNlViVHNoNF9JQjV0STBvS0xVS2hwWkRPMVp3NFBkXw?oc=5` — Integrating Ukraine's defence industry into the EU defence industrial base - research.europarl.europa.eu
-  7. `link:https://news.google.com/rss/articles/CBMivgFBVV95cUxON2Q1bGhVdTFKZ0hpSTZ1UGE2RmZGenVEZUpnb2VRYVMzQldsNkgydVdmbjluaWV6WktWMVprRF9XWmc3VXAwQTVyRDJLSkY0NW1lcXg4dmdfaEF5VG5RWEYtc2l4ei05M3p5YnFYZkkwckd6OF9heHBSRU5yd0dZTVgzYVRmQV9ZazVmMFVfY2l1c2NfQUl4SmZGQ25EZUJXZGtONkx0WTVHRmJ0dlZuaXhZZzJ2RWQ1eTVsbERn?oc=5` — Sofinnova closes €725 million fund to back European biotech expansion
-  8. `link:https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3J4Q2FlS095dEZ5cUlaTHFBZXUxcDhZMmRsbE9ZRXFEaWJOSllhZHNZYWdpNkVCTkdkZUZQNV95dHJ1S0JxN0FLS19TaXJpYTEwNFJ1U3AyRkNJZmFqdlNmaUpCVWhtc1NKX0xVVGotalZlRjM3QUVPdmhQVW5RaXpDaUZDYWxveE5lVW43NjM2VkhaUWw2bnhsZW9oaXU0VFVLUVVZMHlvWXJV?oc=5` — French Ardian raises over $1 billion to invest in semiconductor makers
-  - … plus 11 more in the package manifest
+- Assigned unresolved records: **0**
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
