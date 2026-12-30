@@ -1,0 +1,1646 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261230T082944Z-11411bb14213",
+  "results": [
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTRVOUhYZ1RjSzd5WUhEOHM4NGt6bE9PY3VJRjdibGk5SF8yOGFHNnhyanBoTDFKYUV6c3F0OXlEemZlTFhURGlLUmpnelJEUGpaelFvdkRqQ0cxbGkwc0MyWURqNHRIaWIxTnNtT0thLTI1V2w1QWR3WUYyMUQzUEVMMlBuUDZQQU5Ia0xhRnpOdEZROHRzSnd3VQ?oc=5",
+      "source_hash": "7af49682",
+      "identity_hash": "188f1e8e05556a39",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTRVOUhYZ1RjSzd5WUhEOHM4NGt6bE9PY3VJRjdibGk5SF8yOGFHNnhyanBoTDFKYUV6c3F0OXlEemZlTFhURGlLUmpnelJEUGpaelFvdkRqQ0cxbGkwc0MyWURqNHRIaWIxTnNtT0thLTI1V2w1QWR3WUYyMUQzUEVMMlBuUDZQQU5Ia0xhRnpOdEZROHRzSnd3VQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title and Politico date search matched the Kate Tarczyńska byline and article passage in Muck Rack; Politico domain blocked."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Finnish President's Office press release 78/2026, 28 December, gives the same acknowledgement and full official account of the call."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "bibliographic_listing",
+            "url": "https://muckrack.com/media-outlet/politico-eu-podcasts",
+            "title": "POLITICO Europe: Putin admits missile in Finnish airspace was Russian",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_statement",
+            "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+            "title": "President Stubb in telephone conversation with President Putin",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matched title, outlet, date and byline via Muck Rack and the publisher's LinkedIn listing; read the complete Finnish presidential release underlying the report. Publisher full article inaccessible; no claim of independent verification of Russia's explanation."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_RI_BRIDGE",
+        "reason": "The diplomatic acknowledgement and investigation are real, but neither the reported event nor its official account establishes a new research, technological-industrial capability, procurement or innovation measure. Further security measures were undecided."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Finland receives Russian acknowledgement of an airspace violation",
+      "reader_what": "Finland's president reported that Putin acknowledged Russian responsibility for a missile entering Finnish airspace.",
+      "reader_why": "",
+      "reader_more": "The Finnish presidency requested a full account and cooperation with the investigation. The stated technical explanation is attributed to Putin. The announcement does not contain a specific R&I or industrial capability action.",
+      "deep_analysis": {
+        "work_kind": "Diplomatic news report",
+        "research_question": "",
+        "main_finding": "Finland's president reported that Putin acknowledged Russian responsibility for a missile entering Finnish airspace.",
+        "method_or_basis": "Publisher article identity listing and official Finnish presidential statement dated 28 December 2026.",
+        "qualification": "The explanation of technical failure is an attributed claim; the investigation and decisions on further measures remain open.",
+        "radar_relevance": "The diplomatic acknowledgement and investigation are real, but neither the reported event nor its official account establishes a new research, technological-industrial capability, procurement or innovation measure. Further security measures were undecided.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiswFBVV95cUxQekdhVzlOT3puZXdPUzZ5NFF1aENoTS05SVNBMTBVRUE5WnVWTmt0SVhOWmZhY2NPSWRBU2NOVUpGLUZ3a0xiWVhzVWNnY1FGR3NLdnlRMGRuYjE2bkZpb2xfcjhqR21qOWUtZDQ3Vk83ZEF3SnpXbGRQWUNMZjhnZ0E1V3pGd3hOa3NJRE9FX1NhMWY5WVJ3by1OS3p2UXZMR2RvdmRrWmRjTjFfS0k5cFNCUQ?oc=5",
+      "source_hash": "0bbbddb7",
+      "identity_hash": "98cc7360b866ee7e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMiswFBVV95cUxQekdhVzlOT3puZXdPUzZ5NFF1aENoTS05SVNBMTBVRUE5WnVWTmt0SVhOWmZhY2NPSWRBU2NOVUpGLUZ3a0xiWVhzVWNnY1FGR3NLdnlRMGRuYjE2bkZpb2xfcjhqR21qOWUtZDQ3Vk83ZEF3SnpXbGRQWUNMZjhnZ0E1V3pGd3hOa3NJRE9FX1NhMWY5WVJ3by1OS3p2UXZMR2RvdmRrWmRjTjFfS0k5cFNCUQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Searched headline variants 'Europe's AI winners' and cybersecurity stocks; opened Euronews matching Piero Cingari article, 28 December 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/12/28/europes-unexpected-ai-winners-3-cybersecurity-stocks-that-soared-by-up-to-288",
+            "title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288%",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read publisher's article sections on demand drivers and European cybersecurity firms; the scanner headline is a shortened version."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_GENERIC_MARKET_COVERAGE",
+        "reason": "The article mainly reviews equity performance and analyst expectations; it does not identify a new European R&I investment, capacity commitment, research programme, or innovation-policy action attributable to this record. Revenue and order growth are commercial context rather than a new system-level development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European cybersecurity stocks rallied amid AI security concerns",
+      "reader_what": "Euronews described strong stock gains for three European cybersecurity companies and growing security demand.",
+      "reader_why": "",
+      "reader_more": "The article links investor enthusiasm to AI-enabled threats and demand for stronger security. It includes sales and order data and an analyst forecast. It is principally a market retrospective, not verification of a new R&I measure.",
+      "deep_analysis": {
+        "work_kind": "Financial market journalism",
+        "research_question": "",
+        "main_finding": "Euronews described strong stock gains for three European cybersecurity companies and growing security demand.",
+        "method_or_basis": "Euronews reporting on market performance, corporate earnings and analyst commentary.",
+        "qualification": "Share prices and demand forecasts do not establish realised research or technological capacity growth.",
+        "radar_relevance": "The article mainly reviews equity performance and analyst expectations; it does not identify a new European R&I investment, capacity commitment, research programme, or innovation-policy action attributable to this record. Revenue and order growth are commercial context rather than a new system-level development.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitgFBVV95cUxONnhQcUs4c19IbF83SG9kQVRjb3V3YjVqcHNhYUJKelBydHliNGhSRVpkNVZYUGpnWTBQbV9xMDcxd2pxSjRncHNDU1BVUFZYVzFmN0xjMlYyNTliSkVramRLcDhubFhzTEMzVGZHbjdzaloyeExYMzlIM0RNaXJIQmVnSE9vSmNzenZPRFdHOHVxb3M2elVtcWpoMGJYdHRGenYyVG10NUVYd3RQYWF1eEVNUVV2UQ?oc=5",
+      "source_hash": "b7aeecb1",
+      "identity_hash": "45b56971b635e3a0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMitgFBVV95cUxONnhQcUs4c19IbF83SG9kQVRjb3V3YjVqcHNhYUJKelBydHliNGhSRVpkNVZYUGpnWTBQbV9xMDcxd2pxSjRncHNDU1BVUFZYVzFmN0xjMlYyNTliSkVramRLcDhubFhzTEMzVGZHbjdzaloyeExYMzlIM0RNaXJIQmVnSE9vSmNzenZPRFdHOHVxb3M2elVtcWpoMGJYdHRGenYyVG10NUVYd3RQYWF1eEVNUVV2UQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search recovered EUobserver's Fred Byrne article dated 28 December; opened substantive publicly displayed article text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_substantive_text",
+            "url": "https://euobserver.com/261504/what-might-2027-bring-ai-fears-may-push-eu-regulators-to-hit-harder-against-big-tech/",
+            "title": "[What might 2027 bring?] AI fears may push EU regulators to hit harder against Big Tech",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read publisher's opening analysis, GDPR/DMA/DSA enforcement discussion and existing enforcement cases; did not access subscriber-only remainder."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_NEW_DEVELOPMENT",
+        "reason": "The article is a prospective opinion/reporting piece about possible stronger enforcement in 2027, not a new R&I rule or enforcement decision. Its examples concern existing digital-law enforcement and consumer harms; it does not establish a new change to European AI research or industrial capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AI fears could prompt stronger EU digital-law enforcement",
+      "reader_what": "EUobserver anticipates tougher enforcement but identifies divided oversight and political resistance as continuing barriers.",
+      "reader_why": "",
+      "reader_more": "The article discusses enforcement of existing digital laws and quotes regulatory experts. It cites previous or ongoing cases, rather than reporting a new regulatory action for AI R&I. The prediction is not an implemented change.",
+      "deep_analysis": {
+        "work_kind": "Forward-looking policy commentary",
+        "research_question": "",
+        "main_finding": "EUobserver anticipates tougher enforcement but identifies divided oversight and political resistance as continuing barriers.",
+        "method_or_basis": "Publisher's substantive text and quoted legal experts, published 28 December 2026.",
+        "qualification": "Forecast of possible future enforcement, not a confirmed new action.",
+        "radar_relevance": "The article is a prospective opinion/reporting piece about possible stronger enforcement in 2027, not a new R&I rule or enforcement decision. Its examples concern existing digital-law enforcement and consumer harms; it does not establish a new change to European AI research or industrial capability.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+      "source_hash": "cb162fe0",
+      "identity_hash": "44c4ef3fec7ff674",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title matched original Bloomberg report in archive and byline profile; opened updated Bloomberg Law version (Albertina Torsoli; 27 December 23:35 UTC) and same Bloomberg report syndicated by The Edge."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Original Bloomberg URL inaccessible but Bloomberg Law publisher copy quotes company's emailed incident statement; The Edge carries matching updated report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_substantive_text",
+            "url": "https://news.bloomberglaw.com/business-and-practice/frances-mistral-ai-says-it-was-hit-by-cyberattack-in-november",
+            "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+            "evidence_used": true
+          },
+          {
+            "kind": "syndicated_same_report",
+            "url": "https://theedgemalaysia.com/node/831128",
+            "title": "France’s Mistral AI says it was hit by cyberattack in November",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original headline referenced AFP; the same journalist's updated report uses the company's own statement. Mistral's public status listing did not provide a matching substantive disclosure."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_RI_CAPABILITY_CHANGE",
+        "reason": "A reported cyber incident at a strategically relevant AI firm is real, but the available same-report coverage says it was contained and affected isolated environments. It provides no evidence of research losses, sustained compute disruption, IP compromise or a material European AI capability change."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Mistral AI disclosed a contained November security incident",
+      "reader_what": "Mistral reported that a November cyber incident affected some isolated computing environments and was contained.",
+      "reader_why": "",
+      "reader_more": "The firm said affected credentials were revoked and environments shut down. Customers affected were being contacted. The report does not quantify any lasting impact on European research or AI development.",
+      "deep_analysis": {
+        "work_kind": "Company incident news report",
+        "research_question": "",
+        "main_finding": "Mistral reported that a November cyber incident affected some isolated computing environments and was contained.",
+        "method_or_basis": "Bloomberg reporting on emailed company statement and same-report syndication.",
+        "qualification": "Containment and investigation are company-reported; longer-term effects are not independently established.",
+        "radar_relevance": "A reported cyber incident at a strategically relevant AI firm is real, but the available same-report coverage says it was contained and affected isolated environments. It provides no evidence of research losses, sustained compute disruption, IP compromise or a material European AI capability change.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ld3EzWHBfd281S3NaZEo3SExEcnlKQjBzRnlMZEJ0UzhLMjBuYko0ai0zTmpUUWx1WGZMZHhVQXV1bTREQXIzLVN3dDVfSHFXNTR6amYyVWRJaGZtX0ZF?oc=5",
+      "source_hash": "56751e54",
+      "identity_hash": "ce95e583d8d704b2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ld3EzWHBfd281S3NaZEo3SExEcnlKQjBzRnlMZEJ0UzhLMjBuYko0ai0zTmpUUWx1WGZMZHhVQXV1bTREQXIzLVN3dDVfSHFXNTR6amYyVWRJaGZtX0ZF?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Search recovered Nature article s41612-026-01623-1; HTML open failed but publisher PDF opened, including title/authors, methods and conclusions."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Publisher PDF identifies DOI 10.1038/s41612-026-01623-1 and npj Climate and Atmospheric Science 9:278 (2026)."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.nature.com/articles/s41612-026-01623-1.pdf",
+            "title": "Skillful 20-year predictions of the European summer climate",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read the publisher PDF title page, methodology and concluding limitations. Daniel Krieger, Joaquim G. Pinto and Wolfgang A. Müller; doi 10.1038/s41612-026-01623-1."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE_DOMAIN_CLIMATE_STUDY",
+        "reason": "C: no dateable new R&I system or capacity action. A routes 1–3: the object is physical climate variability in Europe, not its R&I strategic position, R&I trajectory or R&I system mechanism. B: extends a domain-specific climate prediction ensemble and skill assessment, not a transferable foresight or R&I-intelligence method."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Skillful 20-year predictions of the European summer climate",
+          "authors": [
+            "Daniel Krieger",
+            "Joaquim G. Pinto",
+            "Wolfgang A. Müller"
+          ],
+          "source": "npj Climate and Atmospheric Science",
+          "type": "journal article"
+        },
+        "unset": [],
+        "reason": "Publisher PDF title page identifies article, authors and journal; Nature is the publisher platform."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Ocean conditions extend some European summer climate predictability",
+      "reader_what": "A 20-year climate hindcast ensemble found localized predictive skill beyond ten years when ocean conditions were initialized.",
+      "reader_why": "",
+      "reader_more": "The study links persistent North Atlantic ocean-temperature signals to European summer circulation and temperature. It tests a climate-model ensemble against observations. Its single-model result needs independent model testing before operational use.",
+      "deep_analysis": {
+        "work_kind": "Climate modelling research article",
+        "research_question": "",
+        "main_finding": "A 20-year climate hindcast ensemble found localized predictive skill beyond ten years when ocean conditions were initialized.",
+        "method_or_basis": "16-member initialized 20-year prediction ensemble with comparisons against uninitialized model simulations and ERA5 observations.",
+        "qualification": "Localized skill in one model, not an operational forecast or validated general foresight method.",
+        "radar_relevance": "C: no dateable new R&I system or capacity action. A routes 1–3: the object is physical climate variability in Europe, not its R&I strategic position, R&I trajectory or R&I system mechanism. B: extends a domain-specific climate prediction ensemble and skill assessment, not a transferable foresight or R&I-intelligence method.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMibEFVX3lxTE0tNVZHWk1qdm1DcXRQYlJteVAwT2xwR3ZTekdVOHBGSzFhV0FJZERqMWM2X0oxQXFHeXc0OHYwQndCRXdOYXI2N1JVbXktNlViVHNoNF9JQjV0STBvS0xVS2hwWkRPMVp3NFBkXw?oc=5",
+      "source_hash": "59e543d2",
+      "identity_hash": "87d4e9e01f13c09d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMibEFVX3lxTE0tNVZHWk1qdm1DcXRQYlJteVAwT2xwR3ZTekdVOHBGSzFhV0FJZERqMWM2X0oxQXFHeXc0OHYwQndCRXdOYXI2N1JVbXktNlViVHNoNF9JQjV0STBvS0xVS2hwWkRPMVp3NFBkXw?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search recovered European Parliament Research briefing EPRS_BRI(2026)797050, Sebastian Clapp, 20 November 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened official EPRS briefing; read overview, EU capacity and cooperation instruments, funding and integration barriers."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)797050",
+            "title": "Integrating Ukraine's defence industry into the EU defence industrial base",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official EPRS briefing identity and substantive analysis verified. Retarget C to A because this is an analytical evidence product."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "A Routes 1 and 2: the EPRS analytical briefing directly examines EU-Ukraine strategic technological/defence-industrial integration, industrial capacity, research cooperation, financing and constraints. It is substantive European strategic R&I evidence rather than a fresh action simply because published recently."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Integrating Ukraine's defence industry into the EU defence industrial base",
+          "authors": [
+            "Sebastian Clapp"
+          ],
+          "source": "European Parliamentary Research Service",
+          "type": "briefing"
+        },
+        "unset": [],
+        "reason": "Official document identifies Sebastian Clapp, Members' Research Service, EPRS briefing on 20 November 2026."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU–Ukraine defence industrial cooperation could strengthen innovation capacity",
+      "reader_what": "EPRS finds that European investment and manufacturing could complement Ukrainian technologies and innovation, but integration barriers remain.",
+      "reader_why": "Joint research and industrial production can combine complementary capabilities, while procurement, finance and intellectual property constraints limit integration.",
+      "reader_more": "The briefing reviews EU industrial capacity and existing cooperation through SAFE, EDIP and the European Defence Fund. It describes possible joint production and technology transfer. Fragmented demand, regulation, financing and intellectual-property concerns still impede durable integration.",
+      "deep_analysis": {
+        "work_kind": "European Parliament analytical briefing",
+        "research_question": "",
+        "main_finding": "EPRS finds that European investment and manufacturing could complement Ukrainian technologies and innovation, but integration barriers remain.",
+        "method_or_basis": "EPRS synthesis of industrial statistics, EU policy instruments, Ukrainian production evidence and expert analysis.",
+        "qualification": "The potential gains are an analytical assessment, not measured effects; sustained integration depends on financing, coordination and regulation.",
+        "radar_relevance": "A Routes 1 and 2: the EPRS analytical briefing directly examines EU-Ukraine strategic technological/defence-industrial integration, industrial capacity, research cooperation, financing and constraints. It is substantive European strategic R&I evidence rather than a fresh action simply because published recently.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.dual_use",
+          "actor": {
+            "name": "European Parliamentary Research Service",
+            "class": "eu_body"
+          },
+          "mechanism": "integrates",
+          "direction": "becomes_conditional",
+          "status": "operating",
+          "status_date": "2026-11-20",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "EPRS assesses EU–Ukraine defence industrial integration as offering complementary technology and manufacturing capabilities, conditional on financing and coordinated procurement.",
+          "qualification": "The potential gains are an analytical assessment, not measured effects; sustained integration depends on financing, coordination and regulation.",
+          "confidence": "high",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivgFBVV95cUxON2Q1bGhVdTFKZ0hpSTZ1UGE2RmZGenVEZUpnb2VRYVMzQldsNkgydVdmbjluaWV6WktWMVprRF9XWmc3VXAwQTVyRDJLSkY0NW1lcXg4dmdfaEF5VG5RWEYtc2l4ei05M3p5YnFYZkkwckd6OF9heHBSRU5yd0dZTVgzYVRmQV9ZazVmMFVfY2l1c2NfQUl4SmZGQ25EZUJXZGtONkx0WTVHRmJ0dlZuaXhZZzJ2RWQ1eTVsbERn?oc=5",
+      "source_hash": "85f77277",
+      "identity_hash": "9c20bec7c4ecdcd4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMivgFBVV95cUxON2Q1bGhVdTFKZ0hpSTZ1UGE2RmZGenVEZUpnb2VRYVMzQldsNkgydVdmbjluaWV6WktWMVprRF9XWmc3VXAwQTVyRDJLSkY0NW1lcXg4dmdfaEF5VG5RWEYtc2l4ei05M3p5YnFYZkkwckd6OF9heHBSRU5yd0dZTVgzYVRmQV9ZazVmMFVfY2l1c2NfQUl4SmZGQ25EZUJXZGtONkx0WTVHRmJ0dlZuaXhZZzJ2RWQ1eTVsbERn?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Reuters title/date matched; Reuters direct open failed but Euronext carries the same Reuters report by Bhanvi Satija, 16 Nov 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened Sofinnova official 16 November fund-close announcement, including Europe focus, portfolio and EIF-managed ETCI backing."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_same_report",
+            "url": "https://live.euronext.com/en/financial-news/sofinnova-closes-eu725-million-fund-back-european-biotech-expansion",
+            "title": "Sofinnova closes €725 million fund to back European biotech expansion",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_announcement",
+            "url": "https://sofinnovapartners.com/news/sofinnova-partners-closes-725m-crossover-ii-fund",
+            "title": "Sofinnova Partners closes €725M Crossover II Fund",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Same Reuters article read via licensed financial-news syndication, corroborated with original fund manager announcement."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_STRATEGIC_INNOVATION_FINANCE",
+        "reason": "The final close of a dedicated €725m growth-capital fund is a dateable financing development for European biotech and medtech commercialisation, supported by the manager's announcement and Reuters's same-report syndication."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Sofinnova closes €725m biotech growth fund",
+      "reader_what": "Sofinnova closed a €725 million fund focused primarily on European biotech and medtech companies approaching commercialisation.",
+      "reader_why": "Growth capital bridges late-stage development and commercialisation for European life-sciences companies.",
+      "reader_more": "The fund is designed to bridge private venture investing and public markets. Sofinnova expects to support about 15 firms and has already backed three. The European Tech Champions Initiative, managed by EIF, backs the fund.",
+      "deep_analysis": {
+        "work_kind": "Fund close / current development",
+        "research_question": "",
+        "main_finding": "Sofinnova closed a €725 million fund focused primarily on European biotech and medtech companies approaching commercialisation.",
+        "method_or_basis": "Reuters interview and fund manager announcement, 16 November 2026.",
+        "qualification": "The €725m fund close is confirmed; future investments and improved commercial outcomes are not yet established.",
+        "radar_relevance": "The final close of a dedicated €725m growth-capital fund is a dateable financing development for European biotech and medtech commercialisation, supported by the manager's announcement and Reuters's same-report syndication.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.venture_capital",
+          "actor": {
+            "name": "Sofinnova Partners",
+            "class": "company"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-11-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "Sofinnova announced the final close of its €725 million Crossover II fund primarily targeting European life-sciences growth companies.",
+          "qualification": "The €725m fund close is confirmed; future investments and improved commercial outcomes are not yet established.",
+          "confidence": "high",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3J4Q2FlS095dEZ5cUlaTHFBZXUxcDhZMmRsbE9ZRXFEaWJOSllhZHNZYWdpNkVCTkdkZUZQNV95dHJ1S0JxN0FLS19TaXJpYTEwNFJ1U3AyRkNJZmFqdlNmaUpCVWhtc1NKX0xVVGotalZlRjM3QUVPdmhQVW5RaXpDaUZDYWxveE5lVW43NjM2VkhaUWw2bnhsZW9oaXU0VFVLUVVZMHlvWXJV?oc=5",
+      "source_hash": "b4d5423b",
+      "identity_hash": "7f303ad78362a625",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3J4Q2FlS095dEZ5cUlaTHFBZXUxcDhZMmRsbE9ZRXFEaWJOSllhZHNZYWdpNkVCTkdkZUZQNV95dHJ1S0JxN0FLS19TaXJpYTEwNFJ1U3AyRkNJZmFqdlNmaUpCVWhtc1NKX0xVVGotalZlRjM3QUVPdmhQVW5RaXpDaUZDYWxveE5lVW43NjM2VkhaUWw2bnhsZW9oaXU0VFVLUVVZMHlvWXJV?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Reuters article title matched 9 Nov 2026; opened exact syndicated Reuters report at Euronext after Reuters direct URL was inaccessible."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened Ardian announcement and located press release PDF confirming €1bn, approximately €700m fund commitments and co-investments, Europe focus."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_same_report",
+            "url": "https://live.euronext.com/en/financial-news/french-ardian-raises-over-1-billion-invest-semiconductor-makers",
+            "title": "French Ardian raises over $1 billion to invest in semiconductor makers",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_announcement",
+            "url": "https://www.ardian.com/news-insights/press-releases/ardian-raises-eur1-billion-one-first-private-equity-platforms",
+            "title": "Ardian raises €1 billion for one of the first private equity platforms dedicated to the semiconductor value chain",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Primary fund manager announcement plus full same Reuters report; not a claim that the entire amount has already gone to European firms."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_STRATEGIC_INDUSTRIAL_FINANCE",
+        "reason": "A new, dedicated semiconductor investment platform with €1bn raised and a European focus is a substantive strategic technology-financing event; both Reuters and Ardian's official disclosure verify it."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Ardian raises €1bn for semiconductor investment",
+      "reader_what": "Ardian raised €1 billion for a semiconductor investment platform targeting the value chain, with a European focus.",
+      "reader_why": "Dedicated growth financing can support semiconductor suppliers across equipment, materials, software and manufacturing.",
+      "reader_more": "The platform combines roughly €700 million of fund commitments with co-investment. It targets scalable businesses across the semiconductor value chain, mainly in Europe but also globally. Actual allocation and industrial outcomes will depend on future investments.",
+      "deep_analysis": {
+        "work_kind": "Strategic technology investment announcement",
+        "research_question": "",
+        "main_finding": "Ardian raised €1 billion for a semiconductor investment platform targeting the value chain, with a European focus.",
+        "method_or_basis": "Ardian's official November 9 press release and Reuters report.",
+        "qualification": "The €1bn raised includes co-investments; not all funds are earmarked exclusively for Europe or already deployed.",
+        "radar_relevance": "A new, dedicated semiconductor investment platform with €1bn raised and a European focus is a substantive strategic technology-financing event; both Reuters and Ardian's official disclosure verify it.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.strategic_investment",
+          "actor": {
+            "name": "Ardian",
+            "class": "company"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-11-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "Ardian announced €1 billion raised for a Europe-focused semiconductor value-chain investment platform.",
+          "qualification": "The €1bn raised includes co-investments; not all funds are earmarked exclusively for Europe or already deployed.",
+          "confidence": "high",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTRkaVZ6R1RYU2tQc0EwOEVkT2l0elE1dFpMU2lBUzF5WG9ySEtSRlNULUJPRk51bmtqTTF6dTNLRWl1UUVNTGxrSFhaQjc4cWgyWjV4U2ZHdUl4WEczUWlLUVRxQ1poa1VjRXMzNmdZSzZ2Y0hhbl9vcG9DYU9BY096Y1R3bVB5QnpaaWJtOFZiZzZDbzRKbm40c2dKV3J2UmxrM0pmWEtRTlNOWTNWbjFOalEzUQ?oc=5",
+      "source_hash": "7794f2d8",
+      "identity_hash": "9c9481cb77509757",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTRkaVZ6R1RYU2tQc0EwOEVkT2l0elE1dFpMU2lBUzF5WG9ySEtSRlNULUJPRk51bmtqTTF6dTNLRWl1UUVNTGxrSFhaQjc4cWgyWjV4U2ZHdUl4WEczUWlLUVRxQ1poa1VjRXMzNmdZSzZ2Y0hhbl9vcG9DYU9BY096Y1R3bVB5QnpaaWJtOFZiZzZDbzRKbm40c2dKV3J2UmxrM0pmWEtRTlNOWTNWbjFOalEzUQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title recovered Bloomberg RSS item by Nil Codina Martinez, dated 29 Dec 2026, in RSSAmp and Varta; original article URL matched."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Search title + Nil Codina Martinez + Bloomberg 2026 recovered the same dated market-feed entry."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Opened matching Bloomberg canonical URL https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves; inaccessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Opened same-date Reuters market coverage verifying an eight-session advance with broader sector and market context; exact Bloomberg RSS excerpt specifies AI sentiment."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_rss_excerpt",
+            "url": "https://rssamp.com/bloomberg-markets",
+            "title": "Bloomberg Markets RSS feed: European Stocks Close In on Record High as AI Sentiment Improves",
+            "evidence_used": true
+          },
+          {
+            "kind": "independent_event_reporting",
+            "url": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/",
+            "title": "STOXX 600 closes flat but marks longest winning streak in 19 months",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bloomberg original full article could not be opened; same-story publisher RSS excerpt establishes identity and core subject, directly read on RSS aggregator, and Reuters full article substantiates the actual market event. No inference about unobserved Bloomberg body."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_GENERIC_MARKET_COVERAGE",
+        "reason": "The verified Bloomberg feed describes one trading session and global AI sentiment, corroborated by substantive Reuters coverage of the same day's market rally. It establishes no new European R&I investment, capacity, industrial strategy, research or technology policy change."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European equity indices extended a year-end rally",
+      "reader_what": "Bloomberg reported an eighth session of gains in European equities amid global AI-related market sentiment.",
+      "reader_why": "",
+      "reader_more": "Reuters corroborated the eight-session streak but highlighted broader market drivers. The available Bloomberg material describes equity-price moves rather than changes in research or production. The full original Bloomberg article was inaccessible.",
+      "deep_analysis": {
+        "work_kind": "Daily financial market journalism",
+        "research_question": "",
+        "main_finding": "Bloomberg reported an eighth session of gains in European equities amid global AI-related market sentiment.",
+        "method_or_basis": "Matching Bloomberg RSS item and independent Reuters same-day market reporting.",
+        "qualification": "The original Bloomberg full article was inaccessible; market movements do not establish R&I capacity or financing commitments.",
+        "radar_relevance": "The verified Bloomberg feed describes one trading session and global AI sentiment, corroborated by substantive Reuters coverage of the same day's market rally. It establishes no new European R&I investment, capacity, industrial strategy, research or technology policy change.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5",
+      "source_hash": "7537189e",
+      "identity_hash": "c6244389376e06e5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title and time 29 Dec 2026 15:06 UTC matched Bloomberg Technology item 6430791, plus substantive Investing.com account explicitly attributing to Bloomberg."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Opened the canonical Bloomberg URL https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns; inaccessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Opened independently reported Reuters 28 December article (Euronext syndication) confirming TIM dropped its board review and the bid was unlikely; official confirmation not located."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_excerpt",
+            "url": "https://www.analyzednews.com/?origin=Bloomberg+Technology",
+            "title": "Bloomberg Technology feed: Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+            "evidence_used": false
+          },
+          {
+            "kind": "substantive_report_attribution",
+            "url": "https://www.investing.com/news/world-news/italy-drops-eu-ai-data-center-bid-amid-demand-concerns--bloomberg-93CH-5106341",
+            "title": "Italy drops EU AI data center bid amid demand concerns - Bloomberg",
+            "evidence_used": true
+          },
+          {
+            "kind": "independent_reporting",
+            "url": "https://live.euronext.com/en/financial-news/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say",
+            "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Verified original identity via archive; read full substantial attributable account in Investing.com and corroborating Reuters interview-based reporting. Treat cancellation as reported, not formally confirmed."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "C",
+        "reason_code": "C_REPORTED_COMPUTE_BID_WITHDRAWAL",
+        "reason": "A reported decision not to bid for EU AI gigafactory funding is directly relevant to expected geographical distribution of European frontier compute and investment. Bloomberg's report and independent Reuters reporting corroborate a troubled bid, but the final non-submission remains attributed to unnamed sources and not officially confirmed."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Italy's EU AI gigafactory bid reportedly dropped",
+      "reader_what": "Bloomberg reported Italy's consortium would not submit an EU AI gigafactory bid because of uncertain demand.",
+      "reader_why": "A non-submission would reduce Italy's immediate opportunity to host EU-supported frontier AI computing infrastructure.",
+      "reader_more": "The project was part of an EU competition intended to expand AI compute access. Reuters separately reported that TIM cancelled a board review, amid concerns about investment returns. No official confirmation of the eventual submission outcome was recovered.",
+      "deep_analysis": {
+        "work_kind": "Reported infrastructure bid withdrawal",
+        "research_question": "",
+        "main_finding": "Bloomberg reported Italy's consortium would not submit an EU AI gigafactory bid because of uncertain demand.",
+        "method_or_basis": "Bloomberg-attributed substantive report and independent Reuters article citing people familiar with the matter.",
+        "qualification": "Withdrawal and rationale are sourced to unnamed people; final submission outcome and effects on EU aggregate compute capacity are not verified.",
+        "radar_relevance": "A reported decision not to bid for EU AI gigafactory funding is directly relevant to expected geographical distribution of European frontier compute and investment. Bloomberg's report and independent Reuters reporting corroborate a troubled bid, but the final non-submission remains attributed to unnamed sources and not officially confirmed.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "compute.gigafactory",
+          "actor": {
+            "name": "Italian AI gigafactory consortium",
+            "class": "other"
+          },
+          "mechanism": "builds",
+          "direction": "contracts",
+          "status": "abandoned",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "IT"
+            ]
+          },
+          "kind": "action",
+          "text": "Bloomberg reported that the Italian consortium decided not to submit its EU AI gigafactory funding bid; final non-submission was not officially confirmed.",
+          "qualification": "Withdrawal and rationale are sourced to unnamed people; final submission outcome and effects on EU aggregate compute capacity are not verified.",
+          "confidence": "medium",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
+      "source_hash": "2d4ec233",
+      "identity_hash": "e3ae6652aca978d1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title recovered matching Reuters report dated 29 December 2026 and opened its full publisher text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Searched ministry/supplier procurement announcement; Yle opened and independently reported Defence Ministry announcement and authorisation, confirming Dutch supplier and €80m."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+            "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
+            "evidence_used": true
+          },
+          {
+            "kind": "independent_reporting",
+            "url": "https://yle.fi/a/74-20264335",
+            "title": "Finland buying €80m anti-drone radar system",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Reuters publisher text read and Yle reporting on the Defence Ministry announcement corroborates procurement, amount and European supplier; no assertion of deployment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_CROSS_BORDER_TECH_CAPABILITY_PROCUREMENT",
+        "reason": "The new €80m Finnish procurement of Dutch-designed counter-drone detection technology is a concrete EU cross-border strategic industrial and defence-capability development, not merely a generic military or diplomatic headline. The minister explicitly linked it to capability building."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Finland authorises €80m European counter-drone technology procurement",
+      "reader_what": "Finland authorised procurement of an €80 million Dutch radar system to enhance drone-detection capability.",
+      "reader_why": "Cross-border European procurement creates demand for European-developed detection technology and supports national defence capability.",
+      "reader_more": "The Finnish defence minister described it as part of broader efforts to improve protection against modern aerial threats. Yle confirmed the contract and the European supplier. The announcement does not establish that the systems have yet been installed or their performance measured.",
+      "deep_analysis": {
+        "work_kind": "Strategic technology procurement announcement",
+        "research_question": "",
+        "main_finding": "Finland authorised procurement of an €80 million Dutch radar system to enhance drone-detection capability.",
+        "method_or_basis": "Reuters and Yle direct reporting of Finnish Defence Ministry announcement dated 29 December 2026.",
+        "qualification": "Procurement authorisation is established, not delivery, verified performance or new research expenditure.",
+        "radar_relevance": "The new €80m Finnish procurement of Dutch-designed counter-drone detection technology is a concrete EU cross-border strategic industrial and defence-capability development, not merely a generic military or diplomatic headline. The minister explicitly linked it to capability building.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.drone_capability",
+          "actor": {
+            "name": "Finnish Ministry of Defence",
+            "class": "member_state"
+          },
+          "mechanism": "procures",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "FI"
+            ]
+          },
+          "kind": "action",
+          "text": "Finland authorised an approximately €80 million radar-system procurement from a Dutch supplier intended to strengthen counter-drone detection capability.",
+          "qualification": "Procurement authorisation is established, not delivery, verified performance or new research expenditure.",
+          "confidence": "high",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us",
+      "source_hash": "3a62401b",
+      "identity_hash": "cb00d319a1d9d904",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us; matching publisher text was read. Package also includes substantial matching publisher text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened EY Germany 29 Dec 2026 primary analytical release, valuation cutoff 24 Dec. Verified top-100 regional counts and share, sector data and explicit innovation-financing interpretation."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us",
+            "title": "World's most valuable companies: How does Europe compare with the US?",
+            "evidence_used": true
+          },
+          {
+            "kind": "primary_analytical_release",
+            "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026",
+            "title": "KI-Boom zementiert die Vormachtstellung der US-Konzerne – Europas Industrie hat ihre Chance aber noch nicht verspielt",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching Euronews article (Doloresz Katanich) and package text, then EY primary analytical release. The evidence product is market capitalisation, not R&D inputs or innovation performance."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_STRATEGIC_FINANCIAL_CONTEXT_BORDERLINE",
+        "reason": "A Route 2 borderline: not a daily market move, but a comparable underlying EY structural market-capitalisation analysis linking Europe's declining representation to the AI-led global technology landscape and growth-financing challenges. Valuations are indirect proxies and the data are not restricted to R&I or EU countries; human review is appropriate."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe's representation among global corporate market leaders is shrinking",
+      "reader_what": "EY found European firms fell from 18 to 16 of the world's 100 highest-valued companies in 2026.",
+      "reader_why": "The valuation comparison contextualises European technology scale-up financing challenges, though it does not measure R&D or innovation directly.",
+      "reader_more": "European firms' combined share of the top 100's value fell from 8.4% to 6.6%. EY links the divergence to AI-related growth and highlights European expansion-financing difficulties. The ranking includes non-EU European companies, and stock market values fluctuate.",
+      "deep_analysis": {
+        "work_kind": "News coverage of structural corporate valuation analysis",
+        "research_question": "",
+        "main_finding": "EY found European firms fell from 18 to 16 of the world's 100 highest-valued companies in 2026.",
+        "method_or_basis": "EY semiannual global top-100 listed-company market-capitalisation comparison, as of 24 December 2026, versus prior year-end.",
+        "qualification": "Market values and company counts are not direct R&I metrics; the broad European geography includes non-EU countries, and financing causation is EY's interpretation.",
+        "radar_relevance": "A Route 2 borderline: not a daily market move, but a comparable underlying EY structural market-capitalisation analysis linking Europe's declining representation to the AI-led global technology landscape and growth-financing challenges. Valuations are indirect proxies and the data are not restricted to R&I or EU countries; human review is appropriate.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "actor": {
+            "name": "EY Germany",
+            "class": "company"
+          },
+          "mechanism": "measures",
+          "direction": "contracts",
+          "status": "delivered",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "EY's global top-100 listed-company analysis found European firms' combined market-value share fell to 6.6% from 8.4% a year earlier.",
+          "qualification": "Market values and company counts are not direct R&I metrics; the broad European geography includes non-EU countries, and financing causation is EY's interpretation.",
+          "confidence": "medium",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/29/would-you-trust-ai-to-invest-your-money-heres-who-pays-if-it-makes-a-mistake",
+      "source_hash": "595f83ef",
+      "identity_hash": "489ef49aa8baa098",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened https://www.euronews.com/2026/12/29/would-you-trust-ai-to-invest-your-money-heres-who-pays-if-it-makes-a-mistake; matching publisher text was read. Package includes substantive matching article text and live publisher confirms identity."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/12/29/would-you-trust-ai-to-invest-your-money-heres-who-pays-if-it-makes-a-mistake",
+            "title": "Would you trust AI to invest your money? Here's who pays if it makes a mistake",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read supplied substantial publisher text and opened matching Euronews page; article refers to FCA survey and existing/approved payment rules, rather than a new R&I measure."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_CONSUMER_FINANCE_EXPLAINER",
+        "reason": "The new UK survey concerns consumer willingness and financial loss protection, and the explainer discusses existing payment-law provisions and consumer safeguards. Although AI governance is mentioned, neither the survey nor the news story establishes a substantive change in the European R&I system, development capabilities or research governance; the new EU payment rules do not specifically address agent payments."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AI financial agents raise questions about consumer liability",
+      "reader_what": "Euronews explains uncertainty over liability when AI agents make financial decisions, drawing on a UK consumer survey.",
+      "reader_why": "",
+      "reader_more": "A survey of 667 UK adults explored willingness to delegate investment decisions and awareness of protections. The article explains consumer payment and investment liability, noting unresolved questions about AI agents. It does not report a new European AI R&I policy.",
+      "deep_analysis": {
+        "work_kind": "Consumer finance and regulatory explainer",
+        "research_question": "",
+        "main_finding": "Euronews explains uncertainty over liability when AI agents make financial decisions, drawing on a UK consumer survey.",
+        "method_or_basis": "Euronews coverage of UK FCA-commissioned survey, payment legislation and expert legal analysis.",
+        "qualification": "Consumer attitudes and explanations of liability do not measure technology innovation or establish a new R&I policy.",
+        "radar_relevance": "The new UK survey concerns consumer willingness and financial loss protection, and the explainer discusses existing payment-law provisions and consumer safeguards. Although AI governance is mentioned, neither the survey nor the news story establishes a substantive change in the European R&I system, development capabilities or research governance; the new EU payment rules do not specifically address agent payments.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou",
+      "source_hash": "182f569a",
+      "identity_hash": "92e7e2db79366c03",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou; matching publisher text was read. Opened matching Euronews article and read package's archived text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened official ASI and ESA announcements for 28 Dec 2026; both confirm six radar satellites delivered to orbit and explain system and applications. ASI confirms commissioning still to follow."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou",
+            "title": "Italy's Iride constellation adds six radar satellites launched from Kourou",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_announcement",
+            "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
+            "title": "IRIDE: lanciati i primi sei satelliti radar Nimbus con Vega-C",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_announcement",
+            "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+            "title": "Six radar satellites join Italy’s IRIDE",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Cross-checked Euronews reporting with primary ASI and ESA event statements; date is 28 December in both substantive press articles. ESA image-caption page separately lists a conflicting 26 December; main ESA/ASI event statements align on 28 December."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_RESEARCH_INFRASTRUCTURE_ADDITION",
+        "reason": "Successful deployment of six European-developed radar Earth-observation satellites is a concrete addition to EU-funded national space and research infrastructure; official ESA and ASI statements establish the orbit insertion and research/remote-sensing purpose."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Six radar satellites join Italy's IRIDE Earth observation system",
+      "reader_what": "Six Nimbus radar satellites reached orbit on 28 December, bringing the IRIDE system to 45 satellites in orbit.",
+      "reader_why": "The EU-funded system expands European Earth-observation infrastructure for high-resolution data, research and public-sector applications.",
+      "reader_more": "Italy's space agency owns IRIDE and ESA coordinates development. The six additions are the first group of Nimbus radar satellites. Verification and validation must be completed before the satellites enter operational service.",
+      "deep_analysis": {
+        "work_kind": "Research infrastructure launch announcement",
+        "research_question": "",
+        "main_finding": "Six Nimbus radar satellites reached orbit on 28 December, bringing the IRIDE system to 45 satellites in orbit.",
+        "method_or_basis": "Euronews reporting corroborated by the Italian Space Agency and European Space Agency official launch statements.",
+        "qualification": "Successful orbit insertion is verified; the six new satellites still require commissioning and validation before operational services.",
+        "radar_relevance": "Successful deployment of six European-developed radar Earth-observation satellites is a concrete addition to EU-funded national space and research infrastructure; official ESA and ASI statements establish the orbit insertion and research/remote-sensing purpose.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "actor": {
+            "name": "Italian Space Agency",
+            "class": "other"
+          },
+          "mechanism": "adds_capacity",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-28",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "IT"
+            ]
+          },
+          "kind": "action",
+          "text": "Six Nimbus radar Earth-observation satellites were delivered into orbit for Italy's IRIDE infrastructure, bringing its in-orbit total to 45.",
+          "qualification": "Successful orbit insertion is verified; the six new satellites still require commissioning and validation before operational services.",
+          "confidence": "high",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMifkFVX3lxTFBDRWtmNGtEb0I3aHlpb1lRVkNGRzFOb3JoZUNFdHhsMGVIYjVMTlRJeUk0ek9ZVTRlNC12VEFCUzNMRGNfS1dmSi03QjNUVmRTVDI3N1NCdFZtQU9hNXFVaEZRQXlSX0xtV2tBdk9zRzdqcEtoeXZ0VUdJWFVSdw?oc=5",
+      "source_hash": "62df6670",
+      "identity_hash": "9c38a2324fb8a186",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMifkFVX3lxTFBDRWtmNGtEb0I3aHlpb1lRVkNGRzFOb3JoZUNFdHhsMGVIYjVMTlRJeUk0ek9ZVTRlNC12VEFCUzNMRGNfS1dmSi03QjNUVmRTVDI3N1NCdFZtQU9hNXFVaEZRQXlSX0xtV2tBdk9zRzdqcEtoeXZ0VUdJWFVSdw?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title recovered the committee research publication and detailed executive summary with three named authors and December 2026 date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened European Parliament committee research site summary and followed full study link to EP Think Tank CASP_STU(2026)776038. Think Tank returned no usable body, PDF URL inaccessible; direct official summary contains methods, findings and recommendations."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_substantive_summary",
+            "url": "https://research4committees.blog/2026/12/17/publication-economies-of-scale-in-cross-border-cooperation-with-a-focus-on-european-groupings-of-territorial-cooperation-egtcs/",
+            "title": "[Publication] Economies of Scale in Cross-Border Cooperation – With a focus on European Groupings of Territorial Cooperation (EGTCs)",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document_identity",
+            "url": "https://www.europarl.europa.eu/thinktank/en/document/CASP_STU(2026)776038",
+            "title": "Economies of Scale in Cross-Border Cooperation",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Read official Research4Committees executive summary; full linked Think Tank study could not be opened substantively. The summary describes the actual study and supports a scope decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "OUT_OF_SCOPE_PUBLIC_SERVICE_COOPERATION",
+        "reason": "C: study publication does not establish a new substantive R&I action. A Routes 1–3: cross-border cooperation in routine public services is the object, not strategic research links, R&I-system states or research governance. Interreg funding and generic service capacity are discussed but not as a central research/innovation mechanism. B: survey and case-study design applies established methods, with no transferable futures-method advance."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Economies of Scale in Cross-Border Cooperation – With a focus on European Groupings of Territorial Cooperation (EGTCs)",
+          "authors": [
+            "Paula Salinas",
+            "Miriam Hortas",
+            "Pablo Tucat"
+          ],
+          "type": "study"
+        },
+        "unset": [],
+        "reason": "Committee research publication explicitly identifies study and its authors, removing navigation suffix."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Cross-border public-service cooperation can widen access",
+      "reader_what": "A REGI study found shared public services can increase capacity and access, but net cost savings remain uncertain.",
+      "reader_why": "",
+      "reader_more": "The study combines literature review, an EU-wide EGTC survey and three border-region case studies. The findings centre on shared facilities, administrative coordination and Interreg support. It is not a study of Europe's research and innovation system.",
+      "deep_analysis": {
+        "work_kind": "European Parliament regional development policy study",
+        "research_question": "",
+        "main_finding": "A REGI study found shared public services can increase capacity and access, but net cost savings remain uncertain.",
+        "method_or_basis": "Official executive summary of literature review, survey and three case studies (Spain–Portugal, Czechia–Poland, France–Belgium).",
+        "qualification": "Available evidence does not isolate the efficiency gain attributable to EGTC legal form or reliably quantify net savings.",
+        "radar_relevance": "C: study publication does not establish a new substantive R&I action. A Routes 1–3: cross-border cooperation in routine public services is the object, not strategic research links, R&I-system states or research governance. Interreg funding and generic service capacity are discussed but not as a central research/innovation mechanism. B: survey and case-study design applies established methods, with no transferable futures-method advance.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMipAFBVV95cUxPdXh4RE9BSnpHSkRGRGk5bXRhdDMxcEJDQzJ4bDV1V0ZUN21iUGQwZ0s2VGxqZU96X2tiMXU2OHJkRGlKZUd6MlpLQUVweU9GdS1EdXlySWZ4WUdCUkc5TG55cTVaU040X2p2VndmNENJUDZNT3ZXWGc0R3ZHbGY0c1BodWJDQ3JwZUpQMzdaelFxUEtxY1gyNFdydW9zVER5azIxdQ?oc=5",
+      "source_hash": "e11a9ff2",
+      "identity_hash": "7fb6b33d0a4bdb7a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMipAFBVV95cUxPdXh4RE9BSnpHSkRGRGk5bXRhdDMxcEJDQzJ4bDV1V0ZUN21iUGQwZ0s2VGxqZU96X2tiMXU2OHJkRGlKZUd6MlpLQUVweU9GdS1EdXlySWZ4WUdCUkc5TG55cTVaU040X2p2VndmNENJUDZNT3ZXWGc0R3ZHbGY0c1BodWJDQ3JwZUpQMzdaelFxUEtxY1gyNFdydW9zVER5azIxdQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Search matching full title and employer recovered same 15 December 2026 vacancy in Academic Positions and ScienceJobs."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened complete employer-supplied vacancy text on Academic Positions and ScienceJobs; matching job reference UOL08672 and 36-month contract. Nature Careers URL with listing identifier 12867758 was inaccessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "same_employer_vacancy",
+            "url": "https://academicpositions.com/ad/university-of-luxembourg/2026/phd-researcher-in-ai-security-and-anomaly-detection/256438",
+            "title": "PhD Researcher in AI Security and Anomaly Detection",
+            "evidence_used": true
+          },
+          {
+            "kind": "same_employer_vacancy",
+            "url": "https://www.sciencejobs.org/posting/7375876",
+            "title": "PhD Researcher in AI Security and Anomaly Detection",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Same employer job advertisement replicated with exact title, date, and consistent university requisition code; Nature listing itself inaccessible."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_ROUTINE_VACANCY",
+        "reason": "The posting is a single 36-month PhD recruitment advertisement, not a systemic new talent instrument, programme, research infrastructure expansion or demonstrated capability change. Routine vacancies are explicitly excluded despite a relevant research topic."
+      },
+      "metadata_correction": {
+        "fields": {
+          "type": "job vacancy"
+        },
+        "unset": [],
+        "reason": "Employer advertisement clearly identifies doctoral recruitment, not a research publication."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Luxembourg university advertises AI security doctorate",
+      "reader_what": "The University of Luxembourg advertised a fixed-term doctoral position in AI security and anomaly detection.",
+      "reader_why": "",
+      "reader_more": "The vacancy offers a single full-time doctoral research contract. The employer describes the proposed project and applicant requirements. There is no evidence of a wider new recruitment scheme or a completed research-capability change.",
+      "deep_analysis": {
+        "work_kind": "Doctoral vacancy advertisement",
+        "research_question": "",
+        "main_finding": "The University of Luxembourg advertised a fixed-term doctoral position in AI security and anomaly detection.",
+        "method_or_basis": "Matching employer-supplied vacancy advertisements with identical requisition reference UOL08672.",
+        "qualification": "Advertisement only; appointment, new capacity and research results are not established.",
+        "radar_relevance": "The posting is a single 36-month PhD recruitment advertisement, not a systemic new talent instrument, programme, research infrastructure expansion or demonstrated capability change. Routine vacancies are explicitly excluded despite a relevant research topic.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMisAJBVV95cUxPVDBuLS1kaGxxTktPTDZZS3duRFMwUFFyYm9aZnc0eVdwWmVubVdfaF8tV2gweVRLUGhZc2trRTRhblJHbWpqNktfcWNIVTdIOHFuTURRaFBCeEhTOUQtek1zcFdJdHRlYlduQlZodGkyR1ZoRmd3VkVBRVkteTQwejN6czVZS1pWTHhMd1lycE1Qdl9ob2xQdUhLMXc4NDdLLUZzeVlBZld6QWplcm5RTm95cWZLN2FFVjBuWmp6bGJJOUpPRk9ERzdxQ3FrdTYxanVBZnIyMEFSbllwdG1INnQwVTR1eUtTcGZ5UUF2TGI5M0VPSDZ2MzhyT1NYQzhKcG14c3ktQXBYTXEzTjB0Y0pVU0NRNlU2bmllNHgxaWI1WTZMX2MwcS1qc0Q5cnhN?oc=5",
+      "source_hash": "5b9ab924",
+      "identity_hash": "802360032a35dc4a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMisAJBVV95cUxPVDBuLS1kaGxxTktPTDZZS3duRFMwUFFyYm9aZnc0eVdwWmVubVdfaF8tV2gweVRLUGhZc2trRTRhblJHbWpqNktfcWNIVTdIOHFuTURRaFBCeEhTOUQtek1zcFdJdHRlYlduQlZodGkyR1ZoRmd3VkVBRVkteTQwejN6czVZS1pWTHhMd1lycE1Qdl9ob2xQdUhLMXc4NDdLLUZzeVlBZld6QWplcm5RTm95cWZLN2FFVjBuWmp6bGJJOUpPRk9ERzdxQ3FrdTYxanVBZnIyMEFSbllwdG1INnQwVTR1eUtTcGZ5UUF2TGI5M0VPSDZ2MzhyT1NYQzhKcG14c3ktQXBYTXEzTjB0Y0pVU0NRNlU2bmllNHgxaWI1WTZMX2MwcS1qc0Q5cnhN?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title recovered OECD report dated 11 December 2026, 224 pages, DOI 10.1787/c1649c23-en."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened OECD full report PDF sections on regional R&D intensity (Annex Table 2.A.1) and EU research funding, plus official chapter on participation and barriers."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_document",
+            "url": "https://www.oecd.org/en/publications/preparing-for-demographic-change-in-extremadura-spain_c1649c23-en.html",
+            "title": "Preparing for Demographic Change in Extremadura, Spain",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_full_document",
+            "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/preparing-for-demographic-change-in-extremadura-spain_494ba323/c1649c23-en.pdf",
+            "title": "Preparing for Demographic Change in Extremadura, Spain",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_chapter",
+            "url": "https://www.oecd.org/en/publications/preparing-for-demographic-change-in-extremadura-spain_c1649c23-en/full-report/adapting-multi-level-governance-public-finance-and-public-investment-to-demographic-change_f8e6a115.html",
+            "title": "Adapting multi-level governance, public finance and public investment to demographic change",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Checked OECD bibliographic page, complete executive summary and substantive R&I-relevant portions of full report PDF. Retarget from C to A."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "A Route 2: although the report's overall mission is demographic adaptation, it contains substantive measured regional R&D intensity, EU research funding participation, ecosystem support and barriers, and strategic advanced-manufacturing investment directly linked to talent and regional innovation. This is not merely an incidental EU mention or generic local-service study."
+      },
+      "metadata_correction": {
+        "fields": {
+          "type": "report",
+          "authors": [
+            "OECD"
+          ],
+          "source": "OECD Publishing"
+        },
+        "unset": [],
+        "reason": "OECD report citation identifies corporate author and publisher."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Extremadura's innovation capacity and research funding participation lag European peers",
+      "reader_what": "OECD finds low regional R&D intensity and underrepresentation in Horizon funding despite recent participation gains.",
+      "reader_why": "Uneven R&I capacity and proposal-development support create barriers to regional innovation and retention of skilled workers.",
+      "reader_more": "R&D expenditure in Extremadura was 0.74% of GDP in 2021, compared with 2.24% across the EU. It secured €26.3m in Horizon Europe funding by 2024, only 0.6% of Spain's total according to the OECD. The report identifies under-resourced applicants and limited consortium connections as barriers.",
+      "deep_analysis": {
+        "work_kind": "Regional comparative policy report",
+        "research_question": "",
+        "main_finding": "OECD finds low regional R&D intensity and underrepresentation in Horizon funding despite recent participation gains.",
+        "method_or_basis": "OECD analysis of regional statistics, EU programme data, policy documents and stakeholder research, including R&D and research participation indicators.",
+        "qualification": "Indicators refer to different historical observation periods; the report covers wider demographic policy and does not establish causal effects of the recommended measures.",
+        "radar_relevance": "A Route 2: although the report's overall mission is demographic adaptation, it contains substantive measured regional R&D intensity, EU research funding participation, ecosystem support and barriers, and strategic advanced-manufacturing investment directly linked to talent and regional innovation. This is not merely an incidental EU mention or generic local-service study.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.regional_capacity",
+          "actor": {
+            "name": "OECD",
+            "class": "other"
+          },
+          "mechanism": "measures",
+          "direction": "contracts",
+          "status": "delivered",
+          "status_date": "2026-12-11",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "ES"
+            ]
+          },
+          "kind": "diagnosis",
+          "text": "OECD reports Extremadura's R&D intensity was 0.74% of GDP in 2021, below Spain's 1.4% and the EU27's 2.24%, with weaker knowledge-intensive activity.",
+          "qualification": "Indicators refer to different historical observation periods; the report covers wider demographic policy and does not establish causal effects of the recommended measures.",
+          "confidence": "high",
+          "secondary_objects": []
+        },
+        {
+          "object": "horizon.access",
+          "actor": {
+            "name": "OECD",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-11",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "ES"
+            ]
+          },
+          "kind": "diagnosis",
+          "text": "OECD reports €26.3 million in Horizon Europe support across 48 R&D activities by 2024 but uneven, concentrated regional participation and barriers to proposal preparation.",
+          "qualification": "Indicators refer to different historical observation periods; the report covers wider demographic policy and does not establish causal effects of the recommended measures.",
+          "confidence": "high",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMikwJBVV95cUxNbVRtUzhDN1RTLUtDbVg0dDhnTlpOaVZiVXd6Z0NtdDFfQ3lHQzRjdS05bzVLUVQyRHdpNG1YZV9QbjBMVy1UaWtKMFBfT2FPcDJtb0pnT1RzbWowazJPdzEwRG14WE9LMldBZDVjTHIzSGdaUDJGNnpLcnNCRGQ1akkwLXJfOWZaa0ZxdnBlWEdXeWxjaUtjRUZObmN4Zk91WXR1Vm1QU2NsWVNyQUVnTW9JMUJKcFZHbnpQelRsaVVYekZKUXpEWm9FN3JQSHRhamtxXzdIaXFDWXNvazVSWDNva1l4RzgzZUI2WXFmSDA3a19SVUJyaFRCUUJ6WF83aWVzRTA0Z2Qta2Myb0N5YjVYWQ?oc=5",
+      "source_hash": "7dd81b2c",
+      "identity_hash": "324b478d49fe46cc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMikwJBVV95cUxNbVRtUzhDN1RTLUtDbVg0dDhnTlpOaVZiVXd6Z0NtdDFfQ3lHQzRjdS05bzVLUVQyRHdpNG1YZV9QbjBMVy1UaWtKMFBfT2FPcDJtb0pnT1RzbWowazJPdzEwRG14WE9LMldBZDVjTHIzSGdaUDJGNnpLcnNCRGQ1akkwLXJfOWZaa0ZxdnBlWEdXeWxjaUtjRUZObmN4Zk91WXR1Vm1QU2NsWVNyQUVnTW9JMUJKcFZHbnpQelRsaVVYekZKUXpEWm9FN3JQSHRhamtxXzdIaXFDWXNvazVSWDNva1l4RzgzZUI2WXFmSDA3a19SVUJyaFRCUUJ6WF83aWVzRTA0Z2Qta2Myb0N5YjVYWQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title search recovered matching OECD report chapter and parent DOI 10.1787/2c1da554-en, 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened original full OECD chapter; read regional competitiveness index, high-skilled occupations, ICT/green tightness, and Talent Booster Mechanism context."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://www.oecd.org/en/publications/preparing-for-demographic-change-in-thessaly-greece_2c1da554-en/full-report/scene-setter-thessaly-in-the-national-and-european-context_18a7b767.html",
+            "title": "Scene setter – Thessaly in the national and European context",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Verified the exact chapter rather than substituting the entire parent report. Read relevant original chapter sections and comparative methods."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_REGIONAL_TECH_WORKFORCE_BORDERLINE",
+        "reason": "A Route 2 borderline: the OECD regional chapter contains comparative evidence on innovation performance and specifically green and ICT workforce scarcity, relevant to European regional technology capability and talent. The broader chapter is about demographic and labour-market conditions rather than R&I-specific researchers or organisations, making scope a genuine judgement call."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Thessaly faces regional innovation and technology skills constraints",
+      "reader_what": "OECD finds weak regional innovation performance alongside unusually tight green and ICT labour markets in Thessaly.",
+      "reader_why": "Scarcity of skilled technology workers can impede regional economic and innovation capacity.",
+      "reader_more": "The OECD compares Thessaly against Greek and European regional benchmarks. It identifies below-average innovation performance and reports ICT-job tightness almost five times that of other jobs. The chapter covers broader demographic and labour-market conditions, not specifically R&D recruitment.",
+      "deep_analysis": {
+        "work_kind": "Regional development report chapter",
+        "research_question": "",
+        "main_finding": "OECD finds weak regional innovation performance alongside unusually tight green and ICT labour markets in Thessaly.",
+        "method_or_basis": "OECD comparative labour-market and demographic indicators, Eurostat and 2022 Regional Competitiveness Index; ICT/green tightness estimates from earlier OECD data.",
+        "qualification": "ICT and green jobs are broader than R&I jobs; historical indicators and demographic analysis do not directly measure researcher shortages.",
+        "radar_relevance": "A Route 2 borderline: the OECD regional chapter contains comparative evidence on innovation performance and specifically green and ICT workforce scarcity, relevant to European regional technology capability and talent. The broader chapter is about demographic and labour-market conditions rather than R&I-specific researchers or organisations, making scope a genuine judgement call.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "innovation.regional_capacity",
+          "actor": {
+            "name": "OECD",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-11",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "GR"
+            ]
+          },
+          "kind": "diagnosis",
+          "text": "OECD identifies Thessaly's comparatively weak innovation performance and finds ICT labour-market tightness almost five times that of other jobs.",
+          "qualification": "ICT and green jobs are broader than R&I jobs; historical indicators and demographic analysis do not directly measure researcher shortages.",
+          "confidence": "medium",
+          "secondary_objects": []
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNemFIZm1weVRWbXBVZWdvMU03NGhzOFNtY2M4OGtSZ1paN25YS3M4eTBFcnBhSV9ueG80bjBPVUQ2SDlNbW5nSHEydk56cDJpOV9ZUkZuOWcwZE1HY3JMa3ZjcUM3NHZseGl0ejFkRV92NzZKbXpfNXRub1BHNEVSYUtBcEtkcTlEb1lTckZzVVVPaTd6c2QwWkh0bWl5T0Q0MzZhenFMdzlack1VeF82VlFaX0t4YlNzY2ZOYm5lT1dSV0tVb3V2U1pFX1V4NHI5eXFPQQ?oc=5",
+      "source_hash": "ecaf6a78",
+      "identity_hash": "eb043bffba03c5fb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Tried https://news.google.com/rss/articles/CBMi1AFBVV95cUxNemFIZm1weVRWbXBVZWdvMU03NGhzOFNtY2M4OGtSZ1paN25YS3M4eTBFcnBhSV9ueG80bjBPVUQ2SDlNbW5nSHEydk56cDJpOV9ZUkZuOWcwZE1HY3JMa3ZjcUM3NHZseGl0ejFkRV92NzZKbXpfNXRub1BHNEVSYUtBcEtkcTlEb1lTckZzVVVPaTd6c2QwWkh0bWl5T0Q0MzZhenFMdzlack1VeF82VlFaX0t4YlNzY2ZOYm5lT1dSV0tVb3V2U1pFX1V4NHI5eXFPQQ?oc=5; web open returned URL inaccessible, no matching text from redirect."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title recovered archived Research Professional News listing dated 26 Nov 2026 10:43 UTC with Christian Ehler identified in description. Opening aggregator's dynamic page showed current rather than historical feed."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Search title + Christian Ehler + November 2026 recovered dated archive listings and contemporaneous coverage of 25 November plenary milestone."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Tried plausible RPN politics, horizon and innovation URL variants; inaccessible. Opened primary Ehler report A10-0299/2026 and exact Article 11c(3) coordination provision plus both official EP legislative files confirming 25 Nov votes."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Searched distinctive phrase 'FP10 and Competitiveness Fund design' and report number A10-0299/2026; opened UKRI 25 November update on separate work programmes and proposed recurring joint meetings, plus EP legislative records and report PDF."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "bibliographic_archive",
+            "url": "https://erudite.news/en/latest/?isB0t=1&trending=budget%2Cparliament",
+            "title": "Lead MEP: EU aligning on FP10 and Competitiveness Fund design – Research Professional News (archived listing)",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_legislative_report",
+            "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iPlRp/A-10-2026-0299/A-10-2026-0299_en.pdf",
+            "title": "A10-0299/2026 – Horizon Europe 2028–2034, Christian Ehler",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_procedure",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0543%28COD%29",
+            "title": "Horizon Europe framework programme for research and innovation 2028–2034",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_procedure",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0555%28COD%29",
+            "title": "European Competitiveness Fund",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_funder_analysis",
+            "url": "https://www.horizoneurope.ukri.org/news/title-updates-to-the-eu-parliament-proposal-for-horizon-europe-2028-34-fp10/",
+            "title": "Updates to the EU Parliament proposal for Horizon Europe 2028-34 (FP10)",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original RPN article body and byline were not recoverable; identity is supported by archived headline/outlet/date/deck, and core policy development independently checked in the exact underlying legislative material written by the lead rapporteur. No unverified quote or budget-cut interpretation retained."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_FORMAL_RI_PROGRAMME_NEGOTIATING_MANDATE",
+        "reason": "The exact news-item identity is confirmed by its dated archived title and description. The core development—advancing coordination of FP10 and ECF design—is substantiated by Ehler's primary Parliament committee report, including joint programme committee meetings and alignment of work programmes, and both files' plenary negotiation mandates. This is a material EU R&I governance development, not a final interinstitutional agreement."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Parliament advances FP10 and Competitiveness Fund coordination",
+      "reader_what": "Parliament endorsed negotiating mandates for FP10 and the ECF, with a proposal for coordinated but separate work programmes.",
+      "reader_why": "Coordination would connect research priorities and downstream competitiveness instruments while retaining a distinct research programme.",
+      "reader_more": "Both negotiation mandates were confirmed in plenary on 25 November. The FP10 report proposes regular joint committee meetings to align priorities and work programmes with the ECF. The original news article was not fully accessible, and final institutional convergence or budget agreement has not been established.",
+      "deep_analysis": {
+        "work_kind": "Legislative negotiation development",
+        "research_question": "",
+        "main_finding": "Parliament endorsed negotiating mandates for FP10 and the ECF, with a proposal for coordinated but separate work programmes.",
+        "method_or_basis": "Archived article identity, official November 25 procedure records, rapporteur's November 13 committee report Article 11c(3), and corroborating UKRI account.",
+        "qualification": "Parliament's negotiating position is established, not final legislation or consensus across institutions. The original news article's complete interview wording was not verified.",
+        "radar_relevance": "The exact news-item identity is confirmed by its dated archived title and description. The core development—advancing coordination of FP10 and ECF design—is substantiated by Ehler's primary Parliament committee report, including joint programme committee meetings and alignment of work programmes, and both files' plenary negotiation mandates. This is a material EU R&I governance development, not a final interinstitutional agreement.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [
+            "funding.route"
+          ],
+          "actor": {
+            "name": "European Parliament",
+            "class": "eu_body"
+          },
+          "mechanism": "aligns",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "Parliament confirmed its FP10 negotiating mandate proposing regular joint programme-committee meetings with the ECF to coordinate research and competitiveness work programmes.",
+          "qualification": "Parliament's negotiating position is established, not final legislation or consensus across institutions. The original news article's complete interview wording was not verified.",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}
