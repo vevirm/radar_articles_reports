@@ -7,8 +7,8 @@ Scheduling policy: preserve existing worker reservations; fill new slots with fr
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
 - Authoritative V2 verified: **4902** (Main **2814** + Historical **2088**)
-- Automatic queue still needing V2 verification: **35** (Main **0** + Historical **35**)
-- Currently assigned to workers: **35** (Main **0** + Historical **35**)
+- Automatic queue still needing V2 verification: **45** (Main **7** + Historical **38**)
+- Currently assigned to workers: **45** (Main **7** + Historical **38**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **63**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,8 +16,17 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261230T082944Z-11411bb14213`
-- Assigned unresolved records: **0**
+- Current package: `worker-a-20261231T153934Z-da97804dc2c3`
+- Assigned unresolved records: **10**
+  1. `link:https://news.google.com/rss/articles/CBMiggJBVV95cUxNX3FRcE1GM082aW5FbHp2U2FPSTQ5V0JJaHYzUzBFclE5c190Ml96cTdmUnE3cWxyeTZaczNMV2k3YWlEdDktVUo4d3gxa3NicTd0bkZzOEFYU2pyRjR5OGZ1NnQzd3dFVDdSV25IYWhMREdTZ3RyLWdIYUJtd25BQUNiWThCcXJJRllXNE9HX0RtNmpEZzlGZmpCVng3SU9vQmRYTTlWNDVlVjNDUVFiUDkwNkdRZk9pcmlZOWptY2tsREw3d0JXdXhSR2JCZERhTjhwUmJjdFlJQ3lmRkVMM2UtcHpHcDFPUWt2Q05yYmJlOFJyc0MtVmx3WDA4OVA3SkE?oc=5` — Joint Statement on Dual-Use Research and Innovation in the Next Framework Programme
+  2. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxNenpBZEE5bDYzdUh5Nnd0bWJUclFGcmxmTmd1a3ZHR3NCanY1NVpWRkxTTnFHTTJVS3NyYjlTbmdNV3RhcHMzbks3ekQ1SmpKbU53R2s3VkFkVThKeEc5U3lSZVBtR25OVE1SdmU0QmwwWXBKd3pRWk5BVmN0T0gtc1lCQzFtYjd2TEVsT2xZT1ktamsxZFBIY0dfc1BFLUU2V01lUGhHWGdUUDNsS2dZT2F2S1k?oc=5` — Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid
+  3. `link:https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5` — Spain arrests man suspected of AI-powered cyberattack on traffic authority
+  4. `link:https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzFpYXFicFBNVnA1bk8wdy1pWGVRcGlYcU12Tm9zNGV6cnhGc29XcTZkOGdOM0xMNUZaV3hDWWdSODVKNE52TkViaUxsVWxYLTZyekxRZG5lTEd3ek5Pd044Si11aThnY3dGVWl3Ql9UdFhZQVF2eVpXREt0R0ViTnBDQkowMDVkWW04d3dkWkdEejRqTFlzNWZqdw?oc=5` — EU raises funding to €1.85 billion in bid to attract scientific talent
+  5. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxOajlRcUx0YnlqZUxiZmltUzVSWEJXQ3NHQnNkb01kbmhCNHJaUVlMYlZSc1BmNlIxU2x2VGpqa1JObXl4SnpQM3c3M3Rhc09JWjJ3OGF1TnBXcGREbmU5ZXpZQko5Q0RMc2dJNWE2MjJDVU5lY3dOMXVodmZXQUlpX1RiQzc?oc=5` — Northern Ireland’s fast-ageing population to further strain public finances
+  6. `link:https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFpfenBLNk0zbWZVejZtNy1MZFdsLXdyc0F5bmp5RmJLWlFOU1UtU3NXNFBPMHhQOVdEeDFhQ3FBSFFMUkp4bmZGelFOdjFwSGJfQTNCM2s5cWRZWG1HbGRIYlVjajJ5WWtRd3FTaTY4dFhqTDI1RG1ISnlVdlZmNENhU091ODhlZlRjX0xDM1h5NHpKOXRQTTBiRHBQbmdiVjZOUnhMMWdNUmF1NkZnWDVyWQ?oc=5` — Introduction: Women and AI in European workplaces
+  7. `link:https://news.google.com/rss/articles/CBMingFBVV95cUxOMjRiSjB5NVhMZ0tyWjNTQWVJdm1XSk1HenhidmJvdDhnMXJleUFyQ3ZUdTZvVnJIR3N5SkM5UGQzQi1KUmd6S19YVTZoaW1qU21UczJXdGJWZWh4VEI2dThCZG1FWFFnRDNDWngxYUpYSG5EQThjNko3OWxpdXNxajZpWk01UDBqaU9uVENqaFVza3Vma21MSGhqLW9lUQ?oc=5` — From innovation to impact: Europe’s HIV access challenge
+  8. `historical:id:d1be5e7f630df709` — Minerals in the future of Europe
+  - … plus 2 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
