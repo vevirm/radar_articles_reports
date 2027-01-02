@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-12-31T15:56:46Z",
+  "generated_at": "2027-01-02T10:06:36Z",
   "records": {
     "link:https://doi.org/10.1057/s41599-026-08819-z": {
       "profile": "deep-reader-v2-authoritative",
@@ -408399,8 +408399,788 @@
       "deep_scan_package_id": "worker-a-20261231T153934Z-da97804dc2c3",
       "claims": [],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1017/s2977670826100050": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "64b6d050",
+      "identity_hash": "35323d19dd367b37",
+      "reader_title": "Europe responds to China’s rise in technology standards",
+      "reader_what": "The EU and other established powers strengthen domestic and international standards capabilities rather than directly excluding China.",
+      "reader_why": "Public support and coordination shape participation in standards bodies and technological influence.",
+      "reader_more": "The study compares policy instruments across leading standard-setting powers. The EU supports coordination and standardisation programmes, while some US and Japanese export controls indirectly affect China. The analysis does not measure actual changes in standards-setting power.",
+      "deep_analysis": {
+        "work_kind": "Comparative policy study",
+        "research_question": "How do traditional standards powers respond to China’s rising participation?",
+        "main_finding": "Internal capability building and external cooperation dominate the mapped responses.",
+        "method_or_basis": "Classificatory balance-of-power framework applied to policy measures; publisher sections on framework, empirical EU analysis and conclusion; matching supplied PDF excerpt.",
+        "qualification": "The analysis maps policy intentions and instruments, not causal effects on Chinese influence or achieved standards outcomes.",
+        "radar_relevance": "Direct EU standards and technological capability evidence.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1017/s2977670826100050 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Shedding geoeconomic light on technology standards: Strategic responses to China’s rise in international standard-setting Passalacqua → https://www.cambridge.org/core/journals/cambridge-forum-on-technology-and-global-affairs/article/shedding-geoeconomic-light-on-technology-standards-strategic-responses-to-chinas-rise-in-international-standardsetting/06FA9E7F9DA6321684D4FD7337439BC3 — Matching substantive source recovered and read."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.cambridge.org/core/journals/cambridge-forum-on-technology-and-global-affairs/article/shedding-geoeconomic-light-on-technology-standards-strategic-responses-to-chinas-rise-in-international-standardsetting/06FA9E7F9DA6321684D4FD7337439BC3",
+            "title": "Shedding geoeconomic light on technology standards: Strategic responses to China’s rise in international standard-setting",
+            "kind": "publisher_article",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Cambridge publisher verifies author, online date, title and DOI against supplied PDF header; issue year 2027, online publication 2026."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Routes 1 and 2: comparative analysis of EU and other powers’ standards policy and technological competition with China."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:34Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [
+        {
+          "object": "research.system_governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-28",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The analysis maps policy intentions and instruments, not causal effects on Chinese influence or achieved standards outcomes.",
+          "text": "The study documents EU funding and coordination measures intended to strengthen European international standard-setting capacity.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1017/s2977670826100050",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:35323d19dd367b37:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1080/08985626.2026.2784228": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_b",
+      "corpus_scope": "main",
+      "source_hash": "3c1a5922",
+      "identity_hash": "a16bf37e6babc015",
+      "reader_title": "Roadmapping under uncertainty and displacement",
+      "reader_what": "A ten-step visual roadmap connects future goals with available means, constraints and adaptive resource use.",
+      "reader_why": "It structures different ways of planning when goals and resources may shift.",
+      "reader_more": "Seventy-five Ukrainians in two UNIDO training programmes developed twelve venture ideas in Japan. Goal-oriented planning and means-based action appeared in every case; resource recombination was clearly observed in five. The single-context qualitative design does not establish improved venture outcomes.",
+      "deep_analysis": {
+        "work_kind": "Qualitative methodological case study",
+        "research_question": "How can roadmapping incorporate different decision logics under displacement?",
+        "main_finding": "The adapted 7W3H framework accommodates overlapping goal-based, means-based and resource-constrained decision processes.",
+        "method_or_basis": "Workshop roadmaps, surveys, observations and business plans; interpretive cross-case analysis.",
+        "qualification": "Participants were mostly highly educated working-age women; no control group or pre/post causal design.",
+        "radar_relevance": "Reusable forward-looking roadmap adaptation; B is geography-independent.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1080/08985626.2026.2784228 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Roadmapping for entrepreneurial futures under displacement: causation, effectuation and bricolage among Ukrainians in Japan → https://www.tandfonline.com/doi/full/10.1080/08985626.2026.2784228 — Publisher-indexed substantive methods, results and limitations retrieved; package PDF matches DOI and authors; direct publisher open failed."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.tandfonline.com/doi/full/10.1080/08985626.2026.2784228",
+            "title": "Roadmapping for entrepreneurial futures under displacement: causation, effectuation and bricolage among Ukrainians in Japan",
+            "kind": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "url": "https://content.openalex.org/works/W7255096849.pdf",
+            "title": "Roadmapping for entrepreneurial futures under displacement: causation, effectuation and bricolage among Ukrainians in Japan",
+            "kind": "repository_pdf_excerpt",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matched publisher article text and supplied OpenAlex PDF header/excerpt; publisher direct open unavailable."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "B",
+        "reason_code": "B_TRANSFERABLE_METHOD",
+        "reason": "Substantive adaptation of a futures roadmapping framework into a reusable ten-step visual process integrating three decision logics."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [
+        {
+          "object": "methods.roadmapping",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Hirose et al.",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Participants were mostly highly educated working-age women; no control group or pre/post causal design.",
+          "text": "A ten-step visual roadmapping framework was examined in twelve venture-planning cases and accommodated multiple entrepreneurial decision logics.",
+          "confidence": "high",
+          "attributes": {
+            "world_reasoning": false
+          },
+          "record_key": "link:https://doi.org/10.1080/08985626.2026.2784228",
+          "merit": 70,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:a16bf37e6babc015:1"
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTNYTnExLVhJV0tqRlZIV3A3azBpWno5czM1VFBQOVJSVVBGMUhaN1ZwS1kyNHhFVWNfdHNleUVXTUxwOHV4OVFOVlF4cWlMUzU5Zzc5U085WFlrbGNPVzVQdi1SeEk2V215QWYtTmowVFdXS3pEenh4dlZkU052Z1BGamlLLTNUOGZBTjlJb0pDVEg0dm5iWmlPSTRzMkxtY2I2X1BpZFJETG81SmZ5ZWNDend6NVl0a3l6QTZqOXZpbnc?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "79aef27a",
+      "identity_hash": "1469a15ed55924df",
+      "reader_title": "ESA’s 2025 secure connectivity investment",
+      "reader_what": "ESA announced €2.1 billion in connectivity subscriptions following its 2025 ministerial council.",
+      "reader_more": "Subscriptions support satellite communications, optical and quantum technologies and IRIS² validation. This is the 2025 decision, not a new January 2027 action.",
+      "deep_analysis": {
+        "work_kind": "Official announcement",
+        "research_question": "",
+        "main_finding": "ESA reported ministerial subscriptions to space connectivity programmes.",
+        "method_or_basis": "ESA official announcement dated 28 November 2025.",
+        "qualification": "Announcement of subscriptions, not measured capability outcomes.",
+        "radar_relevance": "C date gate fails; older decision has genuine European R&I relevance.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTNYTnExLVhJV0tqRlZIV3A3azBpWno5czM1VFBQOVJSVVBGMUhaN1ZwS1kyNHhFVWNfdHNleUVXTUxwOHV4OVFOVlF4cWlMUzU5Zzc5U085WFlrbGNPVzVQdi1SeEk2V215QWYtTmowVFdXS3pEenh4dlZkU052Z1BGamlLLTNUOGZBTjlJb0pDVEg0dm5iWmlPSTRzMkxtY2I2X1BpZFJETG81SmZ5ZWNDend6NVl0a3l6QTZqOXZpbnc?oc=5 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Europe chooses resilient and secure space-enabled connectivity with €2.1 billion investment ESA → https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Europe_chooses_resilient_and_secure_space-enabled_connectivity_with_2.1_billion_investment — Matching substantive source recovered and read."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Europe_chooses_resilient_and_secure_space-enabled_connectivity_with_2.1_billion_investment",
+            "title": "Europe chooses resilient and secure space-enabled connectivity with €2.1 billion investment",
+            "kind": "official_announcement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official primary source matched exact title and issuer; stale resurfaced item."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NOT_CURRENT",
+        "reason": "C relevance is real, but the official announcement is dated 28 November 2025, not 1 January 2027; no new development is reported in this record."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0JzRnhLUjJ3c2hRb1JyZ1dmcmxwVXEzeWVkTmx6Y2dNTk9DN1ZBRGVlbmMxVnVUM19XUGFBNDh0T2FXZ042ZFBZbG5PTzBQakNpMkQ4dzZ3MXY2c0RhdkFwVDBiUlhvSk9FS0h0NU9YNkpmVEJZZ1RXNGlOc19NMENValkyeUw5Z2FxY05Cd3pBc20tNnR1V1F1N3FDdmdXejZJRWFnaktUSDBmUGRrUWJwR1pxNXh2NkRkX29jazlVZnJI?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "6c0a2517",
+      "identity_hash": "0767e1470d48107c",
+      "reader_title": "European cities adapt to climate extremes",
+      "reader_what": "A year-end roundup describes urban greening, district cooling and stormwater projects.",
+      "reader_more": "The examples include Barcelona coastal works, Paris river cooling and Milan rainwater management. They are local deployment examples rather than evidence of a change to the European R&I system.",
+      "deep_analysis": {
+        "work_kind": "News roundup",
+        "research_question": "",
+        "main_finding": "Municipal projects implement city adaptation measures.",
+        "method_or_basis": "Euronews article and matching title variant.",
+        "qualification": "Reported projects have different stages; not a comparative R&I evaluation.",
+        "radar_relevance": "Local service and infrastructure applications do not establish C scope.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0JzRnhLUjJ3c2hRb1JyZ1dmcmxwVXEzeWVkTmx6Y2dNTk9DN1ZBRGVlbmMxVnVUM19XUGFBNDh0T2FXZ042ZFBZbG5PTzBQakNpMkQ4dzZ3MXY2c0RhdkFwVDBiUlhvSk9FS0h0NU9YNkpmVEJZZ1RXNGlOc19NMENValkyeUw5Z2FxY05Cd3pBc20tNnR1V1F1N3FDdmdXejZJRWFnaktUSDBmUGRrUWJwR1pxNXh2NkRkX29jazlVZnJI?oc=5 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Five of Europe’s most exciting climate adaptation projects in 2026 → https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in — Matching copy linked to original Euronews article; both read."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in",
+            "title": "Sponge cities and river-powered cooling: How 5 European cities adapted to climate change in 2026",
+            "kind": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "url": "https://news-barge.destructuring-bind.org/articles/2026/12/31/euronews--2026-12-31-sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change/",
+            "title": "Five of Europe’s most exciting climate adaptation projects in 2026",
+            "kind": "matching_article_copy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original link obtained by following the matching syndicated title variant."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_LOCAL_APPLICATION",
+        "reason": "C new-development test: retrospective local adaptation projects, not a strategic technology or system-level R&I action; no evidenced European R&I capability mechanism."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "209a2944",
+      "identity_hash": "6de5176b018c8656",
+      "reader_title": "European equity markets in 2026",
+      "reader_what": "Bloomberg reviews sector share-price performance during the year, including AI hardware suppliers.",
+      "reader_more": "The article surveys market winners and losers and analyst expectations. It is not a dedicated account of a new European R&I policy or capability change.",
+      "deep_analysis": {
+        "work_kind": "Financial news roundup",
+        "research_question": "",
+        "main_finding": "European stock performance and sector divergence.",
+        "method_or_basis": "Substantive Bloomberg-branded syndicated text retrieved via exact-title search.",
+        "qualification": "Stock-price movements and future analyst expectations are not measures of R&I capacity.",
+        "radar_relevance": "C generic market retrospective gate fails.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Turbulent Year for European Stocks Hinged on Iran War and AI → https://www.energyconnects.com/news/oil/2026/december/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai/ — Bloomberg-byline syndicated article text retrieved, including sector analysis; direct open failed."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.energyconnects.com/news/oil/2026/december/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai/",
+            "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+            "kind": "attributed_bloomberg_syndication",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching Bloomberg attribution, title and date; syndication text retrieved but publisher original not opened."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_GENERIC_MARKET_NEWS",
+        "reason": "C: a broad annual stock-market performance recap with energy, autos, luxury and AI stocks; no single new R&I development is the record’s subject. Individual reported supply deals should be assessed separately."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFdZYVVsWWN2REpxWXduRFZXUTNVYVBpZmhCY3Z2SFdHd20zRndqUmlxVWt2UTVxMjE3czFHNE1TX2ZuWkpydUNBdFV5N3hhZk1fUGdwaUtWc1JnUFcyS2xKUWsxNGtkRDcwaWlsQ2h2dVQyNWdtQ2FSaVhhTDhjOHpSUnpPelFrUTFWbHV1MWMzRE5HYy1pQU5BSzlXOGM?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "4c16ae2f",
+      "identity_hash": "f3c10c8160d3d96f",
+      "reader_title": "Germany establishes a light-based AI research centre",
+      "reader_what": "Max Planck Institute established Luminous Intelligence Labs to develop photonic computing for artificial intelligence.",
+      "reader_why": "A dedicated research centre combines device fabrication, theory and experimental expertise.",
+      "reader_more": "The Erlangen centre brings together Wolfram Pernice, Florian Marquardt and Clara Wanjura. It builds on an existing photonics cleanroom. Lower energy use and faster AI processing remain R&D goals, not demonstrated centre-wide outcomes.",
+      "deep_analysis": {
+        "work_kind": "Research centre announcement",
+        "research_question": "",
+        "main_finding": "A new German centre for photonic AI R&D has been established.",
+        "method_or_basis": "Official Max Planck announcement, corroborated by matching Euronews coverage.",
+        "qualification": "Large-scale AI performance and energy savings have not been established by the centre announcement.",
+        "radar_relevance": "Direct research infrastructure and AI hardware capacity in Germany.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFdZYVVsWWN2REpxWXduRFZXUTNVYVBpZmhCY3Z2SFdHd20zRndqUmlxVWt2UTVxMjE3czFHNE1TX2ZuWkpydUNBdFV5N3hhZk1fUGdwaUtWc1JnUFcyS2xKUWsxNGtkRDcwaWlsQ2h2dVQyNWdtQ2FSaVhhTDhjOHpSUnpPelFrUTFWbHV1MWMzRE5HYy1pQU5BSzlXOGM?oc=5 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Faster, greener AI? German scientists harness the power of light → https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light — Matching Euronews text recovered; Max Planck primary announcement opened, dated 23 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence — confirms establishment, founding team and photonics cleanroom infrastructure."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
+            "title": "Faster, greener AI? German scientists harness the power of light",
+            "kind": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
+            "title": "New center for light-based artificial intelligence",
+            "kind": "official_announcement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Reader article dated January 1; underlying event December 23. The scanner talent rationale is unsupported; capacity is the relevant mechanism."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "C: a dateable German photonic AI research centre was established and officially announced; direct European R&I capability-building link."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [
+        {
+          "object": "research.infrastructure",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Max Planck Institute for the Science of Light",
+            "class": "university_group"
+          },
+          "mechanism": "launches",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-23",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "DE"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Large-scale AI performance and energy savings have not been established by the centre announcement.",
+          "text": "Max Planck announced Luminous Intelligence Labs in Erlangen, a centre for research into light-based artificial intelligence.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFdZYVVsWWN2REpxWXduRFZXUTNVYVBpZmhCY3Z2SFdHd20zRndqUmlxVWt2UTVxMjE3czFHNE1TX2ZuWkpydUNBdFV5N3hhZk1fUGdwaUtWc1JnUFcyS2xKUWsxNGtkRDcwaWlsQ2h2dVQyNWdtQ2FSaVhhTDhjOHpSUnpPelFrUTFWbHV1MWMzRE5HYy1pQU5BSzlXOGM?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:f3c10c8160d3d96f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "1fd11f8c",
+      "identity_hash": "491d02e9f58ba1c3",
+      "reader_title": "A proposed explanation for a dark matter signal",
+      "reader_what": "A physicist proposes an unconfirmed interaction to explain an unusual detector event.",
+      "reader_more": "The report describes a theory concerning a single observation in an American experiment. Additional experiments could test it, but no new force has been discovered and no European research-capacity development is reported.",
+      "deep_analysis": {
+        "work_kind": "Science news",
+        "research_question": "",
+        "main_finding": "An inelastic dark matter interaction is proposed as one possible explanation.",
+        "method_or_basis": "Original Euronews article and matching supplied article text.",
+        "qualification": "A single event may be background or statistical fluctuation.",
+        "radar_relevance": "Generic scientific finding with an Italian researcher; C system-level connection fails.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue — matching article opened and content read."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue",
+            "title": "Could there be a fifth force of nature? New research offers a clue",
+            "kind": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "kind": "underlying_paper_repository",
+            "url": "https://repo.scoap3.org/records/114097",
+            "title": "Comprehensive interpretation of the LZ high-energy recoil event: A minimal U(1)B dark sector and its experimental tests",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching English article opened and text read; supplied source material confirms identity. Original article links the SCOAP3 repository record of the underlying physics study; it corroborates the subject as a scientific hypothesis."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_GENERIC_SCIENCE",
+        "reason": "C: the paper advances a physics hypothesis, not a new R&I-system or strategic capability change. Italian affiliation and potential future facilities for testing do not establish the necessary mechanism."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTdPaFR4MWtwRUoxSUV2RnczaXpmNVhtZGZRWXU2LTlfM2gxakRPRUVDOWx5RGc0b2otd0pWLTEzS0hTSXBjT0lwNTA5cFl0NW1jY0JFQy00Z212bDlWS0hNSUQ1NzQzTGhXYzJWcFV5aEp1V1Q4MjNYeU1fdWRHUVh6elRpTHBFUklqQlVrazcxZGVlU3EtOXZlbVpPSi00VDllVEpuLVBVWjR4cDVMRG1fVQ?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "439979fa",
+      "identity_hash": "3fecf9d0507f7768",
+      "reader_title": "Acknowledgements for an OECD report on women and AI",
+      "reader_what": "The acknowledgements identify contributors, supporting programmes and participating firms.",
+      "reader_more": "The page is an ancillary section of a wider OECD report. It does not itself present a new policy decision or analytical findings. The full report should be assessed separately if assigned.",
+      "deep_analysis": {
+        "work_kind": "Acknowledgements section",
+        "research_question": "",
+        "main_finding": "No standalone analytical finding.",
+        "method_or_basis": "OECD component heading and complete acknowledgements text opened.",
+        "qualification": "Scope limited to this URL, not the underlying report.",
+        "radar_relevance": "Static document component, C substantive-event gate fails.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTdPaFR4MWtwRUoxSUV2RnczaXpmNVhtZGZRWXU2LTlfM2gxakRPRUVDOWx5RGc0b2otd0pWLTEzS0hTSXBjT0lwNTA5cFl0NW1jY0JFQy00Z212bDlWS0hNSUQ1NzQzTGhXYzJWcFV5aEp1V1Q4MjNYeU1fdWRHUVh6elRpTHBFUklqQlVrazcxZGVlU3EtOXZlbVpPSi00VDllVEpuLVBVWjR4cDVMRG1fVQ?oc=5 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Acknowledgements: Women and AI in European workplaces OECD → https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report/component-4.html — Matching substantive source recovered and read."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en/full-report/component-4.html",
+            "title": "Acknowledgements: Women and AI in European workplaces",
+            "kind": "official_document_component",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact section recovered and verified; no substitution of the full report."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NON_SUBSTANTIVE_PAGE",
+        "reason": "C: exact URL is the acknowledgements component rather than the analytical report or new policy action. This page provides credits, not substantive findings or a development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX010T3JKYjQ1Yml2ZS1fM1hfQ0JNUFB2WERuX3ZlYmh1cHYwdXFqdlRlS2lhZVNfbGZ4OFVvV21GSDNEWmFpR0Zmc3l5Y0VxaVdvVEgxdW1uMExCY1FrWW1qMU82Ymx6R0NOdEJXMk1LQXBWYnp4dGY0dU5KODFXNmV4U21qNk9VWlVtRUQ0amZnb3p4YjRiZTFLTTRRM01VejdGOXFhYnM?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "8cfeb184",
+      "identity_hash": "c2a4f976c271fa40",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "confidence": "low",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX010T3JKYjQ1Yml2ZS1fM1hfQ0JNUFB2WERuX3ZlYmh1cHYwdXFqdlRlS2lhZVNfbGZ4OFVvV21GSDNEWmFpR0Zmc3l5Y0VxaVdvVEgxdW1uMExCY1FrWW1qMU82Ymx6R0NOdEJXMk1LQXBWYnp4dGY0dU5KODFXNmV4U21qNk9VWlVtRUQ0amZnb3p4YjRiZTFLTTRRM01VejdGOXFhYnM?oc=5 — web open did not resolve to readable content."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is supplied or identifiable for this news item."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Exact title query: Research Europe – 3 December 2026 — no matching dated issue returned."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "failed",
+            "note": "Research Europe + Research Professional News + 3 December 2026 found reports about the periodical and individual commentary; no issue-level record."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Publisher category https://www.researchprofessionalnews.com/category/europe/ and site search /?s=Research+Europe+3+December+2026 blocked; candidate dated slugs inaccessible; Ex Libris describes magazine subscription but not exact issue."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "Exact-title variants, December 3 vs 3 December, ISSN/library catalogue, archive/PDF, editorial author and social issue search yielded other dates or individual articles, not exact dated edition. No scanner body available."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "No verified specific issue identity. General magazine identity and December 3 commentary are not confirmation of the issue. No matching source was recovered; no DOI supplied or found."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "C",
+        "reason_code": "IDENTITY_UNVERIFIABLE",
+        "reason": "The specific dated issue cannot be independently substantiated: publisher links inaccessible and searches establish the periodical but not the assigned issue."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:35Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:5f716718b5ec5b7c": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "36b51819",
+      "identity_hash": "ae13223cde0819f7",
+      "reader_title": "Digital product passports and AI for circular innovation",
+      "reader_what": "An integrated framework links EU product passports, AI capabilities and ecosystem data governance to circular innovation.",
+      "reader_why": "Interoperable product data may enable firms to identify and act on circular opportunities.",
+      "reader_more": "The paper combines a systematic literature review and bibliometric mapping to develop a conceptual framework. It links product data with organisational AI and ecosystem capabilities. Interoperability, coordinated governance, SME access and environmental costs condition practical benefits.",
+      "deep_analysis": {
+        "work_kind": "Systematic review and conceptual framework",
+        "research_question": "How can AI and product-passport data jointly support circular business models?",
+        "main_finding": "Passports provide structured data; AI enables analysis, but governance and interoperability condition potential innovation.",
+        "method_or_basis": "PRISMA-guided review and bibliometric mapping; verified publisher and matching supplied PDF excerpt.",
+        "qualification": "Conceptual synthesis; effects are proposed rather than demonstrated causal improvements in firms or ecosystems.",
+        "radar_relevance": "Historical evidence on EU-driven digital governance and circular innovation mechanisms.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.jclepro.2026.148875 — web open did not resolve to readable content."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Artificial intelligence and digital product passports: Data governance infrastructures enabling circular business model innovation 148875 → https://www.sciencedirect.com/science/article/pii/S0959652626014162 — Publisher confirms author/title/DOI and article abstract; supplied primary PDF excerpt provides further method and discussion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.sciencedirect.com/science/article/pii/S0959652626014162",
+            "title": "Artificial intelligence and digital product passports: Data governance infrastructures enabling circular business model innovation",
+            "kind": "publisher_article",
+            "evidence_used": true
+          },
+          {
+            "url": "https://content.openalex.org/works/W7166552733.pdf",
+            "title": "Artificial intelligence and digital product passports: Data governance infrastructures enabling circular business model innovation",
+            "kind": "repository_pdf_excerpt",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher matches title, DOI, authors and journal; supplied primary PDF excerpt independently checked."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Historical A Routes 2 and 3: study systematically integrates EU digital product-passport regulation, data governance and circular business-model innovation; substantive governance and standards mechanism."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2027-01-02T10:06:36Z",
+      "deep_scan_package_id": "worker-a-20270102T093232Z-02ce9b985332",
+      "claims": [
+        {
+          "object": "digital.governance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Bravo-Fabian et al.",
+            "class": "university_group"
+          },
+          "mechanism": "evaluates",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-06-29",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Conceptual synthesis; effects are proposed rather than demonstrated causal improvements in firms or ecosystems.",
+          "text": "The review identifies interoperability and data-governance arrangements as conditions for AI-enabled circular innovation using EU digital product passports.",
+          "confidence": "high",
+          "record_key": "historical:id:5f716718b5ec5b7c",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:ae13223cde0819f7:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-12-31T15:56:46Z"
+  "claims_updated_at": "2027-01-02T10:06:36Z"
 }

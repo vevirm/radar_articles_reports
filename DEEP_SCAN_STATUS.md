@@ -6,9 +6,9 @@ It exists so a new chat or operator can see what has already been verified, what
 Scheduling policy: preserve existing worker reservations; fill new slots with fresh **Main Radar first**; then use spare capacity for **Historical Radar**. Access-recovery retries are bounded and throttled so difficult works cannot consume every run.
 A validated `defer` counts as one genuine recovery pass. After **3** unsuccessful passes, the work leaves the automatic queue and enters **Hands-on verification needed**.
 
-- Authoritative V2 verified: **4911** (Main **2821** + Historical **2090**)
-- Automatic queue still needing V2 verification: **48** (Main **11** + Historical **37**)
-- Currently assigned to workers: **48** (Main **11** + Historical **37**)
+- Authoritative V2 verified: **4921** (Main **2830** + Historical **2091**)
+- Automatic queue still needing V2 verification: **38** (Main **2** + Historical **36**)
+- Currently assigned to workers: **38** (Main **2** + Historical **36**)
 - Bounded access-recovery retries still eligible: **0**
 - Hands-on verification needed: **63**
 - Automatic queue pending and not yet assigned: **0**
@@ -16,17 +16,11 @@ A validated `defer` counts as one genuine recovery pass. After **3** unsuccessfu
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20270102T093232Z-02ce9b985332`
-- Assigned unresolved records: **13**
-  1. `link:https://doi.org/10.1017/s2977670826100050` — Shedding geoeconomic light on technology standards: Strategic responses to China’s rise in international standard-setting
-  2. `link:https://doi.org/10.1080/08985626.2026.2784228` — Roadmapping for entrepreneurial futures under displacement: causation, effectuation and bricolage among Ukrainians in Japan
-  3. `link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTNYTnExLVhJV0tqRlZIV3A3azBpWno5czM1VFBQOVJSVVBGMUhaN1ZwS1kyNHhFVWNfdHNleUVXTUxwOHV4OVFOVlF4cWlMUzU5Zzc5U085WFlrbGNPVzVQdi1SeEk2V215QWYtTmowVFdXS3pEenh4dlZkU052Z1BGamlLLTNUOGZBTjlJb0pDVEg0dm5iWmlPSTRzMkxtY2I2X1BpZFJETG81SmZ5ZWNDend6NVl0a3l6QTZqOXZpbnc?oc=5` — Europe chooses resilient and secure space-enabled connectivity with €2.1 billion investment - ESA
-  4. `link:https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0JzRnhLUjJ3c2hRb1JyZ1dmcmxwVXEzeWVkTmx6Y2dNTk9DN1ZBRGVlbmMxVnVUM19XUGFBNDh0T2FXZ042ZFBZbG5PTzBQakNpMkQ4dzZ3MXY2c0RhdkFwVDBiUlhvSk9FS0h0NU9YNkpmVEJZZ1RXNGlOc19NMENValkyeUw5Z2FxY05Cd3pBc20tNnR1V1F1N3FDdmdXejZJRWFnaktUSDBmUGRrUWJwR1pxNXh2NkRkX29jazlVZnJI?oc=5` — Five of Europe’s most exciting climate adaptation projects in 2026
-  5. `link:https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5` — Turbulent Year for European Stocks Hinged on Iran War and AI
-  6. `link:https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnh5bENLa19TSlRuNFF2WXJ0RWFRSGdScHhrdTFuY2s0YU5ybGk1VWNScGFySDhkY0x3d1gtMGlpdEFhTHVVTWphcVNPa1c2ODlROUlWRklrYWsydU85bUVGR3paWjBfM2N1LUw3Uzc2SDdHWVlTWHdmdmNvMDV2cllB?oc=5` — AI cyber shocks risk disrupting Lithuania’s EU presidency
-  7. `link:https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFdZYVVsWWN2REpxWXduRFZXUTNVYVBpZmhCY3Z2SFdHd20zRndqUmlxVWt2UTVxMjE3czFHNE1TX2ZuWkpydUNBdFV5N3hhZk1fUGdwaUtWc1JnUFcyS2xKUWsxNGtkRDcwaWlsQ2h2dVQyNWdtQ2FSaVhhTDhjOHpSUnpPelFrUTFWbHV1MWMzRE5HYy1pQU5BSzlXOGM?oc=5` — Faster, greener AI? German scientists harness the power of light
-  8. `link:https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue` — Could there be a fifth force of nature? New research offers a clue
-  - … plus 5 more in the package manifest
+- Current package: `worker-a-20270102T101645Z-e912a5e4da77`
+- Assigned unresolved records: **3**
+  1. `link:https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnh5bENLa19TSlRuNFF2WXJ0RWFRSGdScHhrdTFuY2s0YU5ybGk1VWNScGFySDhkY0x3d1gtMGlpdEFhTHVVTWphcVNPa1c2ODlROUlWRklrYWsydU85bUVGR3paWjBfM2N1LUw3Uzc2SDdHWVlTWHdmdmNvMDV2cllB?oc=5` — AI cyber shocks risk disrupting Lithuania’s EU presidency — recovery attempt 2/3
+  2. `link:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbEppM0cyaDEtT0FSbDRLZE0xNEl4ODhaQXNGYzZLM2dRRDBVV29oWDNJdUxtS1VDb0NWR1BLQkpoWVpkTHN4TlctOHJOVmtvMkNRTzlrR1ZUTmRJSlluaTJqN205SzZvWk9nVnVlS0VaNEpDRUdDYlZxU0pLNXVidDFIWnJreUxPUzY0X0ZPczJKQ1p5NDNhamJoSVJCWF9EXzRZaDJ0Mkt0dw?oc=5` — Europe’s manufacturers take their patent fight to Brussels — recovery attempt 2/3
+  3. `historical:id:a5fae00f33820a9e` — International Academic Mobility in Europe, Regional Perspectives — recovery attempt 3/3
 
 ### Worker B
 - Current package: `worker-b-20261222T093506Z-46d8345c90cb`
